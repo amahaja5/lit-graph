@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Terms of Service &amp; Data Lifecycle — Groundwork</title>
+    <meta name="description" content="Groundwork Terms of Service, explicit scope boundaries, and data lifecycle documentation." />
+    <link rel="canonical" href="https://groundwork.avijmahajan.com/terms" />
+    <meta name="theme-color" content="#cc2936" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/src/landing.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/">groundwork</a>
+        <nav aria-label="Site">
+          <a href="/">Home</a>
+          <a href="/app">Open app</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="doc">
+      <h1>Terms of Service &amp; Data Lifecycle</h1>
+      <p class="doc-meta">Effective 2026 · Operator: Avi Mahajan (<code>groundwork.avijmahajan.com</code>)</p>
+      <p>By using Groundwork, you agree to these terms. Groundwork is a small, Zotero-connected research utility provided as-is for scholarly and personal use.</p>
+
+      <h2 id="what-it-does">1. What Groundwork does</h2>
+      <p>Groundwork provides three tools:</p>
+      <ul>
+        <li><strong>Explore papers</strong> — maps one-hop citation and reference neighborhoods around a seed identifier (DOI, arXiv, PubMed, NBER, or Semantic Scholar ID), with BibTeX export and Zotero collection saving.</li>
+        <li><strong>Import references</strong> — extracts a manuscript PDF's bibliography with GROBID, resolves entries against Crossref and DataCite, and saves matched items to a new collection in your Zotero library.</li>
+        <li><strong>Check citations</strong> — extracts in-text citations from a manuscript PDF, retrieves cited PDFs from your Zotero library (or public arXiv PDFs as a fallback), and checks whether retrieved passages support the citing sentence.</li>
+      </ul>
+      <p>Access to Zotero-backed features may be restricted to approved accounts and may be changed, limited, or discontinued at any time.</p>
+
+      <h2 id="out-of-scope">2. Explicitly out of scope</h2>
+      <p>Groundwork is intentionally narrow. It is not, and you should not rely on it as:</p>
+      <ul>
+        <li><strong>A manuscript host, cloud backup, or reference manager.</strong> Groundwork does not store your manuscripts, PDFs, notes, or reading lists. Your library lives in Zotero.</li>
+        <li><strong>A review-article generator, ghostwriter, or prose editor.</strong> Groundwork does not draft literature reviews, rewrite manuscripts, or act as a general "chat with your PDF" assistant.</li>
+        <li><strong>A general literature search engine.</strong> Groundwork starts from explicit paper identifiers or an uploaded manuscript; it does not replace Google Scholar, Semantic Scholar, PubMed, or institutional discovery tools.</li>
+        <li><strong>Peer review or scientific validation.</strong> Citation checks only assess whether retrieved passages from a cited source appear to back the specific claim as written. A "Supported" verdict does not mean the cited paper's methods, statistics, or conclusions are correct or replicated. PDF page indices are not certified printed page numbers. You remain solely responsible for verifying every citation before submission or publication.</li>
+        <li><strong>A paywall bypass or full-text scraper.</strong> Groundwork does not scrape paywalled publisher sites. Accessing paywalled PDFs depends on files you already lawfully hold in your own Zotero library.</li>
+        <li><strong>A multi-user collaboration or compliance archive.</strong> Groundwork does not maintain shared team workspaces, review histories, or permanent audit trails.</li>
+        <li><strong>Legal, medical, clinical, or regulatory advice.</strong></li>
+      </ul>
+
+      <h2 id="responsibilities">3. Your responsibilities</h2>
+      <ul>
+        <li><strong>Rights and confidentiality.</strong> Only upload manuscripts and PDFs you have the right to send to external extraction and checking services. Do not upload confidential peer-review manuscripts under embargo, clinical or patient records, or sensitive personal data unless you have explicit permission to transmit them to the services listed below.</li>
+        <li><strong>Human verification.</strong> Treat all extracted metadata, matched DOIs, and citation verdicts as drafts to inspect. Always check the quoted passages and source PDFs directly.</li>
+        <li><strong>Acceptable use.</strong> Do not abuse rate limits, attempt to bypass account allowlists, probe upstream APIs through Groundwork's proxy, or submit malformed or malicious files.</li>
+      </ul>
+
+      <h2 id="data-lifecycle">4. Data lifecycle</h2>
+      <p>Groundwork is built to be stateless. There is no Groundwork user database and no persistent server-side storage for manuscripts or results.</p>
+
+      <h3>In your browser</h3>
+      <ul>
+        <li>Your uploaded manuscript, extracted citation inventory, review cart, and check results live only in browser memory for the current tab.</li>
+        <li>Refreshing or closing the tab clears unfinished work unless you explicitly export a file (BibTeX, RIS, Markdown, JSON) or save a collection to Zotero.</li>
+        <li>API responses for authentication, bibliography import, and citation checking are served with <code>Cache-Control: no-store</code>.</li>
+      </ul>
+
+      <h3>Zotero authentication and access</h3>
+      <ul>
+        <li>When you sign in with Zotero (OAuth 1.0a), Groundwork requests write access so it can create new collections and save items you approve. Groundwork only writes to collections it creates and reuses existing items matched by DOI. Your manuscript PDF itself is not uploaded to Zotero.</li>
+        <li>Your Zotero user ID, username, and OAuth key are stored only inside an encrypted (<code>AES-256-GCM</code>), <code>HttpOnly</code>, <code>Secure</code>, <code>SameSite=Lax</code> cookie in your browser, not in a server database.</li>
+        <li>Sessions automatically expire after 8 hours (OAuth handshake tokens expire after 10 minutes).</li>
+        <li>Signing out clears the cookie and revokes the key via the Zotero API. You can also revoke access at any time at <a href="https://www.zotero.org/settings/keys" target="_blank" rel="noopener noreferrer">zotero.org/settings/keys</a>.</li>
+      </ul>
+
+      <h3>Transient server-side memory</h3>
+      <ul>
+        <li><strong>Uploaded PDFs:</strong> Processed in memory and forwarded to GROBID for extraction; Groundwork does not write your PDF to disk or retain a copy after the request completes.</li>
+        <li><strong>Public bibliographic metadata cache:</strong> Semantic Scholar API responses and NBER identifier resolutions may be cached in server process memory for up to 10 minutes.</li>
+        <li><strong>Citation-judgment cache:</strong> TypeSafe responses are keyed by a SHA-256 hash of the claim/excerpt payload and cached in server process memory for up to 5 minutes (up to 128 entries) to handle retries and resumes.</li>
+        <li><strong>Source lookups:</strong> Zotero and arXiv source lookups are isolated per browser session and are never shared across users or accounts.</li>
+      </ul>
+
+      <h3>External services</h3>
+      <p>Depending on which workspace you use, Groundwork sends specific data to third-party services, each governed by its own terms and privacy policy:</p>
+      <div class="doc-table-wrap">
+        <table class="doc-table">
+          <thead>
+            <tr>
+              <th>Workspace</th>
+              <th>Data sent</th>
+              <th>Destination</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Explore papers</td>
+              <td>Paper identifiers (DOI, arXiv, PMID, NBER, Semantic Scholar IDs)</td>
+              <td>Semantic Scholar Graph API; nber.org (for NBER IDs)</td>
+            </tr>
+            <tr>
+              <td>Save cart / Import</td>
+              <td>Reference strings and DOIs; approved items and collection name</td>
+              <td>Crossref, DataCite (arXiv preprints), Zotero API</td>
+            </tr>
+            <tr>
+              <td>Import / Check (extraction)</td>
+              <td>Uploaded manuscript PDF (up to 3 MB, 80 references) or public arXiv PDF</td>
+              <td>Groundwork's GROBID extraction service</td>
+            </tr>
+            <tr>
+              <td>Check citations</td>
+              <td>Cited claim text and bounded retrieved source excerpts</td>
+              <td>TypeSafe (<code>api.typesafe.ai</code>)</td>
+            </tr>
+            <tr>
+              <td>Check citations (sources)</td>
+              <td>Library/item queries and PDF attachment reads</td>
+              <td>Zotero API (your library); arxiv.org (public fallback)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Standard hosting infrastructure (serverless web hosting and the GROBID container host) may record routine operational logs such as timestamps, IP addresses, HTTP status codes, and error diagnostics, without intentionally logging manuscript contents or Zotero credentials.</p>
+
+      <h2 id="liability">5. No warranty and limitation of liability</h2>
+      <p>Groundwork is provided "as is" and "as available," without warranties of any kind, express or implied, including accuracy, completeness, uninterrupted availability, or fitness for a particular purpose. Upstream services (Semantic Scholar, Crossref, DataCite, Zotero, arXiv, GROBID, TypeSafe) may throttle, change, or go offline without notice.</p>
+      <p>To the fullest extent permitted by law, the operator is not liable for any indirect, incidental, consequential, or academic or professional damages arising from your use of Groundwork, including missed citations, inaccurate verdicts, lost unsaved session work, or changes made to Zotero collections you authorize.</p>
+
+      <h2 id="changes">6. Changes and contact</h2>
+      <p>These terms may be updated as Groundwork evolves; continued use after updates means you accept the revised terms. For access requests, questions, or bug reports, use the contact email linked on the <a href="/">home page</a>.</p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>© 2026 Avi Mahajan</span>
+        <span class="footer-links"><a href="/">Home</a> · <a href="/app">Open Groundwork</a></span>
+      </div>
+    </footer>
+  </body>
+</html>

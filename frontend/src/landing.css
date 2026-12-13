@@ -97,7 +97,23 @@ a:hover { text-decoration: underline; }
 
 /* Footer */
 .site-footer { background: #fff; border-top: 1px solid var(--line); }
-.footer-inner { max-width: 1080px; margin: 0 auto; padding: 1.25rem 1.5rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; color: var(--muted); font-size: .88rem; }
+.footer-inner { max-width: 1080px; margin: 0 auto; padding: 1.25rem 1.5rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; color: var(--muted); font-size: .88rem; flex-wrap: wrap; }
+.footer-links { display: inline-flex; align-items: center; gap: .5rem; }
+
+/* Plain document page (/terms) */
+.doc { max-width: 740px; margin: 0 auto; padding: 3.5rem 1.5rem 4.5rem; }
+.doc h1 { font-size: clamp(1.75rem, 3.5vw, 2.25rem); font-weight: 300; letter-spacing: -0.015em; margin: 0 0 .5rem; line-height: 1.2; color: var(--ink); }
+.doc-meta { margin: 0 0 1.75rem; color: var(--muted); font-size: .9rem; }
+.doc h2 { font-size: 1.3rem; font-weight: 400; margin: 2.25rem 0 .65rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--ink); }
+.doc h3 { font-size: 1.02rem; font-weight: 600; margin: 1.35rem 0 .4rem; color: var(--ink); }
+.doc p { margin: 0 0 .9rem; color: var(--body); font-size: .96rem; line-height: 1.7; }
+.doc ul { margin: 0 0 1rem; padding-left: 1.3rem; color: var(--body); font-size: .95rem; line-height: 1.68; }
+.doc li { margin-bottom: .45rem; }
+.doc code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .88em; background: var(--panel); padding: .08rem .3rem; border-radius: 3px; color: var(--ink); }
+.doc-table-wrap { overflow-x: auto; margin: .75rem 0 1rem; }
+.doc-table { width: 100%; border-collapse: collapse; font-size: .9rem; line-height: 1.55; }
+.doc-table th, .doc-table td { text-align: left; vertical-align: top; padding: .6rem .75rem; border-bottom: 1px solid var(--line); color: var(--body); }
+.doc-table th { font-weight: 600; color: var(--ink); background: var(--panel); border-top: 1px solid var(--line); }
 
 @media (max-width: 960px) {
   .hero-icons { display: none; }

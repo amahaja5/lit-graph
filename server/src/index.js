@@ -71,6 +71,9 @@ export function createApp({
     app.get(["/app", "/app/"], (_req, res) => {
       res.sendFile(path.join(frontendDir, "app.html"));
     });
+    app.get(["/terms", "/terms/"], (_req, res) => {
+      res.sendFile(path.join(frontendDir, "terms.html"));
+    });
   }
 
   app.use((error, req, res, _next) => {

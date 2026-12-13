@@ -20,6 +20,13 @@ test('the landing page is at /, the app at /app, SEO files are served, and unkno
     const app = await get(path);
     assert.equal(app.status, 200); assert.match(app.body, /id="citation-import"/); assert.match(app.body, /name="robots" content="noindex"/);
   }
+  for (const path of ['/terms', '/terms/']) {
+    const terms = await get(path);
+    assert.equal(terms.status, 200);
+    assert.match(terms.body, /<title>Terms of Service/);
+    assert.match(terms.body, /id="out-of-scope"/);
+    assert.match(terms.body, /id="data-lifecycle"/);
+  }
   assert.match((await get('/robots.txt')).body, /Sitemap: https:\/\/groundwork\.avijmahajan\.com\/sitemap\.xml/);
   assert.match((await get('/sitemap.xml')).body, /<loc>https:\/\/groundwork\.avijmahajan\.com\/<\/loc>/);
   assert.match((await get('/og-image.png')).type, /image\/png/);
