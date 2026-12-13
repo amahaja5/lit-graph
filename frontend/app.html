@@ -16,8 +16,7 @@
     <div class="app-shell">
       <header class="topbar">
         <div>
-          <h1><a href="/" class="home-link">Groundwork</a></h1>
-          <p class="tagline">Find the papers. Keep the references. Check the claims.</p>
+          <h1><a href="/" class="home-link">groundwork</a></h1>
         </div>
         <nav class="workspace-nav" aria-label="Workspace">
           <button type="button" data-workspace="explore" aria-pressed="true">Explore papers</button>
@@ -51,8 +50,8 @@
 
       <section id="manuscript-audit" class="audit-workspace" aria-labelledby="audit-title" hidden>
         <div class="audit-intro">
-          <div><p class="audit-eyebrow">CITATION AUDIT</p><h2 id="audit-title">Do the sources support the claim?</h2>
-          <p>Expand a manuscript’s citations, read the source evidence, and find claims that need a closer look.</p></div>
+          <div><h2 id="audit-title">Check citations</h2>
+          <p>Extract cited passages from a manuscript and check them against the PDFs in your Zotero library.</p></div>
           <span id="audit-connection" class="audit-badge">Checking connection</span>
         </div>
         <div id="audit-setup" class="audit-setup" hidden></div>
@@ -79,11 +78,17 @@
             <p class="muted audit-disclosure">The manuscript PDF is sent to GROBID to find its citations and bibliography. Each cited claim and the retrieved source passages are sent to TypeSafe, which judges whether the passages support the claim. Results stay in this browser session unless downloaded.</p>
           </section>
           <section class="audit-guide panel-card">
-            <h3>Evidence you can inspect</h3>
-            <ol><li><strong>Review the citation inventory.</strong> Check that passages resolve to the right bibliography entries and versions.</li>
-            <li><strong>Check the cited claims.</strong> See each source’s support and the combined assessment for citations grouped together.</li>
-            <li><strong>Follow the evidence.</strong> Open quoted passages, inspect PDF pages, and export the findings.</li></ol>
-            <p class="audit-scope">Missing full text stays unverified. This checks support in retrieved passages; it does not independently validate experiments or certify printed page numbers.</p>
+            <h3>How checking works</h3>
+            <ol><li>Review the extracted citation inventory and confirm passages point to the right bibliography entries.</li>
+            <li>Run the check to compare each cited claim against passages from your Zotero PDFs (or public arXiv PDFs).</li>
+            <li>Inspect the quoted passages and page numbers directly, or download a report.</li></ol>
+            <ul class="audit-verdict-list">
+              <li><span class="audit-badge supported">Supported</span> Retrieved passages back the claim, including numbers and scope.</li>
+              <li><span class="audit-badge partially_supported">Partially supported</span> Source backs part of the claim or adds qualifiers.</li>
+              <li><span class="audit-badge contradicted">Contradicted</span> Retrieved passages conflict with the claim.</li>
+              <li><span class="audit-badge">Insufficient evidence</span> Full text is missing or retrieved passages do not address the claim.</li>
+            </ul>
+            <p class="audit-scope">Checks support in retrieved passages only; it does not validate experiments or certify printed page numbers.</p>
           </section>
         </div>
         <p id="audit-status" class="audit-status" role="status" aria-live="polite">Add a manuscript to begin.</p>
@@ -99,7 +104,8 @@
 
       <section id="citation-import" class="audit-workspace import-workspace" aria-labelledby="import-title" hidden>
         <div class="import-head">
-          <div><p class="audit-eyebrow">MANUSCRIPT → ZOTERO</p><h2 id="import-title">Give your references a home.</h2></div>
+          <div><h2 id="import-title">Import references</h2>
+          <p class="muted">Extract a manuscript’s bibliography and save matched entries to a Zotero collection.</p></div>
           <div class="import-account" aria-label="Zotero account">
             <p id="import-zotero-status">Sign in with an allowed Zotero account to use the app.</p>
             <p id="import-connection-status" class="muted" role="status">Checking server setup…</p>
@@ -186,7 +192,7 @@
           </div>
           <svg id="graph-svg" class="graph-svg" role="img" aria-label="Literature graph visualization"></svg>
           <div id="graph-empty" class="graph-empty">
-            Enter a Semantic Scholar paper identifier to begin exploring.
+            Enter a DOI, arXiv, PubMed, NBER, or Semantic Scholar identifier to begin.
           </div>
         </section>
 

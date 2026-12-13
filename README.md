@@ -1,8 +1,8 @@
 # Groundwork
 
-Find the papers. Keep the references. Check the claims.
+A citation companion for Zotero.
 
-Explore the literature around a paper, collect references in Zotero, and check that a manuscript's citations support its claims. Built on the Semantic Scholar Graph API, Zotero, GROBID and TypeSafe.
+Explore the literature around a paper, import manuscript bibliographies into Zotero, and check citations against your Zotero PDFs. Built on the Semantic Scholar Graph API, Zotero, GROBID and TypeSafe.
 
 ## Overview
 

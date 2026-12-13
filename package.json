@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Find the papers, keep the references in Zotero, and check the claims they support.",
+  "description": "Explore citation graphs, import manuscript bibliographies into Zotero, and check citations against your Zotero PDFs.",
   "scripts": {
     "dev": "node server/src/index.js",
     "server": "node server/src/index.js",

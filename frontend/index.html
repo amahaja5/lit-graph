@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Groundwork: explore papers, import references into Zotero, check citations</title>
-    <meta name="description" content="Groundwork maps the literature around a paper, imports a manuscript's bibliography into Zotero, and checks whether each cited source supports the claim, with quotes and page numbers." />
+    <meta name="description" content="Groundwork is a tool for Zotero users to explore citation graphs, import manuscript bibliographies into Zotero, and check citations against the PDFs in your library." />
     <link rel="canonical" href="https://groundwork.avijmahajan.com/" />
     <meta name="theme-color" content="#cc2936" />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
@@ -13,12 +13,12 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Groundwork" />
     <meta property="og:url" content="https://groundwork.avijmahajan.com/" />
-    <meta property="og:title" content="Groundwork: find the papers, keep the references, check the claims" />
+    <meta property="og:title" content="Groundwork: a citation companion for Zotero" />
     <meta property="og:description" content="Explore the citation graph around a paper, import a manuscript's references into Zotero, and check that each citation supports its claim." />
     <meta property="og:image" content="https://groundwork.avijmahajan.com/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Groundwork: find the papers, keep the references, check the claims." />
+    <meta property="og:image:alt" content="Groundwork: a citation companion for Zotero." />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
       {
@@ -44,95 +44,247 @@
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28" /> Groundwork</a>
-      <nav aria-label="Site">
-        <a href="#how-it-works">How it works</a>
-        <a href="#zotero">Zotero</a>
-        <a href="#faq">FAQ</a>
-        <a class="button" id="open-app" href="/app">Open Groundwork</a>
-      </nav>
+      <div class="header-inner">
+        <a class="brand" href="/">groundwork</a>
+        <nav aria-label="Site">
+          <a href="#meet">Features</a>
+          <a href="#zotero">Zotero</a>
+          <a href="#notes">Notes</a>
+          <a href="/app">Open app</a>
+        </nav>
+      </div>
     </header>
 
     <main>
       <section class="hero">
-        <p class="eyebrow">For researchers who cite carefully</p>
-        <h1>Find the papers. Keep the references. Check the claims.</h1>
-        <p class="lede">Groundwork maps the literature around a paper, puts a manuscript's bibliography into your Zotero library, and checks whether each cited source actually supports the sentence that cites it, showing the quote and the page.</p>
-        <div class="actions">
-          <a class="button" href="/app">Open Groundwork</a>
-          <a class="button secondary request-access" href="#" hidden>Request access</a>
-          <a class="button secondary" href="#how-it-works">See how it works</a>
+        <div class="hero-icons" aria-hidden="true">
+          <!-- Speech / quote bubble (top left) -->
+          <svg class="hero-icon icon-quote" viewBox="0 0 48 48"><path d="M10 14a14 11 0 1 1 6 19l-7 4 2-8a11 11 0 0 1-1-15z" stroke="#d96b66"/></svg>
+          <!-- Article / newspaper (top right) -->
+          <svg class="hero-icon icon-paper" viewBox="0 0 48 48"><rect x="8" y="10" width="32" height="28" rx="2" stroke="#5bb3a9"/><path d="M14 17h10v9H14zm14 1h6m-6 4h6m-6 4h6M14 31h20" stroke="#5bb3a9"/></svg>
+          <!-- Stacked sheets (mid left) -->
+          <svg class="hero-icon icon-stack" viewBox="0 0 48 48"><rect x="13" y="9" width="24" height="30" rx="2" stroke="#6878c9"/><path d="M9 15v24a2 2 0 0 0 2 2h20" stroke="#6878c9"/></svg>
+          <!-- Graph nodes (mid right) -->
+          <svg class="hero-icon icon-graph" viewBox="0 0 48 48"><circle cx="14" cy="24" r="4" stroke="#5897c9"/><circle cx="34" cy="14" r="4" stroke="#5897c9"/><circle cx="34" cy="34" r="4" stroke="#5897c9"/><path d="M18 22l12-6m-12 10l12 6" stroke="#5897c9"/></svg>
+          <!-- Open book (bottom left) -->
+          <svg class="hero-icon icon-book" viewBox="0 0 56 48"><path d="M28 14c-6-4-14-4-20-1v24c6-3 14-3 20 1 6-4 14-4 20-1V13c-6-3-14-3-20 1zm0 0v24" stroke="#5d8f7e"/><path d="M14 20c3-1 6-1 9 0m-9 6c3-1 6-1 9 0m10-6c3-1 6-1 9 0m-9 6c3-1 6-1 9 0" stroke="#5d8f7e"/></svg>
+          <!-- Small bookmark / podium (lower left) -->
+          <svg class="hero-icon icon-cite" viewBox="0 0 40 40"><path d="M11 10h18v4l-3 3v13h-12V17l-3-3zm5 10h8m-8 5h8" stroke="#6ea159"/></svg>
+          <!-- Table / bibliography grid (lower right) -->
+          <svg class="hero-icon icon-grid" viewBox="0 0 48 48"><rect x="8" y="10" width="32" height="28" rx="2" stroke="#6c83d1"/><path d="M8 19h32M8 28h32M19 10v28M29 10v28" stroke="#6c83d1"/></svg>
+          <!-- Envelope / PDF mail (far bottom right) -->
+          <svg class="hero-icon icon-mail" viewBox="0 0 48 48"><rect x="7" y="12" width="34" height="24" rx="2" stroke="#9e5858"/><path d="M8 14l16 12 16-12" stroke="#9e5858"/></svg>
         </div>
-        <p class="access" id="access-note">Exploring papers is open to everyone. Importing references and checking citations need a Zotero sign-in from an approved account.</p>
-        <p class="contact-line" id="contact-line" hidden>Questions? <a id="contact-email">Send me an email</a>.</p>
-      </section>
 
-      <section id="how-it-works" class="steps" aria-labelledby="how-title">
-        <h2 id="how-title">How it works</h2>
-        <ol>
-          <li>
-            <span class="step-number">1</span>
-            <h3>Explore papers</h3>
-            <p>Start from a DOI, arXiv, PubMed or NBER identifier and see the paper's <strong>citation graph</strong>: the work it builds on and the work that cites it, ranked and laid out by year. Snowball outward one paper at a time.</p>
-            <p>Collect papers in a review cart, export BibTeX, or <strong>save the cart to a Zotero collection</strong> as a reading list.</p>
-          </li>
-          <li>
-            <span class="step-number">2</span>
-            <h3>Import references</h3>
-            <p>Upload a manuscript PDF and Groundwork <strong>extracts its bibliography</strong> with GROBID, matches each entry on Crossref (and arXiv papers on DataCite), and saves clear matches to a <strong>new Zotero collection</strong>. Anything uncertain waits for your review.</p>
-            <p>Then let Zotero's <em>Find Full Text</em> fetch the PDFs.</p>
-          </li>
-          <li>
-            <span class="step-number">3</span>
-            <h3>Check citations</h3>
-            <p>Groundwork finds every cited passage in the manuscript and reads the cited PDF from <strong>your Zotero library</strong>. It judges whether the source <strong>supports, partly supports or contradicts</strong> the claim, or doesn't say, and shows the passage and page it based that on, so you can verify it yourself.</p>
-          </li>
-        </ol>
-      </section>
-
-      <section id="zotero" class="split" aria-labelledby="zotero-title">
-        <div>
-          <h2 id="zotero-title">Built around your Zotero library</h2>
-          <p>Your references and PDFs stay in Zotero, where you already keep them. Groundwork signs in with Zotero, writes only to the collections it creates, reuses items you already have (matched by DOI), and reads the PDFs you've attached, including paywalled ones you have access to.</p>
+        <div class="hero-content">
+          <h1>A citation companion for Zotero</h1>
+          <p class="lede">Groundwork helps you map the literature around a paper, import bibliographies into Zotero, and check citations against your PDFs.</p>
+          <div class="hero-actions">
+            <a class="button" id="open-app" href="/app">Open Groundwork</a>
+          </div>
+          <p class="hero-note" id="access-note">Graph exploration is open to everyone. Zotero features require an approved account.</p>
+          <p class="hero-note" id="request-line" hidden>Need access for Zotero features? <a class="request-access" href="#">Request access</a>.</p>
         </div>
-        <div>
-          <h2>What gets sent where</h2>
-          <p>Manuscript PDFs go to Groundwork's GROBID service, which extracts the citations and bibliography. To check a citation, the claim and the retrieved source passages go to TypeSafe, which judges whether the passages support it. Reference strings and DOIs are looked up on Crossref and DataCite. Groundwork doesn't store your manuscript; unfinished work is lost when you close the page.</p>
+
+        <div class="hero-preview" aria-hidden="true">
+          <div class="preview-window">
+            <div class="preview-chrome">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="preview-tab">Explore papers</span>
+              <span class="preview-tab">Import references</span>
+              <span class="preview-tab active">Check citations</span>
+            </div>
+            <div class="preview-body">
+              <div class="preview-sidebar">
+                <div class="preview-folder active">My Library</div>
+                <div class="preview-folder">Draft references</div>
+                <div class="preview-folder">Working papers</div>
+                <div class="preview-folder">To Read</div>
+              </div>
+              <div class="preview-list">
+                <div class="preview-list-head"><span>Title</span><span>Creator</span><span>Year</span></div>
+                <div class="preview-row selected"><span>Attention Is All You Need</span><span>Vaswani et al.</span><span>2017</span></div>
+                <div class="preview-row"><span>BERT: Pre-training of Deep Bidirectional Transformers</span><span>Devlin et al.</span><span>2019</span></div>
+                <div class="preview-row"><span>Scaling Laws for Neural Language Models</span><span>Kaplan et al.</span><span>2020</span></div>
+                <div class="preview-row"><span>RoFormer: Enhanced Transformer with Rotary Position</span><span>Su et al.</span><span>2024</span></div>
+              </div>
+              <div class="preview-inspector">
+                <div class="preview-inspector-title">Citation check · p. 6</div>
+                <div class="preview-pill">Supported</div>
+                <div class="preview-meta"><span>DOI</span><span>10.48550/arXiv.1706.03762</span></div>
+                <div class="preview-meta"><span>Source</span><span>Zotero PDF attached</span></div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section id="faq" class="faq" aria-labelledby="faq-title">
-        <h2 id="faq-title">Questions</h2>
-        <details>
-          <summary>Do I need Zotero?</summary>
-          <p>Exploring papers works without it. Importing references and checking citations use your Zotero library, so you'll need a free Zotero account with file syncing to zotero.org for your PDFs.</p>
-        </details>
-        <details>
-          <summary>What does "supported" mean?</summary>
-          <p>That the retrieved passages of the cited source back the specific claim, including its numbers, qualifiers and scope. It is not a judgement that the source is correct. If the full text isn't available, Groundwork says so rather than guessing.</p>
-        </details>
-        <details>
-          <summary>How large can a manuscript be?</summary>
-          <p>Up to 3 MB and 80 references per import. Scanned PDFs need OCR first; split longer works into sections with their bibliographies.</p>
-        </details>
-        <details>
-          <summary>Which papers can it find?</summary>
-          <p>Exploring uses the Semantic Scholar Graph API. Reference matching uses Crossref, plus DataCite for arXiv preprints; papers outside both stay unresolved for you to review or add by hand.</p>
-        </details>
+      <section id="meet" class="showcase" aria-labelledby="meet-title">
+        <h2 id="meet-title" class="showcase-title">Meet Groundwork.</h2>
+
+        <div class="feature-row">
+          <div class="feature-text">
+            <h3>Trace the literature.</h3>
+            <p>Start from a DOI, arXiv, PubMed, or NBER identifier to see the papers a work builds on and the ones that cite it, laid out by year. Expand outward one paper at a time, collect references in a review cart, and export BibTeX or save the list to a Zotero collection.</p>
+          </div>
+          <div class="feature-art" aria-hidden="true">
+            <svg viewBox="0 0 380 230" class="wireframe">
+              <rect x="12" y="12" width="356" height="206" rx="6" fill="#f7f7f8" stroke="#e4e5e7"/>
+              <circle cx="28" cy="26" r="3.5" fill="#d8dade"/><circle cx="40" cy="26" r="3.5" fill="#d8dade"/><circle cx="52" cy="26" r="3.5" fill="#d8dade"/>
+              <line x1="12" y1="38" x2="368" y2="38" stroke="#e8e9eb"/>
+              <!-- Year columns -->
+              <line x1="80" y1="50" x2="80" y2="204" stroke="#eceeef" stroke-dasharray="3 3"/>
+              <line x1="150" y1="50" x2="150" y2="204" stroke="#eceeef" stroke-dasharray="3 3"/>
+              <line x1="220" y1="50" x2="220" y2="204" stroke="#eceeef" stroke-dasharray="3 3"/>
+              <!-- Graph edges -->
+              <g stroke="#cfd4dc" stroke-width="1.5" fill="none">
+                <path d="M74 88 C108 88, 118 124, 150 124"/>
+                <path d="M74 156 C108 156, 118 124, 150 124"/>
+                <path d="M150 124 C184 124, 188 84, 220 84"/>
+                <path d="M150 124 C184 124, 188 134, 220 134"/>
+                <path d="M150 124 C184 124, 188 176, 220 176"/>
+              </g>
+              <path d="M150 124 C184 124, 188 84, 220 84" stroke="#0069e0" stroke-width="1.8" fill="none"/>
+              <!-- Nodes -->
+              <circle cx="74" cy="88" r="8" fill="#d7dce3"/>
+              <circle cx="74" cy="156" r="7" fill="#d7dce3"/>
+              <circle cx="150" cy="124" r="11" fill="#cc2936"/>
+              <circle cx="220" cy="84" r="9" fill="#0069e0"/>
+              <circle cx="220" cy="134" r="7" fill="#d7dce3"/>
+              <circle cx="220" cy="176" r="8" fill="#d7dce3"/>
+              <!-- Sidecar card -->
+              <rect x="262" y="48" width="94" height="156" rx="4" fill="#fff" stroke="#e4e5e7"/>
+              <rect x="272" y="62" width="68" height="7" rx="2" fill="#cfd4dc"/>
+              <rect x="272" y="75" width="52" height="5" rx="2" fill="#e4e6ea"/>
+              <rect x="272" y="92" width="74" height="4" rx="2" fill="#eceeef"/>
+              <rect x="272" y="102" width="70" height="4" rx="2" fill="#eceeef"/>
+              <rect x="272" y="112" width="60" height="4" rx="2" fill="#eceeef"/>
+              <rect x="272" y="176" width="46" height="14" rx="3" fill="#cc2936" opacity=".88"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="feature-row reverse">
+          <div class="feature-text">
+            <h3>Import a bibliography.</h3>
+            <p>Upload a manuscript PDF and Groundwork extracts its reference list with GROBID, looks up entries on Crossref and DataCite, and saves clear matches to a new Zotero collection. Anything uncertain waits for your review, and Zotero's Find Full Text can fetch the PDFs from there.</p>
+          </div>
+          <div class="feature-art" aria-hidden="true">
+            <svg viewBox="0 0 380 230" class="wireframe">
+              <rect x="12" y="12" width="356" height="206" rx="6" fill="#f7f7f8" stroke="#e4e5e7"/>
+              <circle cx="28" cy="26" r="3.5" fill="#d8dade"/><circle cx="40" cy="26" r="3.5" fill="#d8dade"/><circle cx="52" cy="26" r="3.5" fill="#d8dade"/>
+              <line x1="12" y1="38" x2="368" y2="38" stroke="#e8e9eb"/>
+              <!-- Left collection pane -->
+              <rect x="12" y="38" width="92" height="180" fill="#fbfbfc"/>
+              <line x1="104" y1="38" x2="104" y2="218" stroke="#e8e9eb"/>
+              <rect x="24" y="54" width="58" height="6" rx="2" fill="#0069e0"/>
+              <rect x="30" y="70" width="52" height="5" rx="2" fill="#9fbdf0"/>
+              <rect x="30" y="84" width="46" height="5" rx="2" fill="#d4d7dc"/>
+              <rect x="30" y="98" width="56" height="5" rx="2" fill="#d4d7dc"/>
+              <rect x="24" y="124" width="44" height="5" rx="2" fill="#e2e4e8"/>
+              <rect x="24" y="138" width="58" height="5" rx="2" fill="#e2e4e8"/>
+              <!-- Reference rows -->
+              <rect x="112" y="48" width="246" height="26" rx="3" fill="#eaf2fd"/>
+              <rect x="122" y="57" width="132" height="7" rx="2" fill="#0069e0" opacity=".75"/>
+              <rect x="306" y="55" width="42" height="12" rx="3" fill="#dff3e4"/>
+
+              <rect x="122" y="88" width="148" height="6" rx="2" fill="#cfd4dc"/>
+              <rect x="306" y="85" width="42" height="12" rx="3" fill="#dff3e4"/>
+              <line x1="112" y1="106" x2="358" y2="106" stroke="#eceeef"/>
+
+              <rect x="122" y="118" width="122" height="6" rx="2" fill="#cfd4dc"/>
+              <rect x="306" y="115" width="42" height="12" rx="3" fill="#fff1cc"/>
+              <line x1="112" y1="136" x2="358" y2="136" stroke="#eceeef"/>
+
+              <rect x="122" y="148" width="154" height="6" rx="2" fill="#cfd4dc"/>
+              <rect x="306" y="145" width="42" height="12" rx="3" fill="#dff3e4"/>
+              <line x1="112" y1="166" x2="358" y2="166" stroke="#eceeef"/>
+
+              <rect x="122" y="178" width="136" height="6" rx="2" fill="#cfd4dc"/>
+              <rect x="306" y="175" width="42" height="12" rx="3" fill="#dff3e4"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="feature-row">
+          <div class="feature-text">
+            <h3>Check your citations.</h3>
+            <p>Groundwork finds each cited passage in your manuscript and reads the cited PDF from your Zotero library, with public arXiv PDFs as a fallback. It shows whether the retrieved passages support, partly support, or contradict the claim, alongside the exact quote and page number.</p>
+          </div>
+          <div class="feature-art" aria-hidden="true">
+            <svg viewBox="0 0 380 230" class="wireframe">
+              <!-- Monitor bezel like Zotero's "Cite in style." -->
+              <rect x="28" y="14" width="324" height="182" rx="8" fill="#f1f2f4"/>
+              <rect x="42" y="28" width="296" height="154" rx="2" fill="#fff" stroke="#e4e5e7"/>
+              <path d="M168 196h44l8 20h-60z" fill="#e8eaed"/>
+              <rect x="148" y="214" width="84" height="4" rx="2" fill="#dfe1e5"/>
+              <!-- Document page inside monitor -->
+              <rect x="58" y="44" width="128" height="122" fill="#fafafa" stroke="#eceeef"/>
+              <rect x="70" y="58" width="96" height="5" rx="2" fill="#d8dce2"/>
+              <rect x="70" y="70" width="104" height="5" rx="2" fill="#d8dce2"/>
+              <rect x="70" y="82" width="100" height="5" rx="2" fill="#0069e0" opacity=".28"/>
+              <rect x="70" y="94" width="76" height="5" rx="2" fill="#0069e0" opacity=".28"/>
+              <rect x="70" y="112" width="102" height="5" rx="2" fill="#e4e6ea"/>
+              <rect x="70" y="124" width="92" height="5" rx="2" fill="#e4e6ea"/>
+              <rect x="70" y="136" width="82" height="5" rx="2" fill="#e4e6ea"/>
+              <!-- Evidence popover overlapping -->
+              <rect x="172" y="58" width="150" height="96" rx="4" fill="#fff" stroke="#d5d9e0"/>
+              <rect x="172" y="58" width="150" height="18" rx="4" fill="#cc2936" opacity=".9"/>
+              <rect x="184" y="86" width="52" height="12" rx="3" fill="#dff3e4"/>
+              <rect x="244" y="89" width="44" height="6" rx="2" fill="#d5d9e0"/>
+              <rect x="184" y="108" width="124" height="5" rx="2" fill="#cfd4dc"/>
+              <rect x="184" y="120" width="116" height="5" rx="2" fill="#cfd4dc"/>
+              <rect x="184" y="132" width="94" height="5" rx="2" fill="#e2e5ea"/>
+            </svg>
+          </div>
+        </div>
+
+        <div id="zotero" class="feature-row reverse">
+          <div class="feature-text">
+            <h3>Stay in your Zotero library.</h3>
+            <p>Your references and PDFs stay in Zotero, where you already keep them. Groundwork signs in with Zotero, writes only to the collections it creates, reuses items you already have matched by DOI, and reads the PDFs you have attached, including paywalled articles from your institution.</p>
+          </div>
+          <div class="feature-art" aria-hidden="true">
+            <svg viewBox="0 0 380 230" class="wireframe">
+              <!-- Soft cloud silhouette echoing Zotero's "Stay in sync." -->
+              <path d="M98 186h188a42 42 0 0 0 8-83 58 58 0 0 0-110-18 46 46 0 0 0-86 24 38 38 0 0 0 0 77z" fill="#f3f4f6"/>
+              <!-- Zotero library card -->
+              <rect x="116" y="74" width="148" height="96" rx="6" fill="#fff" stroke="#e2e4e8"/>
+              <rect x="116" y="74" width="44" height="96" rx="6" fill="#fafafb"/>
+              <line x1="160" y1="74" x2="160" y2="170" stroke="#eceeef"/>
+              <rect x="126" y="92" width="24" height="5" rx="2" fill="#cc2936" opacity=".8"/>
+              <rect x="126" y="106" width="20" height="4" rx="2" fill="#d5d9e0"/>
+              <rect x="126" y="118" width="22" height="4" rx="2" fill="#d5d9e0"/>
+              <!-- Sync badge in center -->
+              <circle cx="212" cy="122" r="22" fill="#0069e0"/>
+              <path d="M204 120a9 9 0 0 1 15-4m1 8a9 9 0 0 1-15 4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+              <polyline points="216,112 220,116 215,118" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <polyline points="208,132 204,128 209,126" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
       </section>
 
-      <section class="cta">
-        <h2>Ground your next manuscript</h2>
-        <div class="actions">
-          <a class="button" href="/app">Open Groundwork</a>
-          <a class="button secondary request-access" href="#" hidden>Request access</a>
+      <section id="notes" class="notes" aria-labelledby="notes-title">
+        <h2 id="notes-title" class="sr-only">Notes and limits</h2>
+        <div class="notes-inner">
+          <div>
+            <h3>How your files are handled</h3>
+            <p>Manuscript PDFs are sent to Groundwork's GROBID service to extract citations and bibliographies. Reference strings and DOIs are looked up on Crossref and DataCite. When checking a citation, the claim and retrieved source passages are sent to TypeSafe, which judges whether the passages support it. Groundwork does not store your manuscript; unfinished work is cleared when you close the page.</p>
+          </div>
+          <div>
+            <h3>Scope and limits</h3>
+            <p>Exploring papers uses the Semantic Scholar Graph API and works without an account. Importing references and checking citations need a free Zotero account with file syncing enabled. Uploads can be up to 3 MB and 80 references; scanned PDFs need OCR first. A "supported" verdict means the retrieved passages back the specific claim, not that the cited source is correct, and missing full text stays unverified.</p>
+          </div>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <span>© 2026 Avi Mahajan</span>
-      <a href="/app">Open the app</a>
+      <div class="footer-inner">
+        <span>© 2026 Avi Mahajan<span id="contact-line" hidden> · <a id="contact-email">Email</a></span></span>
+        <a href="/app">Open Groundwork</a>
+      </div>
     </footer>
     <script type="module" src="/src/landing.js"></script>
   </body>
