@@ -34,6 +34,10 @@ export function createApp({
   const client = s2Client || createDefaultS2Client({ logger });
   const resolver = paperIdResolver || createPaperIdResolver({ s2Client: client, logger });
   const app = express();
+  app.use(['/api/import', '/api/audit', '/api/zotero'], (_req, res, next) => {
+    res.setHeader('Cache-Control', 'no-store');
+    next();
+  });
   app.use('/api/import', (req, res, next) => {
     try { requireAppAccess(req, { oauth: zoteroOAuth }); next(); } catch (error) { sendError(res, error); }
   });
@@ -123,7 +127,7 @@ function logInternalServerError(logger, req, error) {
 
   logger.error("Internal Server Error", {
     method: req?.method,
-    path: req?.originalUrl || req?.url,
+    path: String(req?.originalUrl || req?.url || "").split("?")[0],
     code: error?.code || "internal_error",
     status: error instanceof ProxyHttpError ? error.status : 500,
     upstreamStatus: error instanceof ProxyHttpError ? error.upstreamStatus : undefined,

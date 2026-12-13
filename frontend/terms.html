@@ -61,14 +61,14 @@
 
       <h3>In your browser</h3>
       <ul>
-        <li>Your uploaded manuscript, extracted citation inventory, review cart, and check results live only in browser memory for the current tab.</li>
+        <li>Your uploaded manuscript, extracted citation inventory, review cart, and check results live only in browser memory for the current tab; no manuscript or library data is stored in <code>localStorage</code>, <code>sessionStorage</code>, or <code>IndexedDB</code> (only a single non-personal warm-up timestamp may be kept in <code>sessionStorage</code> to avoid repeated GROBID wake-up pings).</li>
         <li>Refreshing or closing the tab clears unfinished work unless you explicitly export a file (BibTeX, RIS, Markdown, JSON) or save a collection to Zotero.</li>
         <li>API responses for authentication, bibliography import, and citation checking are served with <code>Cache-Control: no-store</code>.</li>
       </ul>
 
       <h3>Zotero authentication and access</h3>
       <ul>
-        <li>When you sign in with Zotero (OAuth 1.0a), Groundwork requests write access so it can create new collections and save items you approve. Groundwork only writes to collections it creates and reuses existing items matched by DOI. Your manuscript PDF itself is not uploaded to Zotero.</li>
+        <li>When you sign in with Zotero (OAuth 1.0a), Groundwork requests personal library access with write permission so it can create new collections and save items you approve, without requesting access to your Zotero notes or group libraries. Groundwork only writes to collections it creates and reuses existing items matched by DOI (or Semantic Scholar ID when no DOI is available). Your manuscript PDF itself is not uploaded to Zotero.</li>
         <li>Your Zotero user ID, username, and OAuth key are stored only inside an encrypted (<code>AES-256-GCM</code>), <code>HttpOnly</code>, <code>Secure</code>, <code>SameSite=Lax</code> cookie in your browser, not in a server database.</li>
         <li>Sessions automatically expire after 8 hours (OAuth handshake tokens expire after 10 minutes).</li>
         <li>Signing out clears the cookie and revokes the key via the Zotero API. You can also revoke access at any time at <a href="https://www.zotero.org/settings/keys" target="_blank" rel="noopener noreferrer">zotero.org/settings/keys</a>.</li>
@@ -117,7 +117,7 @@
             <tr>
               <td>Check citations (sources)</td>
               <td>Library/item queries and PDF attachment reads</td>
-              <td>Zotero API (your library); arxiv.org (public fallback)</td>
+              <td>Zotero API (your library) and Zotero file storage redirects (<code>*.zotero.org</code> / <code>*.amazonaws.com</code>, without forwarding your Zotero API key); <code>arxiv.org</code> (public fallback)</td>
             </tr>
           </tbody>
         </table>
