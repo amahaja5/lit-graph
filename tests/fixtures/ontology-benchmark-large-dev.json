@@ -1,0 +1,3715 @@
+{
+  "version": 2,
+  "split": "large-dev",
+  "nowYear": 2026,
+  "generatedAt": "2026-12-15T06:07:14.823Z",
+  "description": "Combined curated dev split (30) + real-world ground-truth papers mined from arXiv, PubMed (MeSH), and NBER APIs.",
+  "cases": [
+    {
+      "id": "econ-game-crowding",
+      "group": "economics_ambiguous",
+      "query": "what are good modern theory papers on game theory and crowding",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "econ.TH",
+          "cs.GT"
+        ],
+        "jelPrefixAny": [
+          "C7",
+          "H4",
+          "D4"
+        ],
+        "nberAny": [
+          "Market Design",
+          "Public Economics"
+        ],
+        "usePubmed": false,
+        "style": "theory",
+        "yearRange": {
+          "minYear": 2020,
+          "maxYear": 2026
+        }
+      }
+    },
+    {
+      "id": "econ-crowded-trades",
+      "group": "economics_ambiguous",
+      "query": "recent asset pricing papers on crowded trades and liquidity",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics"
+        ],
+        "arxivAny": [
+          "q-fin.EC",
+          "q-fin.TR",
+          "q-fin.PM"
+        ],
+        "jelPrefixAny": [
+          "G1"
+        ],
+        "nberAny": [
+          "Asset Pricing"
+        ],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": {
+          "minYear": 2020,
+          "maxYear": 2026
+        }
+      }
+    },
+    {
+      "id": "econ-corp-bankruptcy",
+      "group": "economics",
+      "query": "corporate finance papers on bankruptcy and debt restructuring",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics"
+        ],
+        "arxivAny": [
+          "q-fin.GN",
+          "q-fin.EC",
+          "q-fin.RM"
+        ],
+        "jelPrefixAny": [
+          "G3"
+        ],
+        "nberAny": [
+          "Corporate Finance"
+        ],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "econ-labor-ai",
+      "group": "economics",
+      "query": "empirical labor economics papers on generative ai and worker productivity since 2022",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics"
+        ],
+        "arxivAny": [
+          "econ.GN"
+        ],
+        "jelPrefixAny": [
+          "J2",
+          "O3"
+        ],
+        "nberAny": [
+          "Labor Studies",
+          "Productivity, Innovation, and Entrepreneurship"
+        ],
+        "usePubmed": false,
+        "style": "empirical",
+        "yearRange": {
+          "minYear": 2022,
+          "maxYear": 2026
+        }
+      }
+    },
+    {
+      "id": "econ-did-econometrics",
+      "group": "economics",
+      "query": "survey of difference in differences estimators in econometrics",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics"
+        ],
+        "arxivAny": [
+          "econ.EM"
+        ],
+        "jelPrefixAny": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "survey",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "econ-social-choice-classic",
+      "group": "economics",
+      "query": "classic foundational theory papers on social choice and voting mechanisms",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics"
+        ],
+        "arxivAny": [
+          "econ.TH",
+          "cs.GT"
+        ],
+        "jelPrefixAny": [
+          "D7",
+          "D8"
+        ],
+        "nberAny": [
+          "Political Economy",
+          "Market Design"
+        ],
+        "usePubmed": false,
+        "style": "theory",
+        "yearRange": {
+          "minYear": 1950,
+          "maxYear": 2016
+        }
+      }
+    },
+    {
+      "id": "econ-monetary-inflation",
+      "group": "economics",
+      "query": "monetary policy and inflation expectations 2019-2024",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics"
+        ],
+        "arxivAny": [
+          "econ.GN"
+        ],
+        "jelPrefixAny": [
+          "E3",
+          "E5"
+        ],
+        "nberAny": [
+          "Monetary Economics",
+          "Economic Fluctuations and Growth"
+        ],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": {
+          "minYear": 2019,
+          "maxYear": 2024
+        }
+      }
+    },
+    {
+      "id": "econ-networks",
+      "group": "economics_ambiguous",
+      "query": "theoretical papers on social and economic networks and contagion",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics"
+        ],
+        "arxivAny": [
+          "econ.TH",
+          "cs.SI",
+          "physics.soc-ph"
+        ],
+        "jelPrefixAny": [
+          "D8",
+          "C7"
+        ],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "theory",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "cs-attention-transformers",
+      "group": "cs_ambiguous",
+      "query": "modern papers on sparse attention mechanisms in large language models",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.CL",
+          "cs.LG"
+        ],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": {
+          "minYear": 2020,
+          "maxYear": 2026
+        }
+      }
+    },
+    {
+      "id": "cs-zkp-crypto",
+      "group": "cs",
+      "query": "modern zero knowledge proofs and post-quantum cryptography",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.CR"
+        ],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": {
+          "minYear": 2020,
+          "maxYear": 2026
+        }
+      }
+    },
+    {
+      "id": "cs-mech-interp",
+      "group": "cs",
+      "query": "latest mechanistic interpretability papers on sparse autoencoders in LLMs",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.LG",
+          "cs.CL",
+          "cs.AI"
+        ],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": {
+          "minYear": 2024,
+          "maxYear": 2026
+        }
+      }
+    },
+    {
+      "id": "cs-distributed-consensus",
+      "group": "cs",
+      "query": "theoretical papers on byzantine fault tolerance and distributed consensus",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.DC"
+        ],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "theory",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "cs-computer-vision-3d",
+      "group": "cs",
+      "query": "recent neural radiance fields and 3d gaussian splatting in computer vision",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.CV",
+          "cs.GR"
+        ],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": {
+          "minYear": 2020,
+          "maxYear": 2026
+        }
+      }
+    },
+    {
+      "id": "cs-databases-query",
+      "group": "cs",
+      "query": "query optimization and vector indexing in relational databases",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.DB"
+        ],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "biomed-er-crowding",
+      "group": "biomed_ambiguous",
+      "query": "empirical studies on emergency department crowding and patient mortality",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine"
+        ],
+        "arxivAny": [],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": [
+          "N02",
+          "N04",
+          "N05",
+          "C23",
+          "E02"
+        ],
+        "usePubmed": true,
+        "style": "empirical",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "biomed-macromolecular-crowding",
+      "group": "biomed_ambiguous",
+      "query": "macromolecular crowding effects on protein folding and phase separation",
+      "expected": {
+        "s2FieldsAny": [
+          "Biology",
+          "Chemistry"
+        ],
+        "arxivAny": [
+          "q-bio.BM",
+          "cond-mat.soft"
+        ],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": [
+          "D12",
+          "G02",
+          "G03"
+        ],
+        "usePubmed": true,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "biomed-adhd-attention",
+      "group": "biomed_ambiguous",
+      "query": "clinical trials for attention deficit hyperactivity disorder therapies since 2021",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Psychology"
+        ],
+        "arxivAny": [],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": [
+          "F03",
+          "E02"
+        ],
+        "usePubmed": true,
+        "style": "empirical",
+        "yearRange": {
+          "minYear": 2021,
+          "maxYear": 2026
+        }
+      }
+    },
+    {
+      "id": "biomed-crispr-trials",
+      "group": "biomed",
+      "query": "CRISPR gene editing clinical trials since 2022",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology"
+        ],
+        "arxivAny": [
+          "q-bio.GN"
+        ],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": [
+          "G05",
+          "E05",
+          "D13"
+        ],
+        "usePubmed": true,
+        "style": "empirical",
+        "yearRange": {
+          "minYear": 2022,
+          "maxYear": 2026
+        }
+      }
+    },
+    {
+      "id": "biomed-cardio-rct",
+      "group": "biomed",
+      "query": "cardiovascular diseases randomized clinical trials",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine"
+        ],
+        "arxivAny": [],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": [
+          "C14"
+        ],
+        "usePubmed": true,
+        "style": "empirical",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "biomed-cancer-immuno",
+      "group": "biomed",
+      "query": "review of cancer immunotherapy and tumor microenvironment",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology"
+        ],
+        "arxivAny": [],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": [
+          "C04",
+          "E02",
+          "G12"
+        ],
+        "usePubmed": true,
+        "style": "survey",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "biomed-metabolic-networks",
+      "group": "biomed_ambiguous",
+      "query": "metabolic networks and flux balance analysis in bacteria",
+      "expected": {
+        "s2FieldsAny": [
+          "Biology"
+        ],
+        "arxivAny": [
+          "q-bio.MN"
+        ],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": [
+          "G03",
+          "B03"
+        ],
+        "usePubmed": true,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "phys-exoplanet",
+      "group": "physics_math",
+      "query": "exoplanet atmospheres spectroscopy since 2023",
+      "expected": {
+        "s2FieldsAny": [
+          "Physics"
+        ],
+        "arxivAny": [
+          "astro-ph.EP"
+        ],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": {
+          "minYear": 2023,
+          "maxYear": 2026
+        }
+      }
+    },
+    {
+      "id": "phys-quantum-gravity",
+      "group": "physics_math",
+      "query": "theoretical papers on quantum gravity and black hole entropy",
+      "expected": {
+        "s2FieldsAny": [
+          "Physics"
+        ],
+        "arxivAny": [
+          "gr-qc",
+          "hep-th"
+        ],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "theory",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "phys-superconductors",
+      "group": "physics_math",
+      "query": "unconventional superconductivity in twisted bilayer graphene",
+      "expected": {
+        "s2FieldsAny": [
+          "Physics",
+          "Materials Science"
+        ],
+        "arxivAny": [
+          "cond-mat.supr-con",
+          "cond-mat.mes-hall",
+          "cond-mat.str-el"
+        ],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "math-conformal-pred",
+      "group": "physics_math",
+      "query": "recent statistical theory papers on conformal prediction and distribution free inference",
+      "expected": {
+        "s2FieldsAny": [
+          "Mathematics",
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "stat.ME",
+          "stat.TH",
+          "stat.ML"
+        ],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "theory",
+        "yearRange": {
+          "minYear": 2020,
+          "maxYear": 2026
+        }
+      }
+    },
+    {
+      "id": "math-algebraic-geom",
+      "group": "physics_math",
+      "query": "sheaf cohomology and moduli spaces in algebraic geometry",
+      "expected": {
+        "s2FieldsAny": [
+          "Mathematics"
+        ],
+        "arxivAny": [
+          "math.AG"
+        ],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "math-convex-opt",
+      "group": "physics_math",
+      "query": "accelerated gradient descent and convex optimization",
+      "expected": {
+        "s2FieldsAny": [
+          "Mathematics",
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "math.OC",
+          "cs.LG"
+        ],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "cross-diffusion-drugs",
+      "group": "cross_disciplinary",
+      "query": "latest diffusion models for de novo protein design and drug discovery",
+      "expected": {
+        "s2FieldsAny": [
+          "Biology",
+          "Computer Science",
+          "Chemistry"
+        ],
+        "arxivAny": [
+          "q-bio.BM",
+          "cs.LG"
+        ],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": [
+          "D12",
+          "D27",
+          "E05"
+        ],
+        "usePubmed": true,
+        "style": "any",
+        "yearRange": {
+          "minYear": 2024,
+          "maxYear": 2026
+        }
+      }
+    },
+    {
+      "id": "cross-health-econ",
+      "group": "cross_disciplinary",
+      "query": "empirical health economics papers on hospital consolidation and insurance",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Medicine"
+        ],
+        "arxivAny": [
+          "econ.GN"
+        ],
+        "jelPrefixAny": [
+          "I1",
+          "L4"
+        ],
+        "nberAny": [
+          "Economics of Health",
+          "Insurance"
+        ],
+        "meshAny": [
+          "N03",
+          "N02"
+        ],
+        "usePubmed": true,
+        "style": "empirical",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "cross-climate-policy",
+      "group": "cross_disciplinary",
+      "query": "carbon pricing and renewable energy transition in environmental economics last 5 years",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Environmental Science"
+        ],
+        "arxivAny": [
+          "econ.GN"
+        ],
+        "jelPrefixAny": [
+          "Q4",
+          "Q5"
+        ],
+        "nberAny": [
+          "Environment and Energy Economics"
+        ],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": {
+          "minYear": 2021,
+          "maxYear": 2026
+        }
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_22090",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.22090",
+      "query": "Evolving Structural Unfairness Diagnosis in Dynamic Recommendation Graphs via Counterfactual Learning",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.LG"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_22080",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.22080",
+      "query": "Scaling Electronic Structure Prediction via Chemistry-Aware Graph Parallelism",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science",
+          "Physics"
+        ],
+        "arxivAny": [
+          "cs.LG",
+          "cs.DC",
+          "physics.chem-ph"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_22045",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.22045",
+      "query": "MuFASA - A Domain-Independent Framework for Rapid Prototyping of Multimodal Sensor Fusion Systems",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.LG",
+          "cs.RO"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21949",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21949",
+      "query": "WriTrace: Bridging Mediation Gaps in LLM-assisted Source-Grounded Authoring",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.CL"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_22103",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.22103",
+      "query": "VGGM-Nexus: Unified Visual Geometry-Grounded Model",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.CV",
+          "cs.RO"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_22096",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.22096",
+      "query": "AerialYield-T2M: A Dual-Modality Greenhouse Tomato Dataset with Six-Stage Ripeness Masks and Fruit Counts",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.CV"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_22041",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.22041",
+      "query": "DecepTIV: A Large-Scale Benchmark for Robust Detection of T2V and I2V Synthetic Videos",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.CV"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_22008",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.22008",
+      "query": "Novelty and Correctness: Task-Aligned Uncertainty Estimation in Vision-Language Models",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CV"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21950",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21950",
+      "query": "ELMA: Event-Based Visual Speaker Verification with Physics-Guided Replay Detection",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.CV",
+          "cs.CR"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21747",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21747",
+      "query": "ChronosDet: Toward Early-Stage Rug Pull Detection via Historical Lineage Tracing",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.CR",
+          "cs.LG"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21510",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21510",
+      "query": "Towards Automated Algebraic Side-Channel Analysis of Sequential Circuits",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.CR",
+          "cs.AR",
+          "cs.LO"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21478",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21478",
+      "query": "Poisoning the Test-Time Cache of Vision-Language Models",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.CV",
+          "cs.CR",
+          "cs.LG"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_20425",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.20425",
+      "query": "Clearline: Multi-Host Dynamic Vector Search on Non-Coherent CXL Memory",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.DB",
+          "cs.DC"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_20378",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.20378",
+      "query": "LogPoseCC: Cost-Efficient Concurrency Control Synthesis via Early Candidate Selection",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.DB"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_20240",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.20240",
+      "query": "BHASHAVEDA: Benchmarking Cultural Knowledge and Contextual Understanding Across Languages",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.CL",
+          "cs.DB"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21776",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21776",
+      "query": "Slurmtainer: Safer Agentic Supercomputer Use in Userland",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science",
+          "Physics"
+        ],
+        "arxivAny": [
+          "cs.DC",
+          "cs.AI",
+          "cs.MA",
+          "physics.comp-ph"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21773",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21773",
+      "query": "Stochastic Threshold Clocks: Quorum Quantiles and Critical Retry Timeouts",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science",
+          "Mathematics"
+        ],
+        "arxivAny": [
+          "cs.DC",
+          "math.PR"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21735",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21735",
+      "query": "Virtualizing Long-Context KV Caches with Multipole Far-Field Approximations: Zero-Sync GPU-LRU Offloading Beyond VRAM Limits",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.DC",
+          "cs.LG"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21520",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21520",
+      "query": "When Stable Explanations Disagree: Disentangling Within-Model an Cross-Model Shap Feature Ranking Stability in Tabular Classification",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.DC",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21412",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21412",
+      "query": "ST-DAG: Verified State-Transition DAG for Efficient Agentic Reinforcement Learning Rollouts",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.LG",
+          "cs.DC"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21385",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21385",
+      "query": "Semantic Feature Transferability for Federated Intrusion Detection in Heterogeneous IoMT Environments",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.CR",
+          "cs.DC"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21384",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21384",
+      "query": "PDCC: Deterministic Concurrency Control Without Prior Knowledge of Transaction Read-Write Sets",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.DC"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_22048",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.22048",
+      "query": "SumDiff: Sum-of-Costs Guided Diffusion for Collision-Free Motion Planning",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.RO"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21992",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21992",
+      "query": "Optimal Performance of Cooperative Energy-Replenishment in Robot Swarms",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.RO",
+          "cs.MA"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21936",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21936",
+      "query": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.RO",
+          "cs.HC"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21932",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21932",
+      "query": "Planar Formation Control on Trees is Convex in Lifted Coordinates",
+      "expected": {
+        "s2FieldsAny": [
+          "Engineering",
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "eess.SY",
+          "cs.RO"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21129",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21129",
+      "query": "Evaluating AI Assistants for Scientific Computing with Archi",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science",
+          "Physics"
+        ],
+        "arxivAny": [
+          "cs.IR",
+          "hep-ex"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_20320",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.20320",
+      "query": "-Smith: Workflow-Level Fuzzing for Agent Frameworks",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.SE",
+          "cs.AI",
+          "cs.PL"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_18795",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.18795",
+      "query": "KCert: A Verified Optimizing Compiler for GPU Kernels",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.PL",
+          "cs.DC",
+          "cs.LG"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_20987",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.20987",
+      "query": "Minimal Rational Synthesis (Extended Version)",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "cs.GT"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_20894",
+      "group": "cs",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.20894",
+      "query": "A Quantum Stochastic Walk Framework for Traffic User Equilibrium",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science",
+          "Physics"
+        ],
+        "arxivAny": [
+          "cs.GT",
+          "quant-ph"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21145",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21145",
+      "query": "Threshold sampling of the auroral electric field: coherent radar echo detection as a Cox process",
+      "expected": {
+        "s2FieldsAny": [
+          "Physics"
+        ],
+        "arxivAny": [
+          "physics.space-ph",
+          "astro-ph.EP",
+          "cond-mat.stat-mech",
+          "physics.data-an"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_20407",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.20407",
+      "query": "Gas concentration reduces scatter in Sunyaev-Zel'dovich and gas-mass proxies for galaxy cluster masses in MillenniumTNG",
+      "expected": {
+        "s2FieldsAny": [
+          "Physics"
+        ],
+        "arxivAny": [
+          "astro-ph.CO",
+          "astro-ph.GA",
+          "astro-ph.IM"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_20294",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.20294",
+      "query": "Astroparticle propagation in Lorentz-violating theories: interaction threshold effects",
+      "expected": {
+        "s2FieldsAny": [
+          "Physics"
+        ],
+        "arxivAny": [
+          "hep-ph",
+          "astro-ph.CO",
+          "astro-ph.HE",
+          "gr-qc"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_20217",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.20217",
+      "query": "The fraction of AGN at : constraints from the DAWN JWST Archive",
+      "expected": {
+        "s2FieldsAny": [
+          "Physics"
+        ],
+        "arxivAny": [
+          "astro-ph.GA",
+          "astro-ph.CO"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_20202",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.20202",
+      "query": "Squeezing all the Information out of the Bispectrum: Optimal Redshift Weighting for Primordial Non-Gaussianity",
+      "expected": {
+        "s2FieldsAny": [
+          "Physics"
+        ],
+        "arxivAny": [
+          "astro-ph.CO"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_20096",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.20096",
+      "query": "Double-Peaked Gravitational Waves from Relativistic Inflaton Oscillons",
+      "expected": {
+        "s2FieldsAny": [
+          "Physics"
+        ],
+        "arxivAny": [
+          "astro-ph.CO",
+          "gr-qc"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_20918",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.20918",
+      "query": "Quantum phase transition in a two-band superconductor with nonmagnetic impurities",
+      "expected": {
+        "s2FieldsAny": [
+          "Physics"
+        ],
+        "arxivAny": [
+          "cond-mat.supr-con"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_20224",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.20224",
+      "query": "Resolving the -pocket mystery in infinite-layer nickelates from first principles calculations and X-ray absorption spectroscopy",
+      "expected": {
+        "s2FieldsAny": [
+          "Physics"
+        ],
+        "arxivAny": [
+          "cond-mat.supr-con",
+          "cond-mat.str-el"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_19532",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.19532",
+      "query": "Field-direction dependent quasiparticle excitations originating from the gap anisotropy in the Kagome superconductor CsV3Sb5",
+      "expected": {
+        "s2FieldsAny": [
+          "Physics"
+        ],
+        "arxivAny": [
+          "cond-mat.supr-con",
+          "cond-mat.mtrl-sci",
+          "cond-mat.str-el"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_19461",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.19461",
+      "query": "Screening of the Out-of-Plane Coulomb Repulsion by Strong Correlations and Robustness of Superconductivity in Bilayer Nickelates",
+      "expected": {
+        "s2FieldsAny": [
+          "Physics"
+        ],
+        "arxivAny": [
+          "cond-mat.supr-con",
+          "cond-mat.str-el"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21958",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21958",
+      "query": "Analytical set-up for measuring the Infrared Spectral Emissivity of Materials at High Temperature and Microscale",
+      "expected": {
+        "s2FieldsAny": [
+          "Physics",
+          "Materials Science"
+        ],
+        "arxivAny": [
+          "physics.ins-det",
+          "astro-ph.IM",
+          "cond-mat.mtrl-sci"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_22109",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.22109",
+      "query": "Simultaneous CZ Gates on Overlapping Fluxonium Pairs",
+      "expected": {
+        "s2FieldsAny": [
+          "Physics"
+        ],
+        "arxivAny": [
+          "quant-ph"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21988",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21988",
+      "query": "Variable-Length Stop-Feedback Coding over Pure-State Binary Classical-Quantum Channels",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science",
+          "Physics"
+        ],
+        "arxivAny": [
+          "cs.IT",
+          "quant-ph"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_22055",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.22055",
+      "query": "Quantum Stokes and Anti-Stokes Scattering on Christ--Lee Kinks",
+      "expected": {
+        "s2FieldsAny": [
+          "Physics",
+          "Mathematics"
+        ],
+        "arxivAny": [
+          "nlin.SI",
+          "hep-th",
+          "math-ph"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_22035",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.22035",
+      "query": "On the branes behind scale-separated AdS flux vacua in massless IIA and their M-theory uplift",
+      "expected": {
+        "s2FieldsAny": [
+          "Physics"
+        ],
+        "arxivAny": [
+          "hep-th"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_22013",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.22013",
+      "query": "Massive Maass-Jacobi forms from Eisenstein series",
+      "expected": {
+        "s2FieldsAny": [
+          "Physics",
+          "Mathematics"
+        ],
+        "arxivAny": [
+          "hep-th",
+          "math.NT"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21975",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21975",
+      "query": "From to : rotating defect partition functions and Weyl anomalies",
+      "expected": {
+        "s2FieldsAny": [
+          "Physics"
+        ],
+        "arxivAny": [
+          "hep-th"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21474",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21474",
+      "query": "Gromov-Witten Theory of the Banana Manifold in Base Degree One",
+      "expected": {
+        "s2FieldsAny": [
+          "Mathematics"
+        ],
+        "arxivAny": [
+          "math.AG",
+          "math.SG"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21392",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21392",
+      "query": "Smoothing components of cusp singularities",
+      "expected": {
+        "s2FieldsAny": [
+          "Mathematics"
+        ],
+        "arxivAny": [
+          "math.AG",
+          "math.SG"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21197",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21197",
+      "query": "Motivic barcodes of complex six-spheres",
+      "expected": {
+        "s2FieldsAny": [
+          "Mathematics"
+        ],
+        "arxivAny": [
+          "math.CV",
+          "math.AG",
+          "math.GT",
+          "math.KT",
+          "math.SG"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21070",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21070",
+      "query": "Sharp bounds for solvable automorphism groups of curves in odd characteristic",
+      "expected": {
+        "s2FieldsAny": [
+          "Mathematics"
+        ],
+        "arxivAny": [
+          "math.AG"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21366",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21366",
+      "query": "When Predictive Loss Misranks Models: Model Selection and the Geometry of Decision Regret in Contextual Optimization",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science",
+          "Mathematics"
+        ],
+        "arxivAny": [
+          "cs.LG",
+          "math.OC"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21991",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21991",
+      "query": "Quantitative causal inference in terms of information flow through significance test",
+      "expected": {
+        "s2FieldsAny": [
+          "Computer Science",
+          "Mathematics"
+        ],
+        "arxivAny": [
+          "cs.AI",
+          "stat.ME"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21985",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21985",
+      "query": "Interactive Effects with a Fixed Number of Units: Identification and Estimation",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Mathematics",
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "econ.EM",
+          "stat.ME"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21755",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21755",
+      "query": "Network Priors for Bayesian Vector Autoregressions with Stochastic Volatility",
+      "expected": {
+        "s2FieldsAny": [
+          "Mathematics",
+          "Economics",
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "stat.ME",
+          "econ.EM"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21752",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21752",
+      "query": "Batch-stable Estimation and Inference for High-Dimensional Quantile Regression with Streaming Data",
+      "expected": {
+        "s2FieldsAny": [
+          "Mathematics",
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "stat.ME"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-arxiv-2612_21278",
+      "group": "physics_math",
+      "source": "arxiv",
+      "paperId": "ARXIV:2612.21278",
+      "query": "Notes to self: Dissecting self-written memory in language model planning",
+      "expected": {
+        "s2FieldsAny": [
+          "Mathematics",
+          "Computer Science"
+        ],
+        "arxivAny": [
+          "stat.ML",
+          "cs.LG"
+        ],
+        "usePubmed": false,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43173535",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43173535",
+      "query": "Clinical outcomes ofmutated breast cancer with or without subsequent ovarian cancer",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology"
+        ],
+        "meshAny": [
+          "C04",
+          "E02",
+          "G12",
+          "C15",
+          "E01"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43173483",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43173483",
+      "query": "Feasibility of delaying sentinel node biopsy in ductal carcinoma in situ patients undergoing mastectomy: a prospective trial",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology"
+        ],
+        "meshAny": [
+          "C04",
+          "E02",
+          "G12",
+          "C15",
+          "E01"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43173451",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43173451",
+      "query": "Increasing cancer stemness drives prostate cancer progression, plasticity, therapy resistance and poor patient survival",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology"
+        ],
+        "meshAny": [
+          "C04",
+          "E02",
+          "G12",
+          "C15",
+          "E01"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43173515",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43173515",
+      "query": "Updated Monitoring Practices for Direct Oral Anticoagulants in Older Adults with Atrial Fibrillation: A Quality Improvement Project",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine"
+        ],
+        "meshAny": [
+          "C14",
+          "E01",
+          "E02",
+          "E04",
+          "C23"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43173417",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43173417",
+      "query": "Mediterranean lifestyle and risk of recurrent cardiovascular events: a prospective study from the UK biobank",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine"
+        ],
+        "meshAny": [
+          "C14",
+          "E01",
+          "E02",
+          "E04",
+          "C23"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43173383",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43173383",
+      "query": "Association between chiropractic spinal manipulation and adverse vascular events of the head and neck: systematic review and meta-analysis",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine"
+        ],
+        "meshAny": [
+          "C14",
+          "E01",
+          "E02",
+          "E04",
+          "C23"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43173492",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43173492",
+      "query": "DNAH14 knockout mice as a model of chronic hydrocephalus: cilia and brain-related pathology",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology",
+          "Psychology"
+        ],
+        "meshAny": [
+          "C10",
+          "F03",
+          "E01",
+          "E02",
+          "A08"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43173326",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43173326",
+      "query": "EEG-Based Network and Microstate Alterations Associated with Depressive Symptoms in Multiple Sclerosis: An Exploratory Study",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology",
+          "Psychology"
+        ],
+        "meshAny": [
+          "C10",
+          "F03",
+          "E01",
+          "E02",
+          "A08"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43173206",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43173206",
+      "query": "Phosphoproteome modifications and cortical circuit dysfunction are linked to the early-stage progression of alpha-synuclein aggregation",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology",
+          "Psychology"
+        ],
+        "meshAny": [
+          "C10",
+          "F03",
+          "E01",
+          "E02",
+          "A08"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43173491",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43173491",
+      "query": "Airspace miR-146a levels correlate with mortality in mechanically ventilated patients",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine"
+        ],
+        "meshAny": [
+          "C08",
+          "C01",
+          "C02",
+          "C20",
+          "E02"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43172986",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43172986",
+      "query": "Presumed Primary Mediastinal Neoplasms of Southern Sea Otters (Enhydra lutris nereis) from California, USA",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine"
+        ],
+        "meshAny": [
+          "C08",
+          "C01",
+          "C02",
+          "C20",
+          "E02"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43172727",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43172727",
+      "query": "Rare presentation of chylothorax secondary to recurrent aortitis and aortic aneurysm",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine"
+        ],
+        "meshAny": [
+          "C08",
+          "C01",
+          "C02",
+          "C20",
+          "E02"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43172893",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43172893",
+      "query": "Hematogenous Polyostotic Bacterial Osteomyelitis in Two Juvenile Dogs",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology"
+        ],
+        "meshAny": [
+          "C01",
+          "B03",
+          "D27",
+          "E02",
+          "C23"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43172711",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43172711",
+      "query": "Left superior intercostal vein malposition of a left internal jugular haemodialysis catheter: a radiological pitfall",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology"
+        ],
+        "meshAny": [
+          "C01",
+          "B03",
+          "D27",
+          "E02",
+          "C23"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43171566",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43171566",
+      "query": "Case report: cure of multidrug-resistant Mycoplasma genitalium with tinidazole and minocycline",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology"
+        ],
+        "meshAny": [
+          "C01",
+          "B03",
+          "D27",
+          "E02",
+          "C23"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43173396",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43173396",
+      "query": "Epidemiology and clinical patterns of human bocavirus coinfections: a systematic review and meta-analysis",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology"
+        ],
+        "meshAny": [
+          "C02",
+          "B04",
+          "D20",
+          "G12",
+          "E02"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43172741",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43172741",
+      "query": "Sex differences in symptom networks among patients with chronic hepatitis B in China: a single-centre cross-sectional study",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology"
+        ],
+        "meshAny": [
+          "C02",
+          "B04",
+          "D20",
+          "G12",
+          "E02"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43173517",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43173517",
+      "query": "When Normal Isn't Safe: A Case of Euglycemic DKA with SGLT2 Therapy",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology"
+        ],
+        "meshAny": [
+          "C18",
+          "C19",
+          "G07",
+          "D27",
+          "E02"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43173225",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43173225",
+      "query": "Functional Dichotomy of Developmental Foxp3Treg Cell Subsets in the Visceral Adipose Tissue of Lean and Obese Mice",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology"
+        ],
+        "meshAny": [
+          "C18",
+          "C19",
+          "G07",
+          "D27",
+          "E02"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43172832",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43172832",
+      "query": "Dental management of a 3-year-old boy with glucose-6-phosphate dehydrogenase deficiency under general anesthesia: A case report",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology"
+        ],
+        "meshAny": [
+          "C18",
+          "C19",
+          "G07",
+          "D27",
+          "E02"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43173434",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43173434",
+      "query": "I feel like a pinball': patient experiences with a coordinated treatment model in dual diagnosis",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Psychology"
+        ],
+        "meshAny": [
+          "F03",
+          "F01",
+          "F04",
+          "E02",
+          "D27"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43173308",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43173308",
+      "query": "Therapeutic potential of psilocybin in obsessive-compulsive disorder: a systematic review of clinical evidence",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Psychology"
+        ],
+        "meshAny": [
+          "F03",
+          "F01",
+          "F04",
+          "E02",
+          "D27"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43172236",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43172236",
+      "query": "Intravesical knotting of a urinary catheter in a 93-year-old female patient with severe Alzheimer disease: A case report",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Psychology"
+        ],
+        "meshAny": [
+          "F03",
+          "F01",
+          "F04",
+          "E02",
+          "D27"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43173380",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43173380",
+      "query": "Identification of male-specific markers via 2b-RAD sequencing reveals an XX/XY sex determination system in Acrossocheilus longipinnis",
+      "expected": {
+        "s2FieldsAny": [
+          "Biology",
+          "Medicine"
+        ],
+        "meshAny": [
+          "G05",
+          "D13",
+          "E05",
+          "C16",
+          "G02"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43173457",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43173457",
+      "query": "Biological sex defines regulatory T-cell reprogramming trajectories in immune-related adverse events and autoimmunity",
+      "expected": {
+        "s2FieldsAny": [
+          "Biology",
+          "Medicine"
+        ],
+        "meshAny": [
+          "G12",
+          "C20",
+          "D12",
+          "D20",
+          "E02"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43173327",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43173327",
+      "query": "LncRNA OIP5-AS1 targets miR340/CD47 to promote cervical cancer progression and tumor immune escape",
+      "expected": {
+        "s2FieldsAny": [
+          "Biology",
+          "Medicine"
+        ],
+        "meshAny": [
+          "G12",
+          "C20",
+          "D12",
+          "D20",
+          "E02"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43172833",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43172833",
+      "query": "Haptoglobin as a multifaceted therapeutic agent targeting hemolysis-induced multi-organ injury",
+      "expected": {
+        "s2FieldsAny": [
+          "Biology",
+          "Medicine"
+        ],
+        "meshAny": [
+          "G12",
+          "C20",
+          "D12",
+          "D20",
+          "E02"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43172674",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43172674",
+      "query": "Anatomical niches shape early exhaustion programs in CD8 T cells",
+      "expected": {
+        "s2FieldsAny": [
+          "Biology",
+          "Medicine"
+        ],
+        "meshAny": [
+          "G12",
+          "C20",
+          "D12",
+          "D20",
+          "E02"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43171476",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43171476",
+      "query": "CD1a-mediated presentation of canonical microbial peptides to T cells",
+      "expected": {
+        "s2FieldsAny": [
+          "Biology",
+          "Medicine"
+        ],
+        "meshAny": [
+          "G12",
+          "C20",
+          "D12",
+          "D20",
+          "E02"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43171473",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43171473",
+      "query": "Extracellular salicylic acid activates immune signaling through cell-surface receptors",
+      "expected": {
+        "s2FieldsAny": [
+          "Biology",
+          "Medicine"
+        ],
+        "meshAny": [
+          "G12",
+          "C20",
+          "D12",
+          "D20",
+          "E02"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43173385",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43173385",
+      "query": "The significance of foot process effacement in renal prognosis and response to treatment in IgA nephropathy",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology"
+        ],
+        "meshAny": [
+          "C20",
+          "G12",
+          "E02",
+          "D27"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43172718",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43172718",
+      "query": "Bare lymphocyte syndrome type 1 complicated with extensive cutaneous ulcerations",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology"
+        ],
+        "meshAny": [
+          "C20",
+          "G12",
+          "E02",
+          "D27"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43172307",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43172307",
+      "query": "Analysis of incidence and related factors of primary membranous nephropathy with anemia in patients with normal renal function",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology"
+        ],
+        "meshAny": [
+          "C20",
+          "G12",
+          "E02",
+          "D27"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43172251",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43172251",
+      "query": "Cortical lesions with leptomeningeal enhancement in the AQP4-IgG-seropositive neuromyelitis optica spectrum disorder: A case report",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology"
+        ],
+        "meshAny": [
+          "C20",
+          "G12",
+          "E02",
+          "D27"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-pmid-43172250",
+      "group": "biomed",
+      "source": "pubmed",
+      "paperId": "PMID:43172250",
+      "query": "A rare cause of eosinophilia, myositis with probable myocarditis and suspected cerebral vasculitis: A case report",
+      "expected": {
+        "s2FieldsAny": [
+          "Medicine",
+          "Biology"
+        ],
+        "meshAny": [
+          "C20",
+          "G12",
+          "E02",
+          "D27"
+        ],
+        "usePubmed": true,
+        "forbidEcon": true
+      }
+    },
+    {
+      "id": "mined-nber-w36125",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36125",
+      "query": "Cross-asset Risk Allocation of Dealer Banks",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Asset Pricing",
+          "Corporate Finance",
+          "Behavioral Finance"
+        ],
+        "jelPrefixAny": [
+          "G1",
+          "G0",
+          "G2",
+          "G4"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36127",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36127",
+      "query": "The Shape of Beliefs: Forecast Skewness and Treasury Bonds",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Asset Pricing",
+          "Corporate Finance",
+          "Behavioral Finance"
+        ],
+        "jelPrefixAny": [
+          "G1",
+          "G0",
+          "G2",
+          "G4"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36089",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36089",
+      "query": "Structural Macroeconomics with AI Agents",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Asset Pricing",
+          "Corporate Finance",
+          "Behavioral Finance"
+        ],
+        "jelPrefixAny": [
+          "G1",
+          "G0",
+          "G2",
+          "G4"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36052",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36052",
+      "query": "Long-run Uncovered Interest Parity in Emerging Markets",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Asset Pricing",
+          "Corporate Finance",
+          "Behavioral Finance"
+        ],
+        "jelPrefixAny": [
+          "G1",
+          "G0",
+          "G2",
+          "G4"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36009",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36009",
+      "query": "Measuring the Impact of Impact Measurement",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Asset Pricing",
+          "Corporate Finance",
+          "Behavioral Finance"
+        ],
+        "jelPrefixAny": [
+          "G1",
+          "G0",
+          "G2",
+          "G4"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36116",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36116",
+      "query": "Human Capital Circulation among Israelis: Evidence from LinkedIn",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Corporate Finance",
+          "Asset Pricing",
+          "Industrial Organization"
+        ],
+        "jelPrefixAny": [
+          "G3",
+          "G2",
+          "G1",
+          "L2"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36108",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36108",
+      "query": "Interest Rate Caps, Corporate Lending, and Bank Market Power: Evidence from Bangladesh",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Corporate Finance",
+          "Asset Pricing",
+          "Industrial Organization"
+        ],
+        "jelPrefixAny": [
+          "G3",
+          "G2",
+          "G1",
+          "L2"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36032",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36032",
+      "query": "Clouds of Credit: Mapping the Financial Web Behind AI Compute",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Corporate Finance",
+          "Asset Pricing",
+          "Industrial Organization"
+        ],
+        "jelPrefixAny": [
+          "G3",
+          "G2",
+          "G1",
+          "L2"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w35969",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w35969",
+      "query": "Pollution Monitoring and the Pricing of Environmental Risk in Firms",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Corporate Finance",
+          "Asset Pricing",
+          "Industrial Organization"
+        ],
+        "jelPrefixAny": [
+          "G3",
+          "G2",
+          "G1",
+          "L2"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36088",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36088",
+      "query": "Where It All Begins: Eurodollars and International Monetary Policy Transmission under Bretton Woods",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Monetary Economics",
+          "Economic Fluctuations and Growth",
+          "International Finance and Macroeconomics"
+        ],
+        "jelPrefixAny": [
+          "E3",
+          "E4",
+          "E5",
+          "E6"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w35968",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w35968",
+      "query": "The Effects of Monetary Policy on Macroeconomic Expectations: High-Frequency Evidence from Prediction Markets",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Monetary Economics",
+          "Economic Fluctuations and Growth",
+          "International Finance and Macroeconomics"
+        ],
+        "jelPrefixAny": [
+          "E3",
+          "E4",
+          "E5",
+          "E6"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36115",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36115",
+      "query": "Public Paid Leave and Private Benefits: Evidence on Crowd-Out and Welfare",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Labor Studies",
+          "Economics of Education",
+          "Public Economics",
+          "Children and Families"
+        ],
+        "jelPrefixAny": [
+          "J0",
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J6"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36123",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36123",
+      "query": "In Heels and Backwards: The Economic Cost of Women Doing More for Less",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Labor Studies",
+          "Economics of Education",
+          "Public Economics",
+          "Children and Families"
+        ],
+        "jelPrefixAny": [
+          "J0",
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J6"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36128",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36128",
+      "query": "The Effects of Exposure to Waterborne Lead on AFQT Scores",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Labor Studies",
+          "Economics of Education",
+          "Public Economics",
+          "Children and Families"
+        ],
+        "jelPrefixAny": [
+          "J0",
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J6"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36087",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36087",
+      "query": "Optimal Immigration and Long-Run Growth",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Public Economics",
+          "Political Economy",
+          "Labor Studies",
+          "Urban Economics"
+        ],
+        "jelPrefixAny": [
+          "H0",
+          "H1",
+          "H2",
+          "H3",
+          "H4",
+          "H5",
+          "H6",
+          "H7",
+          "H8"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36100",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36100",
+      "query": "Social Security Math and Modeling: A Primer for Economists",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Public Economics",
+          "Political Economy",
+          "Labor Studies",
+          "Urban Economics"
+        ],
+        "jelPrefixAny": [
+          "H0",
+          "H1",
+          "H2",
+          "H3",
+          "H4",
+          "H5",
+          "H6",
+          "H7",
+          "H8"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36074",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36074",
+      "query": "The Impact of Medicare on Life Expectancy",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Public Economics",
+          "Political Economy",
+          "Labor Studies",
+          "Urban Economics"
+        ],
+        "jelPrefixAny": [
+          "H0",
+          "H1",
+          "H2",
+          "H3",
+          "H4",
+          "H5",
+          "H6",
+          "H7",
+          "H8"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36105",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36105",
+      "query": "The Center of the World Economy: Past, Present, and Future",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "International Trade and Investment",
+          "International Finance and Macroeconomics",
+          "Industrial Organization"
+        ],
+        "jelPrefixAny": [
+          "F1",
+          "F2",
+          "F6"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36117",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36117",
+      "query": "Rare Earth Supply Chains: Predatory Pricing for Strategic Dominance",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "International Trade and Investment",
+          "International Finance and Macroeconomics",
+          "Industrial Organization"
+        ],
+        "jelPrefixAny": [
+          "F1",
+          "F2",
+          "F6"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36103",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36103",
+      "query": "Optimal Tariffs with Trade Dynamics",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "International Trade and Investment",
+          "International Finance and Macroeconomics",
+          "Industrial Organization"
+        ],
+        "jelPrefixAny": [
+          "F1",
+          "F2",
+          "F6"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36063",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36063",
+      "query": "Trade Dynamics When Tariffs are not Tariffs",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "International Trade and Investment",
+          "International Finance and Macroeconomics",
+          "Industrial Organization"
+        ],
+        "jelPrefixAny": [
+          "F1",
+          "F2",
+          "F6"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w35942",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w35942",
+      "query": "Comparative Advantage and Economies of Scale under Uncertainty",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "International Finance and Macroeconomics",
+          "Monetary Economics",
+          "International Trade and Investment"
+        ],
+        "jelPrefixAny": [
+          "F3",
+          "F4",
+          "E4",
+          "E5"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w35928",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w35928",
+      "query": "Strategic Monetary Policy in Open Economies",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "International Finance and Macroeconomics",
+          "Monetary Economics",
+          "International Trade and Investment"
+        ],
+        "jelPrefixAny": [
+          "F3",
+          "F4",
+          "E4",
+          "E5"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36086",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36086",
+      "query": "Misallocation in Differentiated Product Markets: Evidence from Collusion under Uniform Pricing",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Industrial Organization",
+          "Market Design",
+          "Productivity, Innovation, and Entrepreneurship"
+        ],
+        "jelPrefixAny": [
+          "L1",
+          "L2",
+          "L4",
+          "L5",
+          "L6",
+          "L8",
+          "D4"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36037",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36037",
+      "query": "Designing Low Emission Zones: Theory and Evidence",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Industrial Organization",
+          "Market Design",
+          "Productivity, Innovation, and Entrepreneurship"
+        ],
+        "jelPrefixAny": [
+          "L1",
+          "L2",
+          "L4",
+          "L5",
+          "L6",
+          "L8",
+          "D4"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36013",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36013",
+      "query": "Irregular Demand: The Anti-Compromise Effect in the Field",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Industrial Organization",
+          "Market Design",
+          "Productivity, Innovation, and Entrepreneurship"
+        ],
+        "jelPrefixAny": [
+          "L1",
+          "L2",
+          "L4",
+          "L5",
+          "L6",
+          "L8",
+          "D4"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36062",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36062",
+      "query": "Food Systems and the Wealth of Nations: Food, Nitrogen, People and Power over Twelve Thousand Years",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Development Economics",
+          "Political Economy",
+          "Labor Studies",
+          "Public Economics"
+        ],
+        "jelPrefixAny": [
+          "O1",
+          "O2",
+          "O3",
+          "O4",
+          "I2",
+          "I3"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36077",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36077",
+      "query": "Intermediaries, Quality Incentives, and Upgrading along Supply Chains",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Development Economics",
+          "Political Economy",
+          "Labor Studies",
+          "Public Economics"
+        ],
+        "jelPrefixAny": [
+          "O1",
+          "O2",
+          "O3",
+          "O4",
+          "I2",
+          "I3"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36012",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36012",
+      "query": "Last-Mile Delivery and the Future of Foreign Aid",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Development Economics",
+          "Political Economy",
+          "Labor Studies",
+          "Public Economics"
+        ],
+        "jelPrefixAny": [
+          "O1",
+          "O2",
+          "O3",
+          "O4",
+          "I2",
+          "I3"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36061",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36061",
+      "query": "Lost in Transition: Financial Barriers to New Technologies",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Environment and Energy Economics",
+          "Public Economics",
+          "Industrial Organization"
+        ],
+        "jelPrefixAny": [
+          "Q4",
+          "Q5",
+          "Q2",
+          "Q3"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w35971",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w35971",
+      "query": "Coase Meets Negishi: Property Rights, Welfare Weights, and Distributional Consequences in Climate Economics",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Environment and Energy Economics",
+          "Public Economics",
+          "Industrial Organization"
+        ],
+        "jelPrefixAny": [
+          "Q4",
+          "Q5",
+          "Q2",
+          "Q3"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w35945",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w35945",
+      "query": "Homework in Climate Economics: Household Production, Environmental Preferences, and Climate Policy",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Environment and Energy Economics",
+          "Public Economics",
+          "Industrial Organization"
+        ],
+        "jelPrefixAny": [
+          "Q4",
+          "Q5",
+          "Q2",
+          "Q3"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36146",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36146",
+      "query": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Economics of Education",
+          "Labor Studies",
+          "Children and Families",
+          "Public Economics"
+        ],
+        "jelPrefixAny": [
+          "I2",
+          "J2",
+          "J1"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36101",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36101",
+      "query": "Pricing the Graduate Ladder: Years, Degrees, and the Measured Return to Education",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Economics of Education",
+          "Labor Studies",
+          "Children and Families",
+          "Public Economics"
+        ],
+        "jelPrefixAny": [
+          "I2",
+          "J2",
+          "J1"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36021",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36021",
+      "query": "Impacts of AI in Higher Education: A Panel Survey of Undergraduates",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Economics of Education",
+          "Labor Studies",
+          "Children and Families",
+          "Public Economics"
+        ],
+        "jelPrefixAny": [
+          "I2",
+          "J2",
+          "J1"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36029",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36029",
+      "query": "Childhood Learning and Adult Earnings in Four LMIC Cohorts",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Economics of Education",
+          "Labor Studies",
+          "Children and Families",
+          "Public Economics"
+        ],
+        "jelPrefixAny": [
+          "I2",
+          "J2",
+          "J1"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36106",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36106",
+      "query": "A Theory of Strategic Sovereignty",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Political Economy",
+          "Public Economics",
+          "Development Economics",
+          "Law and Economics"
+        ],
+        "jelPrefixAny": [
+          "D7",
+          "P1",
+          "H1",
+          "K4"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w36085",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w36085",
+      "query": "All the President's Congressmen: Partisan Bias in Congressional Economic Speeches",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Political Economy",
+          "Public Economics",
+          "Development Economics",
+          "Law and Economics"
+        ],
+        "jelPrefixAny": [
+          "D7",
+          "P1",
+          "H1",
+          "K4"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w35965",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w35965",
+      "query": "Income Inequality and Intergenerational Mobility in Russia: Trends, Sources, and Measurement",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Political Economy",
+          "Public Economics",
+          "Development Economics",
+          "Law and Economics"
+        ],
+        "jelPrefixAny": [
+          "D7",
+          "P1",
+          "H1",
+          "K4"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w35903",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w35903",
+      "query": "From Politics to Process: Evidence from Progressive Era Naturalizations",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Political Economy",
+          "Public Economics",
+          "Development Economics",
+          "Law and Economics"
+        ],
+        "jelPrefixAny": [
+          "D7",
+          "P1",
+          "H1",
+          "K4"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w35893",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w35893",
+      "query": "Affirmative Action in Centralized College Admissions Systems",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Market Design",
+          "Industrial Organization",
+          "Public Economics"
+        ],
+        "jelPrefixAny": [
+          "D4",
+          "C7",
+          "D8",
+          "L1"
+        ],
+        "usePubmed": false
+      }
+    },
+    {
+      "id": "mined-nber-w35658",
+      "group": "economics",
+      "source": "nber",
+      "paperId": "NBER:w35658",
+      "query": "Measuring the Welfare Gains from Cardinal-Preference Mechanisms in School Choice",
+      "expected": {
+        "s2FieldsAny": [
+          "Economics",
+          "Business",
+          "Political Science",
+          "Environmental Science"
+        ],
+        "nberAny": [
+          "Market Design",
+          "Industrial Organization",
+          "Public Economics"
+        ],
+        "jelPrefixAny": [
+          "D4",
+          "C7",
+          "D8",
+          "L1"
+        ],
+        "usePubmed": false
+      }
+    }
+  ]
+}

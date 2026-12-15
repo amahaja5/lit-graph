@@ -107,3 +107,25 @@ To prevent overfitting and benchmark leakage, **both splits were frozen on `exp/
 
 - **Merged to `main` for production (Vercel Serverless):** **Approach #1 (`exp/ontology-bm25-hierarchical`, `a3bdc92`)**. Groundwork deploys on Vercel Serverless Functions (250 MB unzipped bundle limit, read-only filesystem, zero-disk-write TOS invariant), making `@huggingface/transformers` + `onnxruntime-node` (~130–410 MB) unsuitable for direct bundling into `api/search/[action].js`. Approach #1 delivers `+22 pts` strict accuracy and a `4x` drop in PubMed false positives at `1.8 ms/query` with zero added runtime dependencies.
 - **Preserved for future ML microservice / hybrid upgrade:** Both `exp/ontology-dense-semantic` (`d4f436f`) and `exp/ontology-bitter-lesson` (`db60b58`) remain intact on their dedicated branches. If Groundwork adds a lightweight external embedding endpoint (e.g., hosted `bge-small` / Cloud Run sidecar), a **Reciprocal Rank Fusion hybrid of #1 BM25 + #2 Dense** (combining BM25's exact clinical/technical token recall with Dense's 75% polysemy-trap precision and 90.9% NBER recall) is the highest-leverage next step.
+
+---
+
+## 7. Scaled Real-World Benchmark (423 Queries) & Automated CI
+
+To tighten confidence intervals beyond the curated `30 dev / 50 test` benchmark (`±14%` CI on `n=50`), we added [`experiments/ontology/mine-benchmark.mjs`](../experiments/ontology/mine-benchmark.mjs) to harvest **343 real-world labeled papers** directly from authoritative APIs (**145 arXiv**, **92 PubMed MeSH**, **106 NBER Working Papers**), deterministically split `40/60` by `paperId` hash (zero paper/title overlap) and combined with the curated splits into:
+- **`large-dev` (165 queries):** [`tests/fixtures/ontology-benchmark-large-dev.json`](../tests/fixtures/ontology-benchmark-large-dev.json) (30 curated + 135 mined)
+- **`large-test` (258 queries):** [`tests/fixtures/ontology-benchmark-large-test.json`](../tests/fixtures/ontology-benchmark-large-test.json) (50 curated + 208 mined)
+
+### Head-to-Head on Scaled Splits (`large-dev` & `large-test`, Wilson 95% CIs)
+
+| Split | Approach | n | Macro | Strict Pass (95% CI) | S2@3 | arXiv@3 | JEL@3 (FP) | NBER@2 (FP) | MeSH@2 | PubMed F1 (FPR) | Latency |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| `large-dev` | **#1 BM25 (`main`)** | 165 | **56.5%** | **40.6%** (33.4–48.2%) | 75.8% | 52.4% | **48.1%** (8/109) | 34.0% (**0/109**) | **50.0%** | **78.6%** (5.8%) | **1.96 ms** |
+| `large-dev` | **#2 Dense (`bge-small`)** | 165 | 54.8% | 38.8% (31.7–46.4%) | **86.7%** | **60.7%** | 44.2% (**6/109**) | **44.0%** (6/109) | 29.5% | 63.8% (**2.5%**) | 8.12 ms |
+| `large-test` | **#1 BM25 (`main`)** | 258 | 46.0% | 27.9% (22.8–33.7%) | 70.9% | 46.1% | 36.8% (17/177) | 28.0% (**4/177**) | **24.6%** | **69.3%** (7.4%) | **1.91 ms** |
+| `large-test` | **#2 Dense (`bge-small`)** | 258 | **47.4%** | **32.9%** (27.5–38.9%) | **81.4%** | **50.8%** | **38.2%** (**7/177**) | **42.7%** (7/177) | 17.4% | 54.0% (**2.1%**) | 7.72 ms |
+
+**Key takeaway from scaling `n = 50 → 258`:** On real paper titles, `#2 Dense` pulls clearly ahead on **S2 (+10.5 pts)**, **NBER (+14.7 pts)**, **arXiv (+4.7 pts)**, **JEL FP rate (2.4x lower)**, and **PubMed FPR (3.5x lower)**, while `#1 BM25` retains a **+15.3 pt PubMed F1** and **+7.2 pt MeSH** advantage on specialist clinical titles—confirming that a future **BM25 + Cloud Run Dense hybrid** is strongly complementary.
+
+### Automated CI Workflow
+[`.github/workflows/ontology-benchmark.yml`](../.github/workflows/ontology-benchmark.yml) automatically runs `npm test` and evaluates all four splits (`dev`, `test`, `large-dev`, `large-test`) on PRs/pushes touching `lib/papers/**`, `experiments/ontology/**`, or benchmark fixtures, enforces non-regression gates, publishes a Markdown scorecard to the GitHub Actions job summary, and archives JSON reports for 30 days.

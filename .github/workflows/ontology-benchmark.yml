@@ -1,0 +1,69 @@
+name: Ontology Routing Benchmark & Tests
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "lib/papers/**"
+      - "experiments/ontology/**"
+      - "tests/fixtures/ontology-benchmark*.json"
+      - "tests/server/discover.test.js"
+      - "tests/server/termsCompliance.test.js"
+      - ".github/workflows/ontology-benchmark.yml"
+  pull_request:
+    paths:
+      - "lib/papers/**"
+      - "experiments/ontology/**"
+      - "tests/fixtures/ontology-benchmark*.json"
+      - "tests/server/discover.test.js"
+      - "tests/server/termsCompliance.test.js"
+      - ".github/workflows/ontology-benchmark.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-benchmark:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run full test & TOS compliance suite
+        run: npm test
+
+      - name: Run ontology benchmarks and enforce CI gates
+        run: |
+          mkdir -p benchmark-results
+          {
+            echo "## Ontology Routing Benchmark Scorecard"
+            echo ""
+            echo "| Split | n | Macro | Strict Pass (95% CI) | S2@3 | arXiv@3 | JEL@3 | NBER@2 | MeSH@2 | PubMed F1 (FPR) | Latency |"
+            echo "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"
+            node experiments/ontology/eval.mjs --split=dev --markdown --min-macro=0.85 --min-strict=0.80 --max-pubmed-fpr=0.05
+            node experiments/ontology/eval.mjs --split=test --markdown --min-macro=0.62 --min-strict=0.50 --max-pubmed-fpr=0.12
+            node experiments/ontology/eval.mjs --split=large-dev --markdown
+            node experiments/ontology/eval.mjs --split=large-test --markdown --max-pubmed-fpr=0.15
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          node experiments/ontology/eval.mjs --split=dev --json > benchmark-results/dev.json
+          node experiments/ontology/eval.mjs --split=test --json > benchmark-results/test.json
+          node experiments/ontology/eval.mjs --split=large-dev --json > benchmark-results/large-dev.json
+          node experiments/ontology/eval.mjs --split=large-test --json > benchmark-results/large-test.json
+
+      - name: Upload benchmark JSON artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ontology-benchmark-results
+          path: benchmark-results/*.json
+          retention-days: 30
