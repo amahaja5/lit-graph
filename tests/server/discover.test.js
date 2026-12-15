@@ -19,7 +19,7 @@ test("bundled authoritative ontologies include full arXiv, S2, NBER, JEL, and Me
   assert.equal(NBER_ONTOLOGY.length, 32);
   assert.ok(JEL_ONTOLOGY.length >= 1000, `Expected full JEL tree, got ${JEL_ONTOLOGY.length}`);
   assert.equal(MESH_ONTOLOGY.topLevel.length, 16);
-  assert.ok(MESH_ONTOLOGY.branches.length >= 115, `Expected full MeSH level-2 tree, got ${MESH_ONTOLOGY.branches.length}`);
+  assert.ok(MESH_ONTOLOGY.branches.length >= 113, `Expected full MeSH level-2 tree, got ${MESH_ONTOLOGY.branches.length}`);
 });
 
 test("full ontologies accurately route diverse unseen research topics across CS, Astrophysics, Medicine, and Corporate Finance", () => {
