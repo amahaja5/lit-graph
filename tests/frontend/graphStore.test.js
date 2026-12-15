@@ -69,3 +69,47 @@ test("GraphStore canExpand only allows unexplored or error", () => {
   store.setNodeState("seed", "error", { errorMessage: "boom" });
   assert.equal(store.canExpand("seed"), true);
 });
+
+test("GraphStore retains candidate pools, tracks Rocchio taste dirtiness, excludes dismissed nodes, and attaches Radio cousins", () => {
+  const store = new GraphStore();
+  store.setRoot(toPaperNode({ paperId: "seed", title: "Seed Paper", year: 2020 }, { isRoot: true }));
+  store.setNodeState("seed", "expanded");
+
+  store.setExpansionPool("seed", {
+    citations: [
+      makeCandidate({ relation: "citation", sourcePaperId: "seed", targetId: "c1", title: "Citing 1" }),
+      makeCandidate({ relation: "citation", sourcePaperId: "seed", targetId: "c2", title: "Citing 2" }),
+    ],
+    references: [
+      makeCandidate({ relation: "reference", sourcePaperId: "seed", targetId: "r1", title: "Ref 1" }),
+    ],
+  });
+  store.setRadioCandidates("seed", [
+    makeCandidate({ relation: "related", sourcePaperId: "seed", targetId: "rad1", title: "Unlinked Cousin" }),
+  ]);
+
+  store.reprojectFromPools({
+    selectCandidates: (list) => list.slice(0, 1),
+    selectRadio: (list) => list,
+  });
+
+  assert.equal(store.getNode("c1") != null, true);
+  assert.equal(store.getNode("c2"), null);
+  assert.equal(store.getNode("rad1") != null, true);
+  assert.ok(store.getLinks().some((l) => l.relation === "related" && l.target === "rad1"));
+
+  // Adding to review cart marks vibeDirty for 1-click Retune
+  assert.equal(store.vibeDirty, false);
+  store.toggleReviewCart("c1");
+  assert.equal(store.vibeDirty, true);
+
+  // Dismissing c1 removes it from cart and excludes it on reprojection
+  store.dismissNode("c1");
+  store.reprojectFromPools({
+    selectCandidates: (list, _rel, ctx) => list.filter((c) => !ctx.dismissedIds.has(c.targetPaper.paperId)),
+    selectRadio: (list) => list,
+  });
+  assert.equal(store.getNode("c1"), null);
+  assert.equal(store.getNode("c2") != null, true);
+  assert.equal(store.vibeDirty, false);
+});

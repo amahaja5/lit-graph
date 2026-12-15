@@ -120,6 +120,7 @@ export function createGraphRenderer({
         (update) => update,
         (exit) => exit.remove(),
       )
+      .classed("is-related", (d) => d.relation === "related")
       .classed("is-highlighted", (d) => isLinkHighlighted(d))
       .classed("is-faded", (d) => isLinkFaded(d));
 
@@ -200,6 +201,7 @@ export function createGraphRenderer({
 
   function updateClasses() {
     currentLinkSelection
+      .classed("is-related", (d) => d.relation === "related")
       .classed("is-highlighted", (d) => isLinkHighlighted(d))
       .classed("is-faded", (d) => isLinkFaded(d));
 

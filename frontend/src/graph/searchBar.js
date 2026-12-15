@@ -26,7 +26,7 @@ export function createSearchBar({ formEl, inputEl, submitBtnEl, statusEl, errorE
     if (isLocked) return;
     const value = inputEl.value.trim();
     if (!value) {
-      setError("Enter a paper identifier (DOI, ARXIV, PMID, NBER, or Semantic Scholar paperId).");
+      setError("Enter a topic, title, or paper identifier (DOI, ARXIV, PMID, NBER, or Semantic Scholar paperId).");
       return;
     }
     clearError();

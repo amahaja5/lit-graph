@@ -31,7 +31,7 @@
       <h2 id="what-it-does">1. What Groundwork does</h2>
       <p>Groundwork provides three tools:</p>
       <ul>
-        <li><strong>Explore papers</strong> — maps one-hop citation and reference neighborhoods around a seed identifier (DOI, arXiv, PubMed, NBER, or Semantic Scholar ID), with BibTeX export and Zotero collection saving.</li>
+        <li><strong>Explore papers</strong> — public visitors browse 3 static preloaded graph demos; approved accounts can search Semantic Scholar by topic or identifier, map citation/reference neighborhoods ranked by SPECTER2 semantic relatedness, discover unlinked cousin papers via Semantic Scholar Recommendations, search full-text critique/method passages, optionally classify citation stances with TypeSafe, export BibTeX, and save reading lists to Zotero.</li>
         <li><strong>Import references</strong> — extracts a manuscript PDF's bibliography with GROBID, resolves entries against Crossref and DataCite, and saves matched items to a new collection in your Zotero library.</li>
         <li><strong>Check citations</strong> — extracts in-text citations from a manuscript PDF, retrieves cited PDFs from your Zotero library (or public arXiv PDFs as a fallback), and checks whether retrieved passages support the citing sentence.</li>
       </ul>
@@ -42,7 +42,7 @@
       <ul>
         <li><strong>A manuscript host, cloud backup, or reference manager.</strong> Groundwork does not store your manuscripts, PDFs, notes, or reading lists. Your library lives in Zotero.</li>
         <li><strong>A review-article generator, ghostwriter, or prose editor.</strong> Groundwork does not draft literature reviews, rewrite manuscripts, or act as a general "chat with your PDF" assistant.</li>
-        <li><strong>A general literature search engine.</strong> Groundwork starts from explicit paper identifiers or an uploaded manuscript; it does not replace Google Scholar, Semantic Scholar, PubMed, or institutional discovery tools.</li>
+        <li><strong>A public literature search engine.</strong> Public visitors see only 3 static preloaded demos. Semantic Scholar topic/snippet search and recommendations are restricted to approved accounts within session-scoped exploration and do not replace Google Scholar, PubMed, or institutional discovery tools.</li>
         <li><strong>Peer review or scientific validation.</strong> Citation checks only assess whether retrieved passages from a cited source appear to back the specific claim as written. A "Supported" verdict does not mean the cited paper's methods, statistics, or conclusions are correct or replicated. PDF page indices are not certified printed page numbers. You remain solely responsible for verifying every citation before submission or publication.</li>
         <li><strong>A paywall bypass or full-text scraper.</strong> Groundwork does not scrape paywalled publisher sites. Accessing paywalled PDFs depends on files you already lawfully hold in your own Zotero library.</li>
         <li><strong>A multi-user collaboration or compliance archive.</strong> Groundwork does not maintain shared team workspaces, review histories, or permanent audit trails.</li>
@@ -95,9 +95,9 @@
           </thead>
           <tbody>
             <tr>
-              <td>Explore papers</td>
-              <td>Paper identifiers (DOI, arXiv, PMID, NBER, Semantic Scholar IDs)</td>
-              <td>Semantic Scholar Graph API; nber.org (for NBER IDs)</td>
+              <td>Explore papers (approved accounts)</td>
+              <td>Paper identifiers, search/snippet queries, and session paper IDs for embeddings/recommendations; optional citing-context excerpts for stance classification</td>
+              <td>Semantic Scholar Graph, Snippet &amp; Recommendations APIs (<code>api.semanticscholar.org</code>); <code>nber.org</code> (for NBER IDs); TypeSafe (<code>api.typesafe.ai</code>, only when you click Analyze stances)</td>
             </tr>
             <tr>
               <td>Save cart / Import</td>

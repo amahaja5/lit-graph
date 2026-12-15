@@ -1,6 +1,7 @@
 import { handleAudit } from '../../lib/audit/handler.js';
 import { createPaperHandler } from '../../lib/papers/handler.js';
-import { createDefaultS2Client, getAuditService } from '../../lib/setup.js';
+import { createSearchHandler } from '../../lib/papers/searchHandler.js';
+import { createDefaultS2Client, getAuditService, getTypeSafeClient } from '../../lib/setup.js';
 import { createZoteroOAuth } from '../../lib/auth/zoteroOAuth.js';
 import { requestSignal } from '../../lib/http/requestSignal.js';
 import { requireAppAccess } from '../../lib/auth/appAccess.js';
@@ -27,6 +28,7 @@ export function createApp({
   auditService,
   zoteroOAuth,
   citationImport,
+  typesafeClient,
   serveFrontend = true,
   frontendDir = DEFAULT_FRONTEND_DIR,
   logger = console,
@@ -34,7 +36,7 @@ export function createApp({
   const client = s2Client || createDefaultS2Client({ logger });
   const resolver = paperIdResolver || createPaperIdResolver({ s2Client: client, logger });
   const app = express();
-  app.use(['/api/import', '/api/audit', '/api/zotero'], (_req, res, next) => {
+  app.use(['/api/import', '/api/audit', '/api/zotero', '/api/search'], (_req, res, next) => {
     res.setHeader('Cache-Control', 'no-store');
     next();
   });
@@ -64,6 +66,14 @@ export function createApp({
     const route = `/api/paper/:paperId(*)${kind === 'paper' ? '' : `/${kind}`}`;
     app.all(route, (req, res) => handler(req, res, req.params.paperId, req.query));
   }
+
+  const searchHandler = createSearchHandler({
+    client,
+    typesafeClient: typesafeClient || getTypeSafeClient(),
+    oauth: zoteroOAuth,
+    logger,
+  });
+  app.all('/api/search/:action', (req, res) => searchHandler(req, res, req.params.action, req.query));
 
   app.all("/api/contact", (req, res) => handleContact(req, res));
 

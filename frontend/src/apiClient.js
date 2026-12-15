@@ -2,12 +2,17 @@ export const SEED_FIELDS = [
   "title",
   "authors",
   "year",
+  "publicationDate",
   "abstract",
+  "tldr",
   "citationCount",
   "influentialCitationCount",
   "referenceCount",
   "url",
   "venue",
+  "s2FieldsOfStudy",
+  "publicationTypes",
+  "externalIds",
 ].join(",");
 
 export const BIBTEX_FIELDS = [
@@ -26,23 +31,27 @@ export const IDENTIFIER_FIELDS = [
 
 export const CITATION_FIELDS = [
   "isInfluential",
+  "intents",
   "contexts",
   // For /citations and /references, paper fields are requested flat and returned
-  // nested under citingPaper/citedPaper by the API.
+  // nested under citingPaper/citedPaper by the API. Abstract is omitted here so
+  // 500-row expansion fetches stay fast; abstracts hydrate lazily on click.
   "title",
   "authors",
   "year",
-  "abstract",
+  "publicationDate",
   "citationCount",
   "influentialCitationCount",
   "referenceCount",
   "url",
   "venue",
+  "s2FieldsOfStudy",
+  "publicationTypes",
 ].join(",");
 
 export const REFERENCE_FIELDS = CITATION_FIELDS;
 
-export const DEFAULT_EXPANSION_LIMIT = 100;
+export const DEFAULT_EXPANSION_LIMIT = 500;
 
 export class ApiError extends Error {
   constructor(message, { code = "api_error", status, retryAfterSeconds } = {}) {
@@ -74,11 +83,12 @@ export function createApiClient({ baseUrl = "" } = {}) {
       }));
     },
 
-    async fetchCitations(paperId, { limit = DEFAULT_EXPANSION_LIMIT, offset = 0 } = {}) {
+    async fetchCitations(paperId, { limit = DEFAULT_EXPANSION_LIMIT, offset = 0, publicationDateOrYear = "" } = {}) {
       return requestJson(buildUrl(`${baseUrl}/api/paper/${encodePathParam(paperId)}/citations`, {
         fields: CITATION_FIELDS,
         limit,
         offset,
+        publicationDateOrYear,
       }));
     },
 
@@ -96,6 +106,56 @@ export function createApiClient({ baseUrl = "" } = {}) {
         client.fetchReferences(paperId, options),
       ]);
       return { citations, references };
+    },
+
+    async searchPapers(query, { year, publicationDateOrYear, minCitationCount, fieldsOfStudy, openAccessPdf, limit = 12, offset = 0 } = {}) {
+      return requestJson(buildUrl(`${baseUrl}/api/search/papers`, {
+        query,
+        year,
+        publicationDateOrYear,
+        minCitationCount,
+        fieldsOfStudy,
+        openAccessPdf,
+        limit,
+        offset,
+      }));
+    },
+
+    async autocompletePapers(query) {
+      return requestJson(buildUrl(`${baseUrl}/api/search/autocomplete`, { query }));
+    },
+
+    async searchSnippets(query, { year, publicationDateOrYear, minCitationCount, fieldsOfStudy, paperIds, limit = 15 } = {}) {
+      return requestJson(buildUrl(`${baseUrl}/api/search/snippets`, {
+        query,
+        year,
+        publicationDateOrYear,
+        minCitationCount,
+        fieldsOfStudy,
+        paperIds,
+        limit,
+      }));
+    },
+
+    async fetchEmbeddings(paperIds) {
+      return requestJson(`${baseUrl}/api/search/embeddings`, {
+        method: "POST",
+        body: { paperIds },
+      });
+    },
+
+    async fetchRadioRecommendations({ positivePaperIds, negativePaperIds = [], limit = 25 } = {}) {
+      return requestJson(`${baseUrl}/api/search/radio`, {
+        method: "POST",
+        body: { positivePaperIds, negativePaperIds, limit },
+      });
+    },
+
+    async classifyStances({ seedTitle, seedAbstract = "", candidates = [] } = {}) {
+      return requestJson(`${baseUrl}/api/search/stances`, {
+        method: "POST",
+        body: { seedTitle, seedAbstract, candidates },
+      });
     },
   };
   return client;

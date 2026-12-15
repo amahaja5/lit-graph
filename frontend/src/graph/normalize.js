@@ -25,13 +25,18 @@ export function normalizePaperRecord(paper) {
     paperId,
     title: asStringOrFallback(paper.title, "Untitled paper"),
     year: asIntOrNull(paper.year),
+    publicationDate: asStringOrNull(paper.publicationDate),
     abstract: asStringOrNull(paper.abstract),
+    tldr: extractTldr(paper.tldr),
     authors: normalizeAuthors(paper.authors),
     citationCount: asIntOrZero(paper.citationCount),
     influentialCitationCount: asIntOrZero(paper.influentialCitationCount),
     referenceCount: asIntOrZero(paper.referenceCount),
     url: asStringOrNull(paper.url),
     venue: asStringOrNull(paper.venue),
+    fieldsOfStudy: normalizeFieldsOfStudy(paper.s2FieldsOfStudy, paper.fieldsOfStudy),
+    publicationTypes: normalizeStringList(paper.publicationTypes),
+    externalIds: paper.externalIds && typeof paper.externalIds === "object" ? paper.externalIds : null,
     state: "unexplored",
     isRoot: false,
     isSelected: false,
@@ -64,6 +69,32 @@ export function normalizeReferenceBatch(sourcePaperId, batch) {
   });
 }
 
+export function normalizeRadioBatch(sourcePaperId, response) {
+  const rows = Array.isArray(response?.recommendedPapers)
+    ? response.recommendedPapers
+    : Array.isArray(response?.data)
+      ? response.data
+      : [];
+  const candidates = [];
+  const seen = new Set();
+
+  for (const raw of rows) {
+    const targetPaper = normalizePaperRecord(raw);
+    if (!targetPaper || targetPaper.paperId === sourcePaperId || seen.has(targetPaper.paperId)) continue;
+    seen.add(targetPaper.paperId);
+    candidates.push({
+      relation: "related",
+      sourcePaperId,
+      targetPaper,
+      isInfluential: false,
+      intents: [],
+      contexts: [],
+    });
+  }
+
+  return { candidates };
+}
+
 export function candidateToPaperNode(candidate) {
   if (!candidate?.targetPaper) return null;
   return { ...candidate.targetPaper };
@@ -89,6 +120,7 @@ export function candidateToGraphLink(candidate) {
     target,
     relation: candidate.relation,
     isInfluential: Boolean(candidate.isInfluential),
+    intents: Array.isArray(candidate.intents) ? candidate.intents : [],
     contextsCount: Array.isArray(candidate.contexts) ? candidate.contexts.length : 0,
   };
 }
@@ -106,6 +138,7 @@ function normalizeExpansionBatch({ relation, sourcePaperId, batch, nestedKey }) 
       sourcePaperId,
       targetPaper: nestedPaper,
       isInfluential: Boolean(item?.isInfluential),
+      intents: normalizeStringList(item?.intents),
       contexts: Array.isArray(item?.contexts) ? item.contexts.filter((c) => typeof c === "string") : [],
     });
   }
@@ -116,6 +149,50 @@ function normalizeExpansionBatch({ relation, sourcePaperId, batch, nestedKey }) 
     next: asIntOrNull(batch?.next),
     truncated: batch?.next != null,
   };
+}
+
+function extractTldr(raw) {
+  if (typeof raw === "string") return asStringOrNull(raw);
+  if (raw && typeof raw === "object") return asStringOrNull(raw.text);
+  return null;
+}
+
+function normalizeFieldsOfStudy(s2Fields, legacyFields) {
+  const out = [];
+  const seen = new Set();
+  const push = (val) => {
+    const text = asStringOrNull(val);
+    if (!text) return;
+    const key = text.toLowerCase();
+    if (seen.has(key)) return;
+    seen.add(key);
+    out.push(text);
+  };
+  if (Array.isArray(s2Fields)) {
+    for (const item of s2Fields) {
+      if (typeof item === "string") push(item);
+      else if (item && typeof item === "object") push(item.category);
+    }
+  }
+  if (Array.isArray(legacyFields)) {
+    for (const item of legacyFields) push(item);
+  }
+  return out;
+}
+
+function normalizeStringList(list) {
+  if (!Array.isArray(list)) return [];
+  const out = [];
+  const seen = new Set();
+  for (const item of list) {
+    const text = asStringOrNull(item);
+    if (!text) continue;
+    const key = text.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(text);
+  }
+  return out;
 }
 
 function asStringOrNull(value) {

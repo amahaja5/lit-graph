@@ -21,6 +21,7 @@ import { buildAuditExport } from '../../frontend/src/audit/auditState.js';
 import vercelZotero from '../../api/zotero/[action].js';
 import vercelImport from '../../api/import/[action].js';
 import vercelAudit from '../../api/audit/[action].js';
+import vercelSearch from '../../api/search/[action].js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const SECRET = '0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef';
@@ -177,6 +178,7 @@ test('TOS 4A: every auth, bibliography import, and citation-checking response ca
     ['vercel zotero', vercelZotero, { method: 'GET', query: { action: 'status' }, headers: { host: 'localhost' }, socket: { remoteAddress: '127.0.0.1' } }],
     ['vercel import', vercelImport, { method: 'GET', query: { action: 'status' }, headers: { host: 'localhost' }, socket: { remoteAddress: '127.0.0.1' } }],
     ['vercel audit', vercelAudit, { method: 'POST', query: { action: 'extract' }, headers: { host: 'localhost' }, socket: { remoteAddress: '127.0.0.1' }, body: 'null' }],
+    ['vercel search', vercelSearch, { method: 'GET', query: { action: 'papers' }, headers: { host: 'localhost' }, socket: { remoteAddress: '127.0.0.1' } }],
   ]) {
     const res = mockRes();
     await fn(req, res);

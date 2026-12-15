@@ -46,16 +46,24 @@
       </section>
 
       <form id="search-form" class="search-form" novalidate>
-          <label for="paper-id-input" class="sr-only">Semantic Scholar ID / DOI / arXiv ID / PubMed ID / NBER ID</label>
+          <label for="paper-id-input" class="sr-only">Topic, title, or paper identifier (DOI, arXiv, PubMed, NBER, Semantic Scholar ID)</label>
           <input
             id="paper-id-input"
             name="paperId"
             type="text"
-            placeholder="DOI:..., ARXIV:..., PMID:..., NBER:w12345"
+            placeholder="Search by topic, title, or ID (DOI:..., ARXIV:..., PMID:..., NBER:w12345)"
             autocomplete="off"
           />
-          <button id="search-submit" type="submit">Load Seed</button>
+          <button id="search-submit" type="submit">Search / Load</button>
       </form>
+
+      <section id="search-results-panel" class="search-results-panel" aria-label="Paper search results" hidden>
+        <div class="search-results-head">
+          <strong id="search-results-title">Search results</strong>
+          <button id="search-results-close" type="button" class="secondary">Close</button>
+        </div>
+        <ul id="search-results-list" class="search-results-list"></ul>
+      </section>
 
       <div id="global-status" class="global-status sr-only live-region" aria-live="polite"></div>
       <div id="global-error" class="global-error sr-only live-region" aria-live="assertive"></div>
@@ -179,11 +187,34 @@
               <button id="layout-mode-btn" type="button" class="secondary" aria-pressed="true">Year Layout: On</button>
               <button id="year-bars-btn" type="button" class="secondary" aria-pressed="true">Year Bars: On</button>
               <label class="toolbar-control" for="expansion-mode-select">
-                Expansion
+                Vibe
                 <select id="expansion-mode-select" class="toolbar-select">
-                  <option value="relevance">Top relevance</option>
-                  <option value="lesser_known_sample">Lesser-known sample</option>
+                  <option value="balanced" selected>Balanced Vibe</option>
+                  <option value="close">Close Cousins</option>
+                  <option value="bridges">Far Bridges</option>
+                  <option value="lesser_known_sample">Hidden Gems</option>
                 </select>
+              </label>
+              <label class="toolbar-control" for="focus-filter-select">
+                Focus
+                <select id="focus-filter-select" class="toolbar-select">
+                  <option value="all" selected>All angles</option>
+                  <option value="methodology">Methodology</option>
+                  <option value="critiques">Critiques &amp; replications</option>
+                </select>
+              </label>
+              <label class="toolbar-control" for="year-window-select">
+                Years
+                <select id="year-window-select" class="toolbar-select">
+                  <option value="" selected>All years</option>
+                  <option value="recent2">Last 2 yrs</option>
+                  <option value="recent5">Last 5 yrs</option>
+                  <option value="early3">First 3 yrs</option>
+                </select>
+              </label>
+              <label class="toolbar-control toolbar-checkbox" for="hide-surveys-toggle">
+                <input id="hide-surveys-toggle" type="checkbox" />
+                Hide surveys
               </label>
               <label class="toolbar-control" for="expansion-count-input">
                 Per Side
@@ -204,6 +235,15 @@
               <span id="graph-summary">No graph loaded</span>
             </div>
           </div>
+          <div id="graph-discovery-bar" class="graph-discovery-bar" hidden>
+            <div class="graph-discovery-actions">
+              <button id="retune-vibe-btn" type="button" class="secondary" hidden>Retune to my vibe</button>
+              <button id="paper-radio-btn" type="button" class="secondary">Paper Radio (unlinked cousins)</button>
+              <button id="analyze-stances-btn" type="button" class="secondary">Analyze stances</button>
+              <button id="fetch-slice-btn" type="button" class="secondary" hidden>Fetch year slice</button>
+            </div>
+            <span id="pool-summary" class="muted pool-summary"></span>
+          </div>
           <svg id="graph-svg" class="graph-svg" role="img" aria-label="Literature graph visualization"></svg>
           <div id="graph-empty" class="graph-empty">
             Enter a DOI, arXiv, PubMed, NBER, or Semantic Scholar identifier to begin.
@@ -216,14 +256,20 @@
             <div id="sidecar-empty" class="muted">Select a node to view metadata.</div>
             <div id="sidecar-content" class="sidecar-content" hidden>
               <h3 id="sidecar-title">Untitled</h3>
+              <div id="sidecar-reasons" class="vibe-reasons" hidden></div>
               <div id="sidecar-meta" class="meta-grid"></div>
               <p id="sidecar-authors" class="authors"></p>
+              <p id="sidecar-tldr" class="sidecar-tldr" hidden></p>
               <p id="sidecar-abstract" class="abstract"></p>
               <div class="sidecar-actions">
                 <button id="sidecar-expand-btn" type="button">Expand Node</button>
                 <button id="sidecar-review-btn" type="button">Add to Review</button>
+                <button id="sidecar-dismiss-btn" type="button" class="secondary" hidden>Less like this</button>
+                <button id="sidecar-snippets-btn" type="button" class="secondary" hidden>Find critiques &amp; passages</button>
                 <a id="sidecar-source-link" href="#" target="_blank" rel="noopener noreferrer">Open Source</a>
               </div>
+              <div id="sidecar-commentary" class="sidecar-commentary" hidden></div>
+              <div id="sidecar-snippets" class="sidecar-snippets" hidden></div>
               <div id="sidecar-state" class="muted"></div>
             </div>
           </section>
