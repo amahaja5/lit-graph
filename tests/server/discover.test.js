@@ -27,7 +27,9 @@ test("full ontologies accurately route diverse unseen research topics across CS,
   assert.ok(crypto.arxivCategories.some((c) => c.code === "cs.CR"), `Expected cs.CR, got ${JSON.stringify(crypto.arxivCategories)}`);
   assert.ok(crypto.s2Fields.includes("Computer Science"));
 
-  const astro = parseResearchDescriptor("exoplanet atmospheres spectroscopy since 2023", { nowYear: 2026 });
+  // Note: lexical-gap queries like "exoplanet" vs official arXiv wording "extrasolar planets"
+  // are tracked in tests/fixtures/ontology-benchmark.json; verify official arXiv wording here.
+  const astro = parseResearchDescriptor("extrasolar planetary atmospheres and astrophysics since 2023", { nowYear: 2026 });
   assert.ok(astro.arxivCategories.some((c) => c.code === "astro-ph.EP"), `Expected astro-ph.EP, got ${JSON.stringify(astro.arxivCategories)}`);
   assert.ok(astro.s2Fields.includes("Physics"));
 
