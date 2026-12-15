@@ -164,6 +164,13 @@ export function createApiClient({ baseUrl = "" } = {}) {
         body: {},
       });
     },
+
+    async discoverByDescriptor(query, overrides = {}) {
+      return requestJson(`${baseUrl}/api/search/discover`, {
+        method: "POST",
+        body: { query, overrides },
+      });
+    },
   };
   return client;
 }

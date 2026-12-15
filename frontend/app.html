@@ -19,6 +19,7 @@
           <h1><a href="/" class="home-link">groundwork</a></h1>
         </div>
         <nav class="workspace-nav" aria-label="Workspace">
+          <button id="nav-discover" type="button" data-workspace="discover" aria-pressed="false" hidden>Discover</button>
           <button type="button" data-workspace="explore" aria-pressed="true">Explore papers</button>
           <button type="button" data-workspace="import" aria-pressed="false">Import references</button>
           <button type="button" data-workspace="audit" aria-pressed="false">Check citations</button>
@@ -46,38 +47,72 @@
       </section>
 
       <form id="search-form" class="search-form" novalidate>
-          <label for="paper-id-input" class="sr-only">Topic, title, or paper identifier (DOI, arXiv, PubMed, NBER, Semantic Scholar ID)</label>
+          <label for="paper-id-input" class="sr-only">Semantic Scholar ID / DOI / arXiv ID / PubMed ID / NBER ID</label>
           <input
             id="paper-id-input"
             name="paperId"
             type="text"
-            placeholder="Search by topic, title, or ID (DOI:..., ARXIV:..., PMID:..., NBER:w12345)"
+            placeholder="DOI:..., ARXIV:..., PMID:..., NBER:w12345 (or type a research question to open Discover)"
             autocomplete="off"
           />
-          <button id="search-submit" type="submit">Search / Load</button>
+          <button id="search-submit" type="submit">Load Seed</button>
       </form>
 
-      <section id="search-results-panel" class="search-results-panel" aria-label="Paper search results" hidden>
-        <div class="search-results-head">
-          <strong id="search-results-title">Search results</strong>
-          <button id="search-results-close" type="button" class="secondary">Close</button>
-        </div>
-        <ul id="search-results-list" class="search-results-list"></ul>
-      </section>
-
-      <section id="wander-panel" class="wander-panel" aria-label="Wander your Zotero shelves" hidden>
-        <div class="wander-head">
+      <section id="discover-workspace" class="audit-workspace discover-workspace" aria-labelledby="discover-title" hidden>
+        <div class="discover-intro">
           <div>
-            <h3>Wander your Zotero shelves</h3>
-            <p id="wander-subtitle" class="muted">Serendipitous picks seeded from your personal Zotero library — never a generic feed.</p>
-          </div>
-          <div class="wander-head-actions">
-            <button id="wander-shuffle-btn" type="button" class="secondary">Shuffle shelves</button>
-            <button id="wander-close-btn" type="button" class="secondary">Close</button>
+            <h2 id="discover-title">Discover</h2>
+            <p class="muted">Find starting papers by natural-language description (routed through arXiv, JEL, PubMed &amp; Semantic Scholar ontologies) or wander serendipitous shelves seeded from your own Zotero library. Open any paper straight into the Explore graph.</p>
           </div>
         </div>
-        <p id="wander-status" class="muted wander-status" role="status" hidden></p>
-        <div id="wander-shelves" class="wander-shelves-grid"></div>
+
+        <section id="discover-gate" class="panel-card discover-gate" hidden>
+          <p><strong>Approved accounts only.</strong> Sign in with an approved Zotero account to use ontology discovery and Zotero shelf wandering.</p>
+          <button id="discover-gate-signin" type="button">Sign in with Zotero</button>
+        </section>
+
+        <div id="discover-body" class="discover-body" hidden>
+          <section class="panel-card discover-search-card" aria-label="Ontology paper discovery">
+            <h3>Find papers by description</h3>
+            <p class="muted">Describe a topic, era, and style — Groundwork maps your prompt to explicit scholarly ontologies and editable filters before querying Semantic Scholar, arXiv, and PubMed.</p>
+            <form id="discover-form" class="discover-form" novalidate>
+              <label for="discover-input" class="sr-only">Describe the papers you are looking for</label>
+              <input
+                id="discover-input"
+                type="text"
+                placeholder="e.g. what are good modern theory papers on game theory and crowding"
+                autocomplete="off"
+              />
+              <button id="discover-submit" type="submit">Discover</button>
+            </form>
+            <div id="discover-examples" class="discover-examples" aria-label="Example prompts">
+              <span class="muted">Try:</span>
+              <button type="button" class="secondary" data-example-query="what are good modern theory papers on game theory and crowding">Modern game theory &amp; crowding</button>
+              <button type="button" class="secondary" data-example-query="recent empirical economics papers on generative ai labor productivity">AI &amp; labor productivity</button>
+              <button type="button" class="secondary" data-example-query="CRISPR gene editing clinical trials since 2022">CRISPR clinical trials (2022+)</button>
+            </div>
+            <div id="discover-chips-wrap" class="discover-chips-wrap" hidden>
+              <span class="discover-chips-label">Ontology &amp; filters:</span>
+              <div id="discover-chips" class="discover-chips"></div>
+            </div>
+            <p id="discover-status" class="muted discover-status" role="status" aria-live="polite" hidden></p>
+            <ul id="discover-results" class="discover-results"></ul>
+          </section>
+
+          <section class="panel-card discover-wander-card" aria-label="Wander your Zotero shelves">
+            <div class="wander-head">
+              <div>
+                <h3>Wander your Zotero shelves</h3>
+                <p id="wander-subtitle" class="muted">Bookstore-style browsing seeded strictly from your own Zotero library — Author B-sides, cross-aisle intersections, and dusty corners revived recently.</p>
+              </div>
+              <div class="wander-head-actions">
+                <button id="wander-trigger-btn" type="button" class="secondary">Wander your Zotero shelves</button>
+              </div>
+            </div>
+            <p id="wander-status" class="muted wander-status" role="status" hidden></p>
+            <div id="wander-shelves" class="wander-shelves-grid"></div>
+          </section>
+        </div>
       </section>
 
       <div id="global-status" class="global-status sr-only live-region" aria-live="polite"></div>
@@ -199,7 +234,6 @@
           <div class="graph-toolbar">
             <div class="graph-toolbar-actions">
               <button id="reset-view-btn" type="button">Reset View</button>
-              <button id="wander-toolbar-btn" type="button" class="secondary" hidden>Wander Zotero</button>
               <button id="layout-mode-btn" type="button" class="secondary" aria-pressed="true">Year Layout: On</button>
               <button id="year-bars-btn" type="button" class="secondary" aria-pressed="true">Year Bars: On</button>
               <label class="toolbar-control" for="expansion-mode-select">
@@ -262,11 +296,7 @@
           </div>
           <svg id="graph-svg" class="graph-svg" role="img" aria-label="Literature graph visualization"></svg>
           <div id="graph-empty" class="graph-empty">
-            <p>Search by topic, enter a DOI / arXiv / PubMed / NBER ID, or browse shelves from your Zotero library.</p>
-            <div id="graph-empty-wander" class="graph-empty-wander" hidden>
-              <button id="wander-empty-btn" type="button" class="secondary">Wander your Zotero shelves</button>
-              <span class="muted">Author B-sides · Cross-aisle endcaps · Dusty corners</span>
-            </div>
+            Enter a DOI, arXiv, PubMed, NBER, or Semantic Scholar identifier to map its citation neighborhood — or open Discover to find starting papers by topic or Zotero shelves.
           </div>
         </section>
 
@@ -351,6 +381,7 @@
     </div>
 
     <!-- Workspaces load before main.js: its graph imports D3 from a CDN, and module scripts run in order. -->
+    <script type="module" src="/src/discover/discover.js"></script>
     <script type="module" src="/src/audit/manuscriptAudit.js"></script>
     <script type="module" src="/src/citation-import/citationImport.js"></script>
     <script type="module" src="/src/workspaces.js"></script>

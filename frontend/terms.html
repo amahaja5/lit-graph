@@ -29,9 +29,10 @@
       <p>By using Groundwork, you agree to these terms. Groundwork is a small, Zotero-connected research utility provided as-is for scholarly and personal use.</p>
 
       <h2 id="what-it-does">1. What Groundwork does</h2>
-      <p>Groundwork provides three tools:</p>
+      <p>Groundwork provides four workspaces (with Discover, Import, and Check restricted to approved accounts):</p>
       <ul>
-        <li><strong>Explore papers</strong> — public visitors browse 3 static preloaded graph demos; approved accounts can search Semantic Scholar by topic or identifier, wander serendipitous shelves seeded from their Zotero library (Author B-sides, cross-aisle endcaps, and dormant threads), map citation/reference neighborhoods ranked by SPECTER2 semantic relatedness, discover unlinked cousin papers via Semantic Scholar Recommendations, search full-text critique/method passages, optionally classify citation stances with TypeSafe, export BibTeX, and save reading lists to Zotero.</li>
+        <li><strong>Discover (approved accounts only)</strong> — maps natural-language research descriptions to scholarly ontologies (arXiv categories, JEL codes, PubMed/MeSH, and Semantic Scholar fields) to find grounded starting papers, and lets you wander serendipitous shelves seeded from your own Zotero library (Author B-sides, cross-aisle intersections, and dormant threads).</li>
+        <li><strong>Explore papers</strong> — public visitors browse 3 static preloaded graph demos; approved accounts map citation/reference neighborhoods ranked by SPECTER2 semantic relatedness, discover unlinked cousin papers via Semantic Scholar Recommendations, search full-text critique/method passages, optionally classify citation stances with TypeSafe, curate a user-guided review cart, export BibTeX, and save reading lists to Zotero.</li>
         <li><strong>Import references</strong> — extracts a manuscript PDF's bibliography with GROBID, resolves entries against Crossref and DataCite, and saves matched items to a new collection in your Zotero library.</li>
         <li><strong>Check citations</strong> — extracts in-text citations from a manuscript PDF, retrieves cited PDFs from your Zotero library (or public arXiv PDFs as a fallback), and checks whether retrieved passages support the citing sentence.</li>
       </ul>
@@ -95,9 +96,9 @@
           </thead>
           <tbody>
             <tr>
-              <td>Explore papers (approved accounts)</td>
-              <td>Paper identifiers, search/snippet queries, and session paper IDs for embeddings/recommendations; optional Zotero item identifiers (when you click Wander Zotero) and citing-context excerpts (when you click Analyze stances)</td>
-              <td>Semantic Scholar Graph, Snippet &amp; Recommendations APIs (<code>api.semanticscholar.org</code>); Zotero API (read-only sample when you click Wander Zotero); <code>nber.org</code> (for NBER IDs); TypeSafe (<code>api.typesafe.ai</code>, only when you click Analyze stances)</td>
+              <td>Discover &amp; Explore (approved accounts)</td>
+              <td>Paper identifiers, ontology/search/snippet queries, and session paper IDs for embeddings/recommendations; optional Zotero item identifiers (when you click Wander Zotero) and citing-context excerpts (when you click Analyze stances)</td>
+              <td>Semantic Scholar Graph, Snippet &amp; Recommendations APIs (<code>api.semanticscholar.org</code>); arXiv API (<code>export.arxiv.org</code>); PubMed E-utilities (<code>eutils.ncbi.nlm.nih.gov</code>); Zotero API (read-only sample when you click Wander Zotero); <code>nber.org</code> (for NBER IDs); TypeSafe (<code>api.typesafe.ai</code>, only when you click Analyze stances)</td>
             </tr>
             <tr>
               <td>Save cart / Import</td>

@@ -1,0 +1,436 @@
+{
+  "version": "1.0",
+  "nowYear": 2026,
+  "description": "Labeled cross-disciplinary ontology routing benchmark covering arXiv (155), JEL (1015), NBER (32), MeSH (135), and Semantic Scholar (23) — including ambiguous terms (crowding, attention, networks), temporal ranges, styles, and strict negative/abstention checks.",
+  "cases": [
+    {
+      "id": "econ-game-crowding",
+      "group": "economics_ambiguous",
+      "query": "what are good modern theory papers on game theory and crowding",
+      "expected": {
+        "s2FieldsAny": ["Economics", "Computer Science"],
+        "arxivAny": ["econ.TH", "cs.GT"],
+        "jelPrefixAny": ["C7", "H4", "D4"],
+        "nberAny": ["Market Design", "Public Economics"],
+        "usePubmed": false,
+        "style": "theory",
+        "yearRange": { "minYear": 2020, "maxYear": 2026 }
+      }
+    },
+    {
+      "id": "econ-crowded-trades",
+      "group": "economics_ambiguous",
+      "query": "recent asset pricing papers on crowded trades and liquidity",
+      "expected": {
+        "s2FieldsAny": ["Economics"],
+        "arxivAny": ["q-fin.EC", "q-fin.TR", "q-fin.PM"],
+        "jelPrefixAny": ["G1"],
+        "nberAny": ["Asset Pricing"],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": { "minYear": 2020, "maxYear": 2026 }
+      }
+    },
+    {
+      "id": "econ-corp-bankruptcy",
+      "group": "economics",
+      "query": "corporate finance papers on bankruptcy and debt restructuring",
+      "expected": {
+        "s2FieldsAny": ["Economics"],
+        "arxivAny": ["q-fin.GN", "q-fin.EC", "q-fin.RM"],
+        "jelPrefixAny": ["G3"],
+        "nberAny": ["Corporate Finance"],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "econ-labor-ai",
+      "group": "economics",
+      "query": "empirical labor economics papers on generative ai and worker productivity since 2022",
+      "expected": {
+        "s2FieldsAny": ["Economics"],
+        "arxivAny": ["econ.GN"],
+        "jelPrefixAny": ["J2", "O3"],
+        "nberAny": ["Labor Studies", "Productivity, Innovation, and Entrepreneurship"],
+        "usePubmed": false,
+        "style": "empirical",
+        "yearRange": { "minYear": 2022, "maxYear": 2026 }
+      }
+    },
+    {
+      "id": "econ-did-econometrics",
+      "group": "economics",
+      "query": "survey of difference in differences estimators in econometrics",
+      "expected": {
+        "s2FieldsAny": ["Economics"],
+        "arxivAny": ["econ.EM"],
+        "jelPrefixAny": ["C1", "C2", "C3"],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "survey",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "econ-social-choice-classic",
+      "group": "economics",
+      "query": "classic foundational theory papers on social choice and voting mechanisms",
+      "expected": {
+        "s2FieldsAny": ["Economics"],
+        "arxivAny": ["econ.TH", "cs.GT"],
+        "jelPrefixAny": ["D7", "D8"],
+        "nberAny": ["Political Economy", "Market Design"],
+        "usePubmed": false,
+        "style": "theory",
+        "yearRange": { "minYear": 1950, "maxYear": 2016 }
+      }
+    },
+    {
+      "id": "econ-monetary-inflation",
+      "group": "economics",
+      "query": "monetary policy and inflation expectations 2019-2024",
+      "expected": {
+        "s2FieldsAny": ["Economics"],
+        "arxivAny": ["econ.GN"],
+        "jelPrefixAny": ["E3", "E5"],
+        "nberAny": ["Monetary Economics", "Economic Fluctuations and Growth"],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": { "minYear": 2019, "maxYear": 2024 }
+      }
+    },
+    {
+      "id": "econ-networks",
+      "group": "economics_ambiguous",
+      "query": "theoretical papers on social and economic networks and contagion",
+      "expected": {
+        "s2FieldsAny": ["Economics"],
+        "arxivAny": ["econ.TH", "cs.SI", "physics.soc-ph"],
+        "jelPrefixAny": ["D8", "C7"],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "theory",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "cs-attention-transformers",
+      "group": "cs_ambiguous",
+      "query": "modern papers on sparse attention mechanisms in large language models",
+      "expected": {
+        "s2FieldsAny": ["Computer Science"],
+        "arxivAny": ["cs.CL", "cs.LG"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": { "minYear": 2020, "maxYear": 2026 }
+      }
+    },
+    {
+      "id": "cs-zkp-crypto",
+      "group": "cs",
+      "query": "modern zero knowledge proofs and post-quantum cryptography",
+      "expected": {
+        "s2FieldsAny": ["Computer Science"],
+        "arxivAny": ["cs.CR"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": { "minYear": 2020, "maxYear": 2026 }
+      }
+    },
+    {
+      "id": "cs-mech-interp",
+      "group": "cs",
+      "query": "latest mechanistic interpretability papers on sparse autoencoders in LLMs",
+      "expected": {
+        "s2FieldsAny": ["Computer Science"],
+        "arxivAny": ["cs.LG", "cs.CL", "cs.AI"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": { "minYear": 2024, "maxYear": 2026 }
+      }
+    },
+    {
+      "id": "cs-distributed-consensus",
+      "group": "cs",
+      "query": "theoretical papers on byzantine fault tolerance and distributed consensus",
+      "expected": {
+        "s2FieldsAny": ["Computer Science"],
+        "arxivAny": ["cs.DC"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "theory",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "cs-computer-vision-3d",
+      "group": "cs",
+      "query": "recent neural radiance fields and 3d gaussian splatting in computer vision",
+      "expected": {
+        "s2FieldsAny": ["Computer Science"],
+        "arxivAny": ["cs.CV", "cs.GR"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": { "minYear": 2020, "maxYear": 2026 }
+      }
+    },
+    {
+      "id": "cs-databases-query",
+      "group": "cs",
+      "query": "query optimization and vector indexing in relational databases",
+      "expected": {
+        "s2FieldsAny": ["Computer Science"],
+        "arxivAny": ["cs.DB"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "biomed-er-crowding",
+      "group": "biomed_ambiguous",
+      "query": "empirical studies on emergency department crowding and patient mortality",
+      "expected": {
+        "s2FieldsAny": ["Medicine"],
+        "arxivAny": [],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": ["N02", "N04", "N05", "C23", "E02"],
+        "usePubmed": true,
+        "style": "empirical",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "biomed-macromolecular-crowding",
+      "group": "biomed_ambiguous",
+      "query": "macromolecular crowding effects on protein folding and phase separation",
+      "expected": {
+        "s2FieldsAny": ["Biology", "Chemistry"],
+        "arxivAny": ["q-bio.BM", "cond-mat.soft"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": ["D12", "G02", "G03"],
+        "usePubmed": true,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "biomed-adhd-attention",
+      "group": "biomed_ambiguous",
+      "query": "clinical trials for attention deficit hyperactivity disorder therapies since 2021",
+      "expected": {
+        "s2FieldsAny": ["Medicine", "Psychology"],
+        "arxivAny": [],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": ["F03", "E02"],
+        "usePubmed": true,
+        "style": "empirical",
+        "yearRange": { "minYear": 2021, "maxYear": 2026 }
+      }
+    },
+    {
+      "id": "biomed-crispr-trials",
+      "group": "biomed",
+      "query": "CRISPR gene editing clinical trials since 2022",
+      "expected": {
+        "s2FieldsAny": ["Medicine", "Biology"],
+        "arxivAny": ["q-bio.GN"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": ["G05", "E05", "D13"],
+        "usePubmed": true,
+        "style": "empirical",
+        "yearRange": { "minYear": 2022, "maxYear": 2026 }
+      }
+    },
+    {
+      "id": "biomed-cardio-rct",
+      "group": "biomed",
+      "query": "cardiovascular diseases randomized clinical trials",
+      "expected": {
+        "s2FieldsAny": ["Medicine"],
+        "arxivAny": [],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": ["C14"],
+        "usePubmed": true,
+        "style": "empirical",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "biomed-cancer-immuno",
+      "group": "biomed",
+      "query": "review of cancer immunotherapy and tumor microenvironment",
+      "expected": {
+        "s2FieldsAny": ["Medicine", "Biology"],
+        "arxivAny": [],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": ["C04", "E02", "G12"],
+        "usePubmed": true,
+        "style": "survey",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "biomed-metabolic-networks",
+      "group": "biomed_ambiguous",
+      "query": "metabolic networks and flux balance analysis in bacteria",
+      "expected": {
+        "s2FieldsAny": ["Biology"],
+        "arxivAny": ["q-bio.MN"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": ["G03", "B03"],
+        "usePubmed": true,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "phys-exoplanet",
+      "group": "physics_math",
+      "query": "exoplanet atmospheres spectroscopy since 2023",
+      "expected": {
+        "s2FieldsAny": ["Physics"],
+        "arxivAny": ["astro-ph.EP"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": { "minYear": 2023, "maxYear": 2026 }
+      }
+    },
+    {
+      "id": "phys-quantum-gravity",
+      "group": "physics_math",
+      "query": "theoretical papers on quantum gravity and black hole entropy",
+      "expected": {
+        "s2FieldsAny": ["Physics"],
+        "arxivAny": ["gr-qc", "hep-th"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "theory",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "phys-superconductors",
+      "group": "physics_math",
+      "query": "unconventional superconductivity in twisted bilayer graphene",
+      "expected": {
+        "s2FieldsAny": ["Physics", "Materials Science"],
+        "arxivAny": ["cond-mat.supr-con", "cond-mat.mes-hall", "cond-mat.str-el"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "math-conformal-pred",
+      "group": "physics_math",
+      "query": "recent statistical theory papers on conformal prediction and distribution free inference",
+      "expected": {
+        "s2FieldsAny": ["Mathematics", "Computer Science"],
+        "arxivAny": ["stat.ME", "stat.TH", "stat.ML"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "theory",
+        "yearRange": { "minYear": 2020, "maxYear": 2026 }
+      }
+    },
+    {
+      "id": "math-algebraic-geom",
+      "group": "physics_math",
+      "query": "sheaf cohomology and moduli spaces in algebraic geometry",
+      "expected": {
+        "s2FieldsAny": ["Mathematics"],
+        "arxivAny": ["math.AG"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "math-convex-opt",
+      "group": "physics_math",
+      "query": "accelerated gradient descent and convex optimization",
+      "expected": {
+        "s2FieldsAny": ["Mathematics", "Computer Science"],
+        "arxivAny": ["math.OC", "cs.LG"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "cross-diffusion-drugs",
+      "group": "cross_disciplinary",
+      "query": "latest diffusion models for de novo protein design and drug discovery",
+      "expected": {
+        "s2FieldsAny": ["Biology", "Computer Science", "Chemistry"],
+        "arxivAny": ["q-bio.BM", "cs.LG"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": ["D12", "D27", "E05"],
+        "usePubmed": true,
+        "style": "any",
+        "yearRange": { "minYear": 2024, "maxYear": 2026 }
+      }
+    },
+    {
+      "id": "cross-health-econ",
+      "group": "cross_disciplinary",
+      "query": "empirical health economics papers on hospital consolidation and insurance",
+      "expected": {
+        "s2FieldsAny": ["Economics", "Medicine"],
+        "arxivAny": ["econ.GN"],
+        "jelPrefixAny": ["I1", "L4"],
+        "nberAny": ["Economics of Health", "Insurance"],
+        "meshAny": ["N03", "N02"],
+        "usePubmed": true,
+        "style": "empirical",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "cross-climate-policy",
+      "group": "cross_disciplinary",
+      "query": "carbon pricing and renewable energy transition in environmental economics last 5 years",
+      "expected": {
+        "s2FieldsAny": ["Economics", "Environmental Science"],
+        "arxivAny": ["econ.GN"],
+        "jelPrefixAny": ["Q4", "Q5"],
+        "nberAny": ["Environment and Energy Economics"],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": { "minYear": 2021, "maxYear": 2026 }
+      }
+    }
+  ]
+}
