@@ -30,7 +30,7 @@ export function createSidecar({
     if (contentEl) contentEl.hidden = true;
   }
 
-  function render(node, { canExpand = false } = {}) {
+  function render(node, { canExpand = false, expandLocked = false, demoExpandable = false } = {}) {
     if (!node) {
       clear();
       return;
@@ -53,11 +53,19 @@ export function createSidecar({
       sourceLinkEl.removeAttribute("href");
     }
 
-    const stateLabel = formatState(node);
+    const stateLabel = formatState(node, { expandLocked, demoExpandable });
     stateEl.textContent = stateLabel;
 
-    expandBtnEl.disabled = !canExpand;
-    expandBtnEl.textContent = node.state === "loading" ? "Expanding..." : node.state === "expanded" ? "Expanded" : "Expand Node";
+    expandBtnEl.disabled = expandLocked || !canExpand;
+    expandBtnEl.textContent = node.state === "loading"
+      ? "Expanding..."
+      : node.state === "expanded"
+        ? "Expanded"
+        : expandLocked
+          ? "Sign in to expand"
+          : demoExpandable
+            ? "Expand Node (Demo)"
+            : "Expand Node";
 
     reviewBtnEl.disabled = false;
     reviewBtnEl.textContent = node.isInReviewCart ? "Remove from Review" : "Add to Review";
@@ -91,7 +99,7 @@ function buildMetaChips(node) {
   });
 }
 
-function formatState(node) {
+function formatState(node, { expandLocked = false, demoExpandable = false } = {}) {
   if (node.state === "error") {
     return node.errorMessage ? `Expansion failed: ${node.errorMessage}` : "Expansion failed.";
   }
@@ -102,6 +110,12 @@ function formatState(node) {
     return "Loading citations and references...";
   }
   if (node.state === "unexplored") {
+    if (expandLocked) {
+      return "Demo mode: sign in with an approved Zotero account to expand live.";
+    }
+    if (demoExpandable) {
+      return "Preloaded demo expansion available. Click Expand Node (Demo) to explore a second hop.";
+    }
     return "Unexplored node. Click Expand Node to fetch first-page citations and references.";
   }
   return "";

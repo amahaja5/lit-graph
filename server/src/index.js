@@ -60,7 +60,7 @@ export function createApp({
   });
 
   for (const kind of ['citations', 'references', 'paper']) {
-    const handler = createPaperHandler(kind, { client, resolver, logger });
+    const handler = createPaperHandler(kind, { client, resolver, logger, oauth: zoteroOAuth });
     const route = `/api/paper/:paperId(*)${kind === 'paper' ? '' : `/${kind}`}`;
     app.all(route, (req, res) => handler(req, res, req.params.paperId, req.query));
   }

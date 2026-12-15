@@ -1,0 +1,2900 @@
+{
+  "meta": {
+    "key": "pmid",
+    "badge": "PMID",
+    "seedInput": "PMID:34265844",
+    "field": "Biology",
+    "capturedAt": "2026-12-15"
+  },
+  "paper": {
+    "paperId": "dc32a984b651256a8ec282be52310e6bd33d9815",
+    "title": "Highly accurate protein structure prediction with AlphaFold",
+    "year": 2021,
+    "abstract": "Proteins are essential to life, and understanding their structure can facilitate a mechanistic understanding of their function. Through an enormous experimental effort1–4, the structures of around 100,000 unique proteins have been determined5, but this represents a small fraction of the billions of known protein sequences6,7. Structural coverage is bottlenecked by the months to years of painstaking effort required to determine a single protein structure. Accurate computational approaches are needed to address this gap and to enable large-scale structural bioinformatics. Predicting the three-dimensional structure that a protein will adopt based solely on its amino acid sequence—the structure prediction component of the ‘protein folding problem’8—has been an important open research problem for more than 50 years9. Despite recent progress10–14, existing methods fall far short of atomic accuracy, especially when no homologous structure is available. Here we provide the first computational method that can regularly predict protein structures with atomic accuracy even in cases in which no similar structure is known. We validated an entirely redesigned version of our neural network-based model, AlphaFold, in the challenging 14th Critical Assessment of protein Structure Prediction (CASP14)15, demonstrating accuracy competitive with experimental structures in a majority of cases and greatly outperforming other methods. Underpinning the latest version of AlphaFold is a novel machine learning approach that incorporates physical and biological knowledge about protein structure, leveraging multi-sequence alignments, into the design of the deep learning algorithm. AlphaFold predicts protein structures with an accuracy competitive with experimental structures in the majority of cases using a novel deep learning architecture.",
+    "authors": [
+      {
+        "authorId": "47921134",
+        "name": "J. Jumper"
+      },
+      {
+        "authorId": "2115604214",
+        "name": "Richard Evans"
+      },
+      {
+        "authorId": "1863250",
+        "name": "Alexander Pritzel"
+      },
+      {
+        "authorId": "1484039896",
+        "name": "T. Green"
+      },
+      {
+        "authorId": "73776617",
+        "name": "Michael Figurnov"
+      },
+      {
+        "authorId": "1737326",
+        "name": "O. Ronneberger"
+      },
+      {
+        "authorId": "2119712884",
+        "name": "Kathryn Tunyasuvunakool"
+      },
+      {
+        "authorId": "144844239",
+        "name": "Russell Bates"
+      },
+      {
+        "authorId": "40501144",
+        "name": "A. Žídek"
+      },
+      {
+        "authorId": "13759734",
+        "name": "Anna Potapenko"
+      },
+      {
+        "authorId": "1392692054",
+        "name": "A. Bridgland"
+      },
+      {
+        "authorId": "1406288863",
+        "name": "Clemens Meyer"
+      }
+    ],
+    "citationCount": 42215,
+    "influentialCitationCount": 4347,
+    "referenceCount": 91,
+    "url": "https://www.semanticscholar.org/paper/dc32a984b651256a8ec282be52310e6bd33d9815",
+    "venue": "Nature"
+  },
+  "citations": {
+    "offset": 0,
+    "data": [
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "50ea16214f82311c99ace63d2fa1fdebecb0906c",
+          "title": "Microenvironment-aware adversarial refinement with semantic coupling for predicting mutational effects on protein-protein interactions",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2156396292",
+              "name": "Hua-Sen Jiang"
+            },
+            {
+              "authorId": "2120485871",
+              "name": "Xiang-Peng Bi"
+            },
+            {
+              "authorId": "2182677844",
+              "name": "Wen-Jian Ma"
+            },
+            {
+              "authorId": "2374355830",
+              "name": "Xiao-Yu Huang"
+            },
+            {
+              "authorId": "2228976538",
+              "name": "Jie Nie"
+            },
+            {
+              "authorId": "145815630",
+              "name": "Z. Wei"
+            },
+            {
+              "authorId": "7671146",
+              "name": "Shu-Gang Zhang"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 29,
+          "url": "https://www.semanticscholar.org/paper/50ea16214f82311c99ace63d2fa1fdebecb0906c",
+          "venue": "Pattern Recognition"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "73e29770d119b23dc9cbbe28c73c0a0d432a43ba",
+          "title": "Making ambidexterity dynamic: An adaptive strategy of switching between structural and contextual designs",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2142961556",
+              "name": "Shailendra Kumar"
+            },
+            {
+              "authorId": "12550415",
+              "name": "V. Sreekumar"
+            },
+            {
+              "authorId": "2066954851",
+              "name": "Santanu Bhadra"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 40,
+          "url": "https://www.semanticscholar.org/paper/73e29770d119b23dc9cbbe28c73c0a0d432a43ba",
+          "venue": "Organizational Dynamics"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "1556840a8251785ac4ab638447afa6023cf2853b",
+          "title": "From predictive models to generative AI in medicine",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2152666243",
+              "name": "M. U. Ali"
+            },
+            {
+              "authorId": "8722088",
+              "name": "A. Zafar"
+            },
+            {
+              "authorId": "9197311",
+              "name": "K. D. Kallu"
+            },
+            {
+              "authorId": "144016112",
+              "name": "M. Masud"
+            },
+            {
+              "authorId": "2325949002",
+              "name": "Fadia Ali Khan"
+            },
+            {
+              "authorId": "2168512253",
+              "name": "Seung Won Lee"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 149,
+          "url": "https://www.semanticscholar.org/paper/1556840a8251785ac4ab638447afa6023cf2853b",
+          "venue": "Computer Science Review"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "398fcc0af0b184dfb0879ae8c7b22d484cb5a0b4",
+          "title": "Cell-free bienzymatic conversion of cinnamyl alcohol to hydrocinnamaldehyde by ADHp and EcDBR1",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2400053647",
+              "name": "Lei Yao"
+            },
+            {
+              "authorId": "2281925479",
+              "name": "Kai-Xuan Ke"
+            },
+            {
+              "authorId": "2376804990",
+              "name": "Xi-Bo Wang"
+            },
+            {
+              "authorId": "2110641685",
+              "name": "Jin Xu"
+            },
+            {
+              "authorId": "2146239474",
+              "name": "Qi Li"
+            },
+            {
+              "authorId": "2256474214",
+              "name": "Xian-Ying Fang"
+            },
+            {
+              "authorId": "2251541100",
+              "name": "Lin-Guo Zhao"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 36,
+          "url": "https://www.semanticscholar.org/paper/398fcc0af0b184dfb0879ae8c7b22d484cb5a0b4",
+          "venue": "Molecular Catalysis"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "0fa607bdeb2db160e3f82a24706e70417d81df81",
+          "title": "Artificial Intelligence in Drug Discovery: Progress, Prospects and Pitfalls",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2407357852",
+              "name": "Tushar Gaikwad"
+            },
+            {
+              "authorId": "2407359864",
+              "name": "Nachiket Atale"
+            },
+            {
+              "authorId": "79833789",
+              "name": "Ulhas K. Patil"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 19,
+          "url": "https://www.semanticscholar.org/paper/0fa607bdeb2db160e3f82a24706e70417d81df81",
+          "venue": "Journal of Artificial Intelligence"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "55353922ff7a20ca2e25d09c317eef5e8ba14e10",
+          "title": "Multi-bioactivity of sesquiterpenes from Zanthoxylum piasezkii: contact toxicity, repellent and antifeedant effects against Tribolium castaneum via odorant receptor modulation",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2351756402",
+              "name": "Wen-Juan Zhang"
+            },
+            {
+              "authorId": "2384937332",
+              "name": "Meng-Xin Li"
+            },
+            {
+              "authorId": "2515721053",
+              "name": "Ying-Ping Ding"
+            },
+            {
+              "authorId": "2115539832",
+              "name": "Han-Bing Song"
+            },
+            {
+              "authorId": "145598679",
+              "name": "Xue Pang"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 46,
+          "url": "https://www.semanticscholar.org/paper/55353922ff7a20ca2e25d09c317eef5e8ba14e10",
+          "venue": "Journal of Stored Products Research"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "70b332504432d4ef0f5f91bfcacb752738e9927e",
+          "title": "AI-guided design of personalized nanocarriers based on single-cell transcriptomics for cancer treatment",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "1808844",
+              "name": "Ali Fotouhi"
+            },
+            {
+              "authorId": "2450772020",
+              "name": "Mohammadhossein Shah-Mohammadi-Loshani"
+            },
+            {
+              "authorId": "2268480027",
+              "name": "A. Khosravi"
+            },
+            {
+              "authorId": "2303205399",
+              "name": "Fazeleh Ranjbar-Niavol"
+            },
+            {
+              "authorId": "2235968116",
+              "name": "Moustapha Hassan"
+            },
+            {
+              "authorId": "145079927",
+              "name": "A. Zarrabi"
+            },
+            {
+              "authorId": "49842934",
+              "name": "M. Vosough"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 194,
+          "url": "https://www.semanticscholar.org/paper/70b332504432d4ef0f5f91bfcacb752738e9927e",
+          "venue": "Journal of Drug Delivery Science and Technology"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "00343ad95d766c229fa381c9aa72958dc1fb60b8",
+          "title": "A plant-derived volatile blend for dual-stage attraction of Lasioderma serricorne: Optimization, behavioral evaluation, and molecular insights",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2131856262",
+              "name": "Shu-Yue Yang"
+            },
+            {
+              "authorId": "2324309003",
+              "name": "Shi-Yuan Miao"
+            },
+            {
+              "authorId": "2347149712",
+              "name": "Gui-Yao Wang"
+            },
+            {
+              "authorId": "2109903177",
+              "name": "Yan-Zhen Zhao"
+            },
+            {
+              "authorId": "2338401617",
+              "name": "Li Yang"
+            },
+            {
+              "authorId": "2403762828",
+              "name": "Adrien Guverinoma"
+            },
+            {
+              "authorId": "46993080",
+              "name": "Xin Du"
+            },
+            {
+              "authorId": "47006209",
+              "name": "Yu-Jie Lu"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 41,
+          "url": "https://www.semanticscholar.org/paper/00343ad95d766c229fa381c9aa72958dc1fb60b8",
+          "venue": "Journal of Stored Products Research"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "2939c64ecedc83e7dccbb32cd8752ac45c5b8d12",
+          "title": "TcAOX2-benzaldehyde interaction and metabolic responses associated with benzaldehyde susceptibility in Tribolium castaneum.",
+          "year": 2027,
+          "abstract": "Aldehyde oxidase 2 from Tribolium castaneum (TcAOX2) has been implicated in benzaldehyde susceptibility, but the molecular basis of benzaldehyde recognition and the associated metabolic responses remain unclear. In this study, an AlphaFold2-predicted structure of TcAOX2 was generated and evaluated by Ramachandran plot analysis. Molecular docking indicated that benzaldehyde binds within a binding pocket containing Glu1289 and Ser1120, with two predicted hydrogen bonds involving Ser1120. Recombinant TcAOX2 was expressed and purified, and isothermal titration calorimetry (ITC) confirmed direct binding to benzaldehyde, with a dissociation constant (Kd) of 1.455 × 10-5 M. Untargeted metabolomic profiling of benzaldehyde-exposed larvae following RNAi-mediated TcAOX2 knockdown revealed no significant increase in benzaldehyde abundance at the 12 h sampling point. However, TcAOX2 knockdown was associated with metabolic changes consistent with altered redox homeostasis, as indicated by increased 3-hydroxymelatonin, altered folate metabolism, and depletion of tetrahydrobiopterin (BH4). These changes were accompanied by broader metabolic alterations, including reduced abundance of glycolytic intermediates, altered carbohydrate metabolism, cholesterol depletion, and disturbances in lipid- and insect hormone-related metabolism. These metabolic alterations may be associated with the reduced benzaldehyde tolerance previously observed following TcAOX2 knockdown. Together, these findings demonstrate the direct binding of TcAOX2 to benzaldehyde and reveal the broader metabolic responses associated with TcAOX2 knockdown during exposure to benzaldehyde in T. castaneum.",
+          "authors": [
+            {
+              "authorId": "2220796773",
+              "name": "Meng-Yi Guo"
+            },
+            {
+              "authorId": "2496765992",
+              "name": "Yi-De Dong"
+            },
+            {
+              "authorId": "2391992294",
+              "name": "Wei-Cheng Yu"
+            },
+            {
+              "authorId": "2530929745",
+              "name": "Dao-Song Zhang"
+            },
+            {
+              "authorId": "2524479312",
+              "name": "Xin-Yi Deng"
+            },
+            {
+              "authorId": "2319053677",
+              "name": "Shan-Shan Gao"
+            },
+            {
+              "authorId": "2240433142",
+              "name": "Bin Li"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 44,
+          "url": "https://www.semanticscholar.org/paper/2939c64ecedc83e7dccbb32cd8752ac45c5b8d12",
+          "venue": "Pesticide Biochemistry and Physiology"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "78dc7b70ccc27bb44c806c4cff04d36f2212544e",
+          "title": "CHST7 Links Treg-Associated Glycan Sulfation With Oxidative Stress in Head and Neck Squamous Cell Carcinoma",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2228430572",
+              "name": "Dahlak Daniel Solomon"
+            },
+            {
+              "authorId": "2383939375",
+              "name": "Yung-Kuo Lee"
+            },
+            {
+              "authorId": "2341390704",
+              "name": "Hui-Ru Lin"
+            },
+            {
+              "authorId": "2261685714",
+              "name": "Sachin Kumar"
+            },
+            {
+              "authorId": "2399700244",
+              "name": "Neethu Palekkode"
+            },
+            {
+              "authorId": "49667432",
+              "name": "Ching-Chung Ko"
+            },
+            {
+              "authorId": "2346277925",
+              "name": "Kai-Fu Chang"
+            },
+            {
+              "authorId": "2206099836",
+              "name": "Chung-Hsien Lin"
+            },
+            {
+              "authorId": "2596203239",
+              "name": "Thi Minh Xuan Do"
+            },
+            {
+              "authorId": "2392604852",
+              "name": "Ngoc Uyen Nhi Nguyen"
+            },
+            {
+              "authorId": "2356478571",
+              "name": "Chih-Yang Wang"
+            },
+            {
+              "authorId": "2347747130",
+              "name": "Chien-Han Yuan"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 74,
+          "url": "https://www.semanticscholar.org/paper/78dc7b70ccc27bb44c806c4cff04d36f2212544e",
+          "venue": "International Dental Journal"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "ML methods can identify patterns and extract useful information from high-dimensional high-dimensional data (Jumper et al. 2021)."
+        ],
+        "citingPaper": {
+          "paperId": "f7239b00c907431683634ca87a8f5e7f0c58afee",
+          "title": "AI-assisted academic writing: Balancing linguistic enhancement with legal and ethical oversight",
+          "year": 2026,
+          "abstract": "Artificial intelligence (AI), which impacts both business and academic writing, has emerged as a revolutionary force in the digital age. It has the potential to fundamentally change the way scientific research is conducted, from improving the accuracy of scientific predictions to automating certain tasks and improving the overall quality of academic writing. AI solutions are often more efficient than conventional approaches when it comes to meeting writing requirements. The purpose of this article is to clarify the possibilities and risks of the use of artificial intelligence, based on the theoretical analysis of modern research, and to propose norms and standards for the safety of the use of artificial intelligence in scientific research. AI tools have improved performance by generating grammatically correct sentences, generating original ideas, and modifying language (making it conform to academic style conventions). Additionally, AI research tools can accelerate discovery and gain valuable insights by automating time-consuming tasks. However, the significant changes that AI has brought to academic writing have also raised many ethical and legal concerns. While the present study draws on concepts and debates that are relevant to linguistic research, it does not aim to provide a detailed linguistic analysis of data. Rather, it adopts an interdisciplinary perspective in which Artificial Intelligence used in academic writing is discussed primarily from legal and ethical viewpoints with reference to language-related issues where relevant.",
+          "authors": [
+            {
+              "authorId": "52401323",
+              "name": "Radoslav V. Baltezarević"
+            },
+            {
+              "authorId": "2387239",
+              "name": "Lazar V. Stošić"
+            },
+            {
+              "authorId": "39999492",
+              "name": "O. Mikhailova"
+            }
+          ],
+          "citationCount": 1,
+          "influentialCitationCount": 0,
+          "referenceCount": 61,
+          "url": "https://www.semanticscholar.org/paper/f7239b00c907431683634ca87a8f5e7f0c58afee",
+          "venue": "Russian Journal of Linguistics"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "However, when these sequences were further filtered by BindCraft’s AlphaFold2 (5, 32) refolding validation, resurfacing at very high SolubleMPNN temperatures yielded no designs that passed the structural filtering step ( Figure 5c ).",
+          "Variants were screened for unanimous nontoxic and natural-like predictions, followed by AlphaFold2 assessment and BindCraft structural and interface filters."
+        ],
+        "citingPaper": {
+          "paperId": "74e70e4817128781867e41292e7c410e8b3dd3fd",
+          "title": "Designing de-novo proteins with low host-cell toxicity through protein language model screening",
+          "year": 2026,
+          "abstract": "De-novo protein-design pipelines currently do not account for host-cell toxicity that may arise during and after expression of designed constructs. As a consequence, toxicity of designed constructs can lead to otherwise avoidable attrition during functional screening. We observe that in a library of ~7,000 computationally designed peptide binders, approximately 30% are toxic to host bacteria in a pooled growth assay. Using a classifier built on top of the protein language model ESM-C, we demonstrate that toxicity can be predicted from amino acid sequence alone. Notably, the toxicity of proteins generated by leading binder design programs such as BindCraft, RFdiffusion3, or BoltzGen can be predicted by a classifier trained exclusively on BindCraft-designed sequences. In addition to our toxicity metric, we also develop natural-sequence similarity as a metric that enriches for less-toxic and more recoverable designs. Our combined predictor, which we call ToxSynFilter (Toxicity and Syntheticness Filter), integrates host-toxicity prediction with optional natural-sequence-similarity prediction for identification of the most promising non-toxic candidates. Furthermore, we identify the widely used inverse folding model ProteinMPNN as a major source of toxic designs, and we demonstrate that the default low sampling temperature is particularly problematic. However, toxic sequences can be resurfaced at higher ProteinMPNN sampling temperatures and subsequently scored for toxicity with ToxSynFilter. In combination, these strategies enable the design of de-novo proteins with substantially reduced risk of host-cell toxicity. Significance statement Computer-guided protein design has seen many success stories in recent years, but nevertheless failure at the in-vitro validation stage remains all too common. One underexplored reason for failure is toxicity, where the designed protein harms the cell that is expressing it. Here, we show that toxicity is frequent in designed sequences, and we demonstrate that we can computationally predict whether a designed sequence will be toxic or not. Our predictions generalize across popular design pipelines and identify candidates lost from bacterial and human immune-cell screens. We argue that potentially toxic sequences should be removed during protein design campaigns, and we also propose a strategy to rescue toxic designs by resurfacing. Our work highlights host-cell toxicity as a predictable and partly preventable bottleneck in protein design, and it provides tools to reduce experimental failures and costs due to unexpected toxicity of designed constructs.",
+          "authors": [
+            {
+              "authorId": "2268481934",
+              "name": "Douglas H. Chang"
+            },
+            {
+              "authorId": "48212645",
+              "name": "Hong-Shan Zhang"
+            },
+            {
+              "authorId": "2447924108",
+              "name": "Alyaa El-Guindy"
+            },
+            {
+              "authorId": "2332347166",
+              "name": "Morgan L. Handojo"
+            },
+            {
+              "authorId": "2258603814",
+              "name": "Do-Wook Kim"
+            },
+            {
+              "authorId": "2356929473",
+              "name": "Kaci L. Erwin"
+            },
+            {
+              "authorId": "1752953450",
+              "name": "P. Carneiro"
+            },
+            {
+              "authorId": "2549824840",
+              "name": "Siri Kothapalli"
+            },
+            {
+              "authorId": "30652172",
+              "name": "D. Wylie"
+            },
+            {
+              "authorId": "145415724",
+              "name": "V. Iyer"
+            },
+            {
+              "authorId": "4155688",
+              "name": "Chien-Hui Ma"
+            },
+            {
+              "authorId": "34743233",
+              "name": "K. Forsberg"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 49,
+          "url": "https://www.semanticscholar.org/paper/74e70e4817128781867e41292e7c410e8b3dd3fd",
+          "venue": "bioRxiv"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "Moreover, the tertiary structure of Erg6 was retrieved from the AlphaFold Protein Structure Database (Jumper et al., 2021), which omits native cofactors and the surrounding lipid-droplet microenvironment, and its binding pocket exceeded the druggability threshold by a narrow margin (71.35%)."
+        ],
+        "citingPaper": {
+          "paperId": "d528f34e4d45bc5005ca09ddce5f966df5dd3c21",
+          "title": "Computational Screening of Peruvian Natural Products Targeting Sterol 14-alpha-Demethylase in Aspergillus fumigatus: Identification of Potential Antifungal Lead Compounds",
+          "year": 2026,
+          "abstract": "Fungal infections represent an increasingly significant cause of respiratory morbidity worldwide. Aspergillus fumigatus is the primary etiological agent of allergic bronchopulmonary aspergillosis, a condition associated with substantial mortality. Managing this disease remains challenging because of limitations in currently available antifungal therapies, particularly the emergence of antifungal resistance and the limited chemical diversity of existing agents. This study aimed to identify natural product-derived compounds with potential antifungal activity against A. fumigatus through an integrated computational approach. We used protein–protein and protein–compound interaction networks, physicochemical characterization, and druggable binding pocket predictions to identify and prioritize two targets in the ergosterol biosynthetic pathway: sterol 14-alpha demethylase CYP51B (E9QY26) and sterol 24-C-methyltransferase Erg6 (Q4W9V1). A chemical library comprising 449 natural products obtained from PeruNPDB, LaNAPDB, and NuBBEDB was assembled for virtual screening. Blind molecular docking using AutoDock Vina identified two candidate compounds targeting E9QY26 and four targeting Q4W9V1. The selected protein–ligand complexes were subsequently investigated through molecular dynamics simulations, using posaconazole and terbinafine as reference compounds for CYP51B and Erg6, respectively. Binding free energies were further estimated using the molecular mechanics/generalized Born surface area (MM-GBSA) approach. Among the evaluated compounds, pelargonidin-3-caffeoylrutinoside-5-glucoside (PeruNPDB_82) and D5-avenasterol (PeruNPDB_102) exhibited the most favorable predicted binding free energies against CYP51B and Erg6, respectively. Overall, these computational findings provide a rationale for considering these natural products as promising starting points for antifungal drug discovery. Their molecular scaffolds may serve as valuable templates for the rational design and optimization of novel analogues, warranting further investigation through experimental validation, particularly in vitro enzymatic assays.",
+          "authors": [
+            {
+              "authorId": "2484676818",
+              "name": "V. V. Villarreal-La Torre"
+            },
+            {
+              "authorId": "2454662876",
+              "name": "Leslie Pamela Larico-Ramirez"
+            },
+            {
+              "authorId": "2084561714",
+              "name": "R. E. Espinoza-Chávez"
+            },
+            {
+              "authorId": "2368508209",
+              "name": "M. Chávez-Fumagalli"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 60,
+          "url": "https://www.semanticscholar.org/paper/d528f34e4d45bc5005ca09ddce5f966df5dd3c21",
+          "venue": "bioRxiv"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "As substitutes the prompt allowed AlphaFold-Multimer v3 [18,19] through ColabFold [43], the AlphaFold 3 inference architecture with OpenFold3 weights [71,74], Chai-1 [70], Boltz-1 [44], and Boltz-2 [69], with AF_unmasked [81] as a diagnostic.",
+          "Deep-learning methods now generate binder structures in the context of the target [1–15], design sequences to fold into them [16,17], and, through structure prediction of the designed complex [18–20], identify the designs most likely to bind before any are synthesized [21,22]."
+        ],
+        "citingPaper": {
+          "paperId": "30bf50e22a01388bb29bf077ee3f244531594b7a",
+          "title": "Autonomous de novo protein binder design with Claude",
+          "year": 2026,
+          "abstract": "Deep-learning methods for protein structure generation, sequence design, and structure prediction now enable de novo binder design against many targets using only tens of designs. A design campaign nonetheless demands expertise that spans target biology, structural modeling, and a fast-moving set of computational tools, as well as days of orchestrating software and compute. We asked how much of this expertise and labor an AI agent could supply. We wrote the working knowledge of a binder design campaign into a single protocol prompt that specifies no epitope, scaffold, or sequence for any target. Working from it, and without human input into any design decision except as described in Methods, Claude Opus 4.8 and Mythos Preview ran 24– to 48-hour campaigns against 16 targets. They researched each target, chose epitopes, installed and ran open-source protein design and structure-prediction models, optimized their candidates in silico, and delivered 30 ranked designs per target. Two independent contract research organizations synthesized every ordered design exactly as delivered and measured its binding, with 15 of the 16 targets giving interpretable measurements. Claude designed binders against 14 of them, and 354 of 1,320 designs bound, a hit rate of 27%; among the designs ranked first for each target in each campaign that covered 13 or more targets, 49% bound. Designing against 14 targets at once in a single 48-hour session, Mythos Preview and Opus 4.8 achieved hit rates of 26.7% and 22.6%; designing against one target at a time in 24-hour sessions, Mythos Preview’s hit rate was 35.1%. On the E3 ligase subunit RBX1, recently the subject of an open design competition in which 9 of 245 de novo designs bound, 28 of Claude’s 90 designs bound. The tightest of them bound with a KD of 3.9 nM, against 45 nM for the competition’s winning entry re-synthesized and measured on the same plate. Although cross-species reactivity was only a secondary objective of the prompt, 130 of the 233 binders with an evaluable titration against the mouse ortholog of their target also bound it. Every model Claude used is open-source, which places campaigns of this kind within reach of any laboratory.1 We release the prompts, computational models of all 1,440 designs, and the binding data for the 1,320 designs with reliable measurements as a reproducible protocol for autonomous binder design and a benchmark dataset for the field.2",
+          "authors": [
+            {
+              "authorId": "2004046110",
+              "name": "Amir Shanehsazzadeh"
+            }
+          ],
+          "citationCount": 13,
+          "influentialCitationCount": 3,
+          "referenceCount": 135,
+          "url": "https://www.semanticscholar.org/paper/30bf50e22a01388bb29bf077ee3f244531594b7a",
+          "venue": "bioRxiv"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "The authors are responsible for the final manuscript, including its analyses, citations, claims, and AI-assisted artifacts. et al., 2009) and an AGGRESCAN scale (Conchillo-Sol´e et al., 2007); structural and topological properties from AlphaFold (Jumper et al., 2021) and UniProt annotations; and curator-assigned functional annotations.",
+          "Evaluations across recent protein-generation studies (Madani et al., 2023; Nijkamp et al., 2023; Ferruz et al., 2022) are dominated by perplexity, predicted structural confidence (Jumper et al., 2021), and template-modeling scores (Zhang & Skolnick, 2004)."
+        ],
+        "citingPaper": {
+          "paperId": "19f7bc50c2b6f470033020802c7ad0be92553f42",
+          "title": "From Property Control to Family-Targeted Domain Recovery in Language-Model Protein Generation",
+          "year": 2026,
+          "abstract": "Protein language models can generate plausible sequences, but reliable control over multiple user-specified properties remains limited. We present Aria, which tunes Llama-3.1-8B-Instruct on 350k Swiss-Prot proteins described by a random subset of thirteen physicochemical, developability, structural, and functional descriptors written into the prompt, and evaluates adherence using the same functions that defined the six directly computable properties, supplemented by predictors of topology and domain identity. On cluster-separated evaluation proteins, Aria improves adherence across directly measurable properties, including length, hydrophobicity, cysteine count, transmembrane topology, and signal peptides. Prompt-mismatch controls show that these gains depend on the requested specification. Exact Pfam-domain recovery remains difficult and increases with family exposure. We next test whether natural-sequence-anchored direct preference optimization can improve weaker structural and functional axes. One optimization stage raises mean ESMFold pLDDT by 8.2 points in PF00416, ribosomal protein uS13. Across three additional optimized families, requested-domain recovery increases by 28.7-43.6 percentage points after three rounds, averaged across two training seeds, with corresponding increases in predicted structural similarity. Step-matched continued supervised training on the same preferred natural sequences produces comparable improvements, although differences in specification adherence vary across families. Applying the resulting family-specific adapters to six families not used for post-training does not consistently improve target-domain recovery over the supervised model. These results show that a general instruction-tuned model can acquire broad protein-property control without protein-specific pretraining, while family-targeted post-training provides substantial, but largely family-local, gains in domain recovery and predicted structural similarity.",
+          "authors": [
+            {
+              "authorId": "2450236636",
+              "name": "Sepehr Bayat"
+            },
+            {
+              "authorId": "27073630",
+              "name": "P. Bayat"
+            },
+            {
+              "authorId": "145628262",
+              "name": "Fazel Bateni"
+            },
+            {
+              "authorId": "2009486",
+              "name": "A. Geraili"
+            },
+            {
+              "authorId": "3408086",
+              "name": "M. Nouredanesh"
+            },
+            {
+              "authorId": "6921081",
+              "name": "K. Pardee"
+            },
+            {
+              "authorId": "2279030767",
+              "name": "C. Anand"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 28,
+          "url": "https://www.semanticscholar.org/paper/19f7bc50c2b6f470033020802c7ad0be92553f42",
+          "venue": "bioRxiv"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "Structure prediction has made accurate three-dimensional models available for many proteins [1] and extended co-folding to complexes containing nucleic acids and small molecules [2– 5].",
+          "Static co-folding models predict individual biomolecular structures with high accuracy [1, 2], yet biological regulation and pharmacology unfold across finite-temperature conformational landscapes and continuous time."
+        ],
+        "citingPaper": {
+          "paperId": "c05c1cc53bda93b04456d488b0de6e130325e43f",
+          "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+          "year": 2026,
+          "abstract": "Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function remains a central challenge. Here we introduce LQ-Molecule, a non-Markovian generative model of all-atom dynamics for proteins, non-covalent protein-ligand complexes and nucleic acids. Inspired by the history dependence arising from integrating out solvent degrees of freedom, LQ-Molecule incorporates a multiscale memory mechanism into a dual-track spatiotemporal diffusion architecture. Trained on explicit-solvent solute trajectories, LQ-Molecule generates multi-hundred-nanosecond trajectories from a single structure (without external equilibration or user-supplied multiple sequence alignments) or from multi-lag conformations. Across five matched benchmarks (262 systems), LQ-Molecule achieves state-of-the-art overall performance in conformational distributions, temporal correlations and local geometry relative to leading trajectory, sampling and structure-prediction models. In a single-GPU benchmark spanning 22 models, LQ-Molecule achieves over 100-fold acceleration relative to explicit-solvent enhanced sampling. Generated ensembles also improve agreement with experimental observables over static structures. Beyond forward simulation, unified temporal conditioning enables collective-variable-free transition-pathway generation, sparse trajectory reconstruction and velocity-free retrodiction. Applications to cryptic pockets, transient intermediates, binding kinetics and mutation-dependent functional responses connect biomolecular dynamics with biological function.",
+          "authors": [
+            {
+              "authorId": "2595662573",
+              "name": "Yi Wang"
+            },
+            {
+              "authorId": "2243385620",
+              "name": "Xin-Cheng Zeng"
+            },
+            {
+              "authorId": "2277488831",
+              "name": "Si-Hao Yuan"
+            },
+            {
+              "authorId": "2322805371",
+              "name": "Shi-Mian Li"
+            },
+            {
+              "authorId": "2153707489",
+              "name": "Tian-Yu Zhao"
+            },
+            {
+              "authorId": "2595760900",
+              "name": "Yi-Lin Han"
+            },
+            {
+              "authorId": "2268888921",
+              "name": "Zhi-Xiang Ren"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 61,
+          "url": "https://www.semanticscholar.org/paper/c05c1cc53bda93b04456d488b0de6e130325e43f",
+          "venue": ""
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "Prediction accuracy was evaluated with per-residue pLDDT scores 30,63 and, for multimer predictions, with pTM, ipTM 31 and pDockQ 64,65 scores.",
+          "The exocyst subunit domains were represented as coarse-grained rigid bodies derived from AlphaFold2 (AF2) and AlphaFold-Multimer predictions 30,31 , connected by flexible beads."
+        ],
+        "citingPaper": {
+          "paperId": "50284dd794b15c342bf75bc8f612913d8e547ff9",
+          "title": "In situ quantitative reconstruction of secretory vesicle tethering exposes the role of Gyl1/Gyp5",
+          "year": 2026,
+          "abstract": "Vesicle tethering to the plasma membrane during constitutive exocytosis is mediated by a dynamic, multicomponent protein machinery centered on the exocyst complex. Our understanding of exocytosis is limited by the difficulty of resolving this machinery as a whole. Using an integrative approach for in situ structural biology, we showed that the exocyst adopts an open, likely flexible, hand-shaped architecture when it tethers vesicles harboring Sec2, Gyl1, Gyp5, Myo2, and Smy1. The composition of the vesicle surface is non-uniform and shows a bimodal stoichiometry during exocytosis. The Gyl1/Gyp5 heterodimer, which is proximal to Sec2 and Myo2 but distal to the exocyst and Smy1, is the predominant Rab GTPase-activating protein in tethering. Single exocytic event analysis unmasked mechanistic heterogeneity inside cells and showed that the Gyl1/Gyp5 heterodimer is critical for coordinating protein dynamics in those events where Sec2 and exocyst are released at different times.",
+          "authors": [
+            {
+              "authorId": "2148301542",
+              "name": "Altair C. Hernandez"
+            },
+            {
+              "authorId": "2211964652",
+              "name": "Laura I. Betancur"
+            },
+            {
+              "authorId": "2344096586",
+              "name": "Eric Kramer"
+            },
+            {
+              "authorId": "40590663",
+              "name": "Sébastien Tosi"
+            },
+            {
+              "authorId": "12697984",
+              "name": "Radovan Dojčilović"
+            },
+            {
+              "authorId": "2344093894",
+              "name": "Anna Castellet"
+            },
+            {
+              "authorId": "2596154905",
+              "name": "Marc Jene"
+            },
+            {
+              "authorId": "2405312751",
+              "name": "Andrés Molina-Ribagorda"
+            },
+            {
+              "authorId": "2043265652",
+              "name": "Jorge Cordero"
+            },
+            {
+              "authorId": "2596154911",
+              "name": "Simona Baránková"
+            },
+            {
+              "authorId": "2261290713",
+              "name": "David H. Murray"
+            },
+            {
+              "authorId": "1400077520",
+              "name": "D. Castaño-Díez"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 40,
+          "url": "https://www.semanticscholar.org/paper/50284dd794b15c342bf75bc8f612913d8e547ff9",
+          "venue": "bioRxiv"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "To obtain these estimates, we superimposed the Human MSH6 PWWP domain predicted by Alphafold 94 onto PDB 5ciu 95 , the experimental structure of H3K36me3 bound by the DNMT3B PWWP domain, using the Pairwise Structure Alignment tool from RCSB with the TM-align method (https://www.rcsb.org/alignment)."
+        ],
+        "citingPaper": {
+          "paperId": "82830b49f8e54419f4b8b6d6d676f559d2862625",
+          "title": "Convergent evolution of epigenome-recruited DNA repair across the Tree of Life",
+          "year": 2026,
+          "abstract": "Mutations fuel evolution while also causing diseases like cancer. Epigenome-recruited DNA repair can help organisms protect important genomic regions from mutation, but the adaptive value, mechanistic diversity, and evolution of these systems across the tree of life remain unresolved. Here, we investigated the evolution of histone reader domains fused to the DNA repair protein MSH6 (MutS Homolog 6) across over 4,000 eukaryotes. We uncovered a paradigmatic example of convergent evolution: MSH6, and no other MutS homolog, has independently acquired distinct histone reader domains; PWWP (metazoa) and Tudor (plants), previously shown to target histone modifications in active genes in humans (H3K36me3) and Arabidopsis (H3K4me1). Conservation in MSH6 histone reader domains shows signatures of natural selection, particularly for amino acids that bind specific histone modifications. Species that have gained or retained MSH6 histone readers tend to have larger genome sizes, especially marked by significantly more introns in genic regions. These patterns support previous theoretical predictions about the co-evolution of genome architectures and mutation rate heterogeneity. The evolution of epigenome-targeted DNA repair has implications for genome evolution, health, and the mutational origins of genetic diversity across the tree of life.",
+          "authors": [
+            {
+              "authorId": "2252947794",
+              "name": "J. Monroe"
+            },
+            {
+              "authorId": "2241448083",
+              "name": "Chaehee Lee"
+            },
+            {
+              "authorId": "2190602977",
+              "name": "Daniela Quiroz"
+            },
+            {
+              "authorId": "147517652",
+              "name": "Mariele Lensink"
+            },
+            {
+              "authorId": "26888216",
+              "name": "Satoyo Oya"
+            },
+            {
+              "authorId": "2302954928",
+              "name": "Matthew W. Davis"
+            },
+            {
+              "authorId": "2327036083",
+              "name": "Evan M. Long"
+            },
+            {
+              "authorId": "5056334",
+              "name": "Kevin A. Bird"
+            },
+            {
+              "authorId": "2128121888",
+              "name": "A. Pierce"
+            },
+            {
+              "authorId": "2294777844",
+              "name": "Ke-Han Zhao"
+            },
+            {
+              "authorId": "6133843",
+              "name": "D. Runcie"
+            }
+          ],
+          "citationCount": 2,
+          "influentialCitationCount": 0,
+          "referenceCount": 94,
+          "url": "https://www.semanticscholar.org/paper/82830b49f8e54419f4b8b6d6d676f559d2862625",
+          "venue": "bioRxiv"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "Deep learning approaches have been very successful in a range of scientific areas, and notably in genomics and biochemistry (Avsec et al., 2021; Jumper et al., 2021; Brandes et al., 2023)."
+        ],
+        "citingPaper": {
+          "paperId": "37be6d3cb8b87150cc2fb4512eed0fcd22fb9d01",
+          "title": "Characterization of selective pressures acting on protein sites with Deep Learning",
+          "year": 2026,
+          "abstract": "It is often useful, in the field of molecular evolution, to identify the selective pressures acting on a particular site of a protein to better understand its function. This is typically done with likelihood-based approaches applied to codon sequences in a phylogenetic context. However, these approaches are computationally costly. Here we adapt a linear transformer neural network architecture, which has been shown to be able to reconstruct accurate pairwise distances from sequence alignments, to identify selective pressures acting on individual amino acid sites, in the mutation-selection framework. We design different versions of the architecture and train and test them on simulations. We compare the results of one of our models to state-of-the-art likelihood-based methods and find that it outperforms them when it is applied to data that resemble its training data. Its performance decreases however when it is applied to datasets simulated with different parameter values. In all cases, our approach operates at a fraction of the computational cost of likelihood-based methods. These results suggest that such a neural network architecture can compare very favorably to state-of-the-art approaches to characterize selection pressures acting on coding sequences, but that it must be trained on datasets representative of empirical data.",
+          "authors": [
+            {
+              "authorId": "2370596295",
+              "name": "Estelle Bergiron"
+            },
+            {
+              "authorId": "2174206909",
+              "name": "L. Nesterenko"
+            },
+            {
+              "authorId": "147025838",
+              "name": "Julie Barnier"
+            },
+            {
+              "authorId": "9843002",
+              "name": "P. Veber"
+            },
+            {
+              "authorId": "3139110",
+              "name": "Bastien Boussau"
+            }
+          ],
+          "citationCount": 1,
+          "influentialCitationCount": 0,
+          "referenceCount": 46,
+          "url": "https://www.semanticscholar.org/paper/37be6d3cb8b87150cc2fb4512eed0fcd22fb9d01",
+          "venue": "bioRxiv"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "In structural biology, end-to-end equivariant and attention-based architectures have achieved near-experimental accuracy for protein structure prediction [51, 52] and enabled scalable sequence-to-function representation learning through protein language models [53]."
+        ],
+        "citingPaper": {
+          "paperId": "172ae481d1eec0da026e8c26045940062fc4606a",
+          "title": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science",
+          "year": 2026,
+          "abstract": "Long-horizon scientific research requires AI agents that collect data, run experiments, and refine their methods. Recursive self-improvement (RSI) extends this capability from improving scientific solutions to improving the programs that produce them, including the self-improver itself. However, how well current models can do this in science remains unclear: existing benchmarks either fix the agent design or study RSI in machine learning and robotics. We introduce RSI4S-Bench, a benchmark for evaluating RSI across 48 research projects in five scientific domains. Agents start with limited data, request more labels or experiments along the way, and revise their research programs under a shared budget. We evaluate three levels, with a Meta Agent as the self-improver: improving the research program under a fixed Meta Agent (L3), letting the Meta Agent modify itself (L4), and transferring evolved agents to new tasks (L5). Across seven LLMs (three proprietary and four open-weight), frontier proprietary models lead overall: Gemini-4-Argon tops L3 and L4 (86% L3 win share versus at most 52% for open-weight models), while Qwen4-Max leads in medicine and at L5. Trajectory analysis shows that Gemini-4-Argon acquires labels in stages and builds new scientific representations, whereas Deepseek-4.1-Flash keeps refining its current method. Yet no model reliably improves how it does research: self-modification (L4) brings no net gain over L3 for strong or weak models, and transfer (L5) improves only 22 of 42 downstream comparisons, one of six for Gemini-4-Argon. Performing research well and improving how one performs research are thus distinct capabilities, and RSI4S-Bench measures both. Code and benchmark are available at https://github.com/PKU-YuanGroup/RSI4S.",
+          "authors": [
+            {
+              "authorId": "2253434320",
+              "name": "Mu-Nan Ning"
+            },
+            {
+              "authorId": "2350309448",
+              "name": "Yu-Wei Niu"
+            },
+            {
+              "authorId": "2279025790",
+              "name": "Hao Li"
+            },
+            {
+              "authorId": "2256816230",
+              "name": "Jia-Yu Yao"
+            },
+            {
+              "authorId": "2253467098",
+              "name": "Kun-Peng Ning"
+            },
+            {
+              "authorId": "2595565696",
+              "name": "Meng Cao"
+            },
+            {
+              "authorId": "2287806269",
+              "name": "Yu-Yang Liu"
+            },
+            {
+              "authorId": "2325917623",
+              "name": "Yong-Hong Tian"
+            },
+            {
+              "authorId": "2265968596",
+              "name": "Li Yuan"
+            }
+          ],
+          "citationCount": 1,
+          "influentialCitationCount": 1,
+          "referenceCount": 66,
+          "url": "https://www.semanticscholar.org/paper/172ae481d1eec0da026e8c26045940062fc4606a",
+          "venue": ""
+        }
+      }
+    ]
+  },
+  "references": {
+    "offset": 0,
+    "data": [
+      {
+        "isInfluential": false,
+        "contexts": [
+          "This opens up the exciting possibility of predicting structures at the proteome-scale and beyond—in a companion paper 39 , we demonstrate the application of AlphaFold to the entire human proteome 39 .",
+          "The other substantial limitation that we have observed is that AlphaFold is much weaker for proteins that have few intra-chain or homotypic contacts compared to the number of heterotypic contacts (further details are provided in a companion paper 39 )."
+        ],
+        "citedPaper": {
+          "paperId": "1fb3ad9969245795f268636eff9a145337144718",
+          "title": "Highly accurate protein structure prediction for the human proteome",
+          "year": 2021,
+          "abstract": "Protein structures can provide invaluable information, both for reasoning about biological processes and for enabling interventions such as structure-based drug development or targeted mutagenesis. After decades of effort, 17% of the total residues in human protein sequences are covered by an experimentally determined structure1. Here we markedly expand the structural coverage of the proteome by applying the state-of-the-art machine learning method, AlphaFold2, at a scale that covers almost the entire human proteome (98.5% of human proteins). The resulting dataset covers 58% of residues with a confident prediction, of which a subset (36% of all residues) have very high confidence. We introduce several metrics developed by building on the AlphaFold model and use them to interpret the dataset, identifying strong multi-domain predictions as well as regions that are likely to be disordered. Finally, we provide some case studies to illustrate how high-quality predictions could be used to generate biological hypotheses. We are making our predictions freely available to the community and anticipate that routine large-scale and high-accuracy structure prediction will become an important tool that will allow new questions to be addressed from a structural perspective. AlphaFold is used to predict the structures of almost all of the proteins in the human proteome—the availability of high-confidence predicted structures could enable new avenues of investigation from a structural perspective.",
+          "authors": [
+            {
+              "authorId": "2119712884",
+              "name": "Kathryn Tunyasuvunakool"
+            },
+            {
+              "authorId": "40523747",
+              "name": "J. Adler"
+            },
+            {
+              "authorId": "51125091",
+              "name": "Zachary Wu"
+            },
+            {
+              "authorId": "1484039896",
+              "name": "T. Green"
+            },
+            {
+              "authorId": "2060760382",
+              "name": "Michal Zielinski"
+            },
+            {
+              "authorId": "40501144",
+              "name": "A. Žídek"
+            },
+            {
+              "authorId": "1392692054",
+              "name": "A. Bridgland"
+            },
+            {
+              "authorId": "2300353495",
+              "name": "Andrew Cowie"
+            },
+            {
+              "authorId": "1406288863",
+              "name": "Clemens Meyer"
+            },
+            {
+              "authorId": "2120370895",
+              "name": "Agata Laydon"
+            },
+            {
+              "authorId": "26591876",
+              "name": "S. Velankar"
+            },
+            {
+              "authorId": "2452390",
+              "name": "G. Kleywegt"
+            }
+          ],
+          "citationCount": 2726,
+          "influentialCitationCount": 185,
+          "referenceCount": 82,
+          "url": "https://www.semanticscholar.org/paper/1fb3ad9969245795f268636eff9a145337144718",
+          "venue": "Nature"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "ae4964b175ecfbbbbf23db174f7334a256880e72",
+          "title": "UniProt: the universal protein knowledgebase in 2021",
+          "year": 2020,
+          "abstract": "Abstract The aim of the UniProt Knowledgebase is to provide users with a comprehensive, high-quality and freely accessible set of protein sequences annotated with functional information. In this article, we describe significant updates that we have made over the last two years to the resource. The number of sequences in UniProtKB has risen to approximately 190 million, despite continued work to reduce sequence redundancy at the proteome level. We have adopted new methods of assessing proteome completeness and quality. We continue to extract detailed annotations from the literature to add to reviewed entries and supplement these in unreviewed entries with annotations provided by automated systems such as the newly implemented Association-Rule-Based Annotator (ARBA). We have developed a credit-based publication submission interface to allow the community to contribute publications and annotations to UniProt entries. We describe how UniProtKB responded to the COVID-19 pandemic through expert curation of relevant entries that were rapidly made available to the research community through a dedicated portal. UniProt resources are available under a CC-BY (4.0) license via the web at https://www.uniprot.org/.",
+          "authors": [
+            {
+              "authorId": "46888415",
+              "name": "A. Bateman"
+            },
+            {
+              "authorId": "46502933",
+              "name": "M. Martín"
+            },
+            {
+              "authorId": "143945011",
+              "name": "S. Orchard"
+            },
+            {
+              "authorId": "3093838",
+              "name": "M. Magrane"
+            },
+            {
+              "authorId": "2038166377",
+              "name": "Rahat Agivetova"
+            },
+            {
+              "authorId": "49967517",
+              "name": "Shadab Ahmad"
+            },
+            {
+              "authorId": "2009348",
+              "name": "E. Alpi"
+            },
+            {
+              "authorId": "1578100923",
+              "name": "E. Bowler-Barnett"
+            },
+            {
+              "authorId": "35510297",
+              "name": "R. Britto"
+            },
+            {
+              "authorId": "3224753",
+              "name": "Borisas Bursteinas"
+            },
+            {
+              "authorId": "1413794065",
+              "name": "H. Bye-a-Jee"
+            },
+            {
+              "authorId": "2555409321",
+              "name": "Ray Coetzee"
+            }
+          ],
+          "citationCount": 5941,
+          "influentialCitationCount": 382,
+          "referenceCount": 49,
+          "url": "https://www.semanticscholar.org/paper/ae4964b175ecfbbbbf23db174f7334a256880e72",
+          "venue": "Nucleic Acids Res."
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "024a2c03be8e468e7c4fdf9bda36cdc0eaae85fb",
+          "title": "Array programming with NumPy",
+          "year": 2020,
+          "abstract": "Array programming provides a powerful, compact and expressive syntax for accessing, manipulating and operating on data in vectors, matrices and higher-dimensional arrays. NumPy is the primary array programming library for the Python language. It has an essential role in research analysis pipelines in fields as diverse as physics, chemistry, astronomy, geoscience, biology, psychology, materials science, engineering, finance and economics. For example, in astronomy, NumPy was an important part of the software stack used in the discovery of gravitational waves1 and in the first imaging of a black hole2. Here we review how a few fundamental array concepts lead to a simple and powerful programming paradigm for organizing, exploring and analysing scientific data. NumPy is the foundation upon which the scientific Python ecosystem is constructed. It is so pervasive that several projects, targeting audiences with specialized needs, have developed their own NumPy-like interfaces and array objects. Owing to its central position in the ecosystem, NumPy increasingly acts as an interoperability layer between such array computation libraries and, together with its application programming interface (API), provides a flexible framework to support the next decade of scientific and industrial analysis. NumPy is the primary array programming library for Python; here its fundamental concepts are reviewed and its evolution into a flexible interoperability layer between increasingly specialized computational libraries is discussed.",
+          "authors": [
+            {
+              "authorId": "2065073027",
+              "name": "C. Harris"
+            },
+            {
+              "authorId": "2061249",
+              "name": "K. Millman"
+            },
+            {
+              "authorId": "2066718598",
+              "name": "S. van der Walt"
+            },
+            {
+              "authorId": "3912995",
+              "name": "R. Gommers"
+            },
+            {
+              "authorId": "143716926",
+              "name": "P. Virtanen"
+            },
+            {
+              "authorId": "3084321",
+              "name": "D. Cournapeau"
+            },
+            {
+              "authorId": "34422202",
+              "name": "Eric Wieser"
+            },
+            {
+              "authorId": "2110004284",
+              "name": "Julian Taylor"
+            },
+            {
+              "authorId": "77699672",
+              "name": "S. Berg"
+            },
+            {
+              "authorId": "2116828326",
+              "name": "Nathaniel J. Smith"
+            },
+            {
+              "authorId": "2066375342",
+              "name": "Robert Kern"
+            },
+            {
+              "authorId": "1395072875",
+              "name": "Matti Picus"
+            }
+          ],
+          "citationCount": 25033,
+          "influentialCitationCount": 2134,
+          "referenceCount": 91,
+          "url": "https://www.semanticscholar.org/paper/024a2c03be8e468e7c4fdf9bda36cdc0eaae85fb",
+          "venue": "Nature"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "4a) using an approach similar to noisy student self-distillation 35 ."
+        ],
+        "citedPaper": {
+          "paperId": "20ba55ee3229db5cb190a00e788c59f08d2a767d",
+          "title": "Self-Training With Noisy Student Improves ImageNet Classification",
+          "year": 2019,
+          "abstract": "We present a simple self-training method that achieves 88.4% top-1 accuracy on ImageNet, which is 2.0% better than the state-of-the-art model that requires 3.5B weakly labeled Instagram images. On robustness test sets, it improves ImageNet-A top-1 accuracy from 61.0% to 83.7%, reduces ImageNet-C mean corruption error from 45.7 to 28.3, and reduces ImageNet-P mean flip rate from 27.8 to 12.2. To achieve this result, we first train an EfficientNet model on labeled ImageNet images and use it as a teacher to generate pseudo labels on 300M unlabeled images. We then train a larger EfficientNet as a student model on the combination of labeled and pseudo labeled images. We iterate this process by putting back the student as the teacher. During the generation of the pseudo labels, the teacher is not noised so that the pseudo labels are as accurate as possible. However, during the learning of the student, we inject noise such as dropout, stochastic depth and data augmentation via RandAugment to the student so that the student generalizes better than the teacher.",
+          "authors": [
+            {
+              "authorId": "1912046",
+              "name": "Qizhe Xie"
+            },
+            {
+              "authorId": "1707242",
+              "name": "Minh-Thang Luong"
+            },
+            {
+              "authorId": "144547315",
+              "name": "E. Hovy"
+            },
+            {
+              "authorId": "2827616",
+              "name": "Quoc V. Le"
+            }
+          ],
+          "citationCount": 3008,
+          "influentialCitationCount": 275,
+          "referenceCount": 110,
+          "url": "https://www.semanticscholar.org/paper/20ba55ee3229db5cb190a00e788c59f08d2a767d",
+          "venue": "Computer Vision and Pattern Recognition"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "In parallel, the success of attention-based networks for language processing 52 and, more recently, computer vision 31,53 has inspired the exploration of attention-based methods for interpreting protein sequences 54–56 ."
+        ],
+        "citedPaper": {
+          "paperId": "18a93dc1558bf9d7534d0b416633cebaf75c1145",
+          "title": "Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences",
+          "year": 2019,
+          "abstract": "Significance Learning biological properties from sequence data is a logical step toward generative and predictive artificial intelligence for biology. Here, we propose scaling a deep contextual language model with unsupervised learning to sequences spanning evolutionary diversity. We find that without prior knowledge, information emerges in the learned representations on fundamental properties of proteins such as secondary structure, contacts, and biological activity. We show the learned representations are useful across benchmarks for remote homology detection, prediction of secondary structure, long-range residue–residue contacts, and mutational effect. Unsupervised representation learning enables state-of-the-art supervised prediction of mutational effect and secondary structure and improves state-of-the-art features for long-range contact prediction. In the field of artificial intelligence, a combination of scale in data and model capacity enabled by unsupervised learning has led to major advances in representation learning and statistical generation. In the life sciences, the anticipated growth of sequencing promises unprecedented data on natural sequence diversity. Protein language modeling at the scale of evolution is a logical step toward predictive and generative artificial intelligence for biology. To this end, we use unsupervised learning to train a deep contextual language model on 86 billion amino acids across 250 million protein sequences spanning evolutionary diversity. The resulting model contains information about biological properties in its representations. The representations are learned from sequence data alone. The learned representation space has a multiscale organization reflecting structure from the level of biochemical properties of amino acids to remote homology of proteins. Information about secondary and tertiary structure is encoded in the representations and can be identified by linear projections. Representation learning produces features that generalize across a range of applications, enabling state-of-the-art supervised prediction of mutational effect and secondary structure and improving state-of-the-art features for long-range contact prediction.",
+          "authors": [
+            {
+              "authorId": "119589314",
+              "name": "Alexander Rives"
+            },
+            {
+              "authorId": "49628465",
+              "name": "Joshua Meier"
+            },
+            {
+              "authorId": "2500466",
+              "name": "Tom Sercu"
+            },
+            {
+              "authorId": "3322061",
+              "name": "Siddharth Goyal"
+            },
+            {
+              "authorId": "2309790065",
+              "name": "Ze-Ming Lin"
+            },
+            {
+              "authorId": "2119081469",
+              "name": "J. Liu"
+            },
+            {
+              "authorId": "35578711",
+              "name": "De-Mi Guo"
+            },
+            {
+              "authorId": "40511414",
+              "name": "Myle Ott"
+            },
+            {
+              "authorId": "1699161",
+              "name": "C. Zitnick"
+            },
+            {
+              "authorId": "30529616",
+              "name": "Jerry Ma"
+            },
+            {
+              "authorId": "2276554",
+              "name": "R. Fergus"
+            }
+          ],
+          "citationCount": 3801,
+          "influentialCitationCount": 328,
+          "referenceCount": 147,
+          "url": "https://www.semanticscholar.org/paper/18a93dc1558bf9d7534d0b416633cebaf75c1145",
+          "venue": "Proceedings of the National Academy of Sciences of the United States of America"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "e1e5929fd511548d4ff081444b64da87c9c9dbe3",
+          "title": "HH-suite3 for fast remote homology detection and deep protein annotation",
+          "year": 2019,
+          "abstract": "HH-suite is a widely used open source software suite for sensitive sequence similarity searches and protein fold recognition. It is based on pairwise alignment of profile Hidden Markov models (HMMs), which represent multiple sequence alignments of homologous proteins. We developed a single-instruction multiple-data (SIMD) vectorized implementation of the Viterbi algorithm for profile HMM alignment and introduced various other speed-ups. These accelerated the search methods HHsearch by a factor 4 and HHblits by a factor 2 over the previous version 2.0.16. HHblits3 is ∼10× faster than PSI-BLAST and ∼20× faster than HMMER3. Jobs to perform HHsearch and HHblits searches with many query profile HMMs can be parallelized over cores and over cluster servers using OpenMP and message passing interface (MPI). The free, open-source, GPLv3-licensed software is available at https://github.com/soedinglab/hh-suite. The added functionalities and increased speed of HHsearch and HHblits should facilitate their use in large-scale protein structure and function prediction, e.g. in metagenomics and genomics projects.",
+          "authors": [
+            {
+              "authorId": "3396092",
+              "name": "Martin Steinegger"
+            },
+            {
+              "authorId": "143798574",
+              "name": "M. Meier"
+            },
+            {
+              "authorId": "3815885",
+              "name": "M. Mirdita"
+            },
+            {
+              "authorId": "2495739878",
+              "name": "H. Vöhringer"
+            },
+            {
+              "authorId": "1392502994",
+              "name": "Stefan J. Haunsberger"
+            },
+            {
+              "authorId": "2225852",
+              "name": "J. Söding"
+            }
+          ],
+          "citationCount": 1094,
+          "influentialCitationCount": 154,
+          "referenceCount": 43,
+          "url": "https://www.semanticscholar.org/paper/e1e5929fd511548d4ff081444b64da87c9c9dbe3",
+          "venue": "BMC Bioinformatics"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "In particular, we add an extra logit bias to axial attention 31 to include the ‘missing edge’ of the triangle and we define a non-attention update operation ‘triangle multiplicative update’ that uses two edges to update the missing third edge (see Supplementary Methods 1.6.5 for details).",
+          "In parallel, the success of attention-based networks for language processing 52 and, more recently, computer vision 31,53 has inspired the exploration of attention-based methods for interpreting protein sequences 54–56 ."
+        ],
+        "citedPaper": {
+          "paperId": "5132500b23d2da47129b3f4f68dd30947a29e502",
+          "title": "CCNet: Criss-Cross Attention for Semantic Segmentation",
+          "year": 2018,
+          "abstract": "Full-image dependencies provide useful contextual information to benefit visual understanding problems. In this work, we propose a Criss-Cross Network (CCNet) for obtaining such contextual information in a more effective and efficient way. Concretely, for each pixel, a novel criss-cross attention module in CCNet harvests the contextual information of all the pixels on its criss-cross path. By taking a further recurrent operation, each pixel can finally capture the full-image dependencies from all pixels. Overall, CCNet is with the following merits: 1) GPU memory friendly. Compared with the non-local block, the proposed recurrent criss-cross attention module requires 11x less GPU memory usage. 2) High computational efficiency. The recurrent criss-cross attention significantly reduces FLOPs by about 85% of the non-local block in computing full-image dependencies. 3) The state-of-the-art performance. We conduct extensive experiments on popular semantic segmentation benchmarks including Cityscapes, ADE20K, and instance segmentation benchmark COCO. In particular, our CCNet achieves the mIoU score of 81.4 and 45.22 on Cityscapes test set and ADE20K validation set, respectively, which are the new state-of-the-art results. The source code is available at https://github.com/speedinghzl/CCNet.",
+          "authors": [
+            {
+              "authorId": "3462332",
+              "name": "Zi-Long Huang"
+            },
+            {
+              "authorId": "2443233",
+              "name": "Xing-Gang Wang"
+            },
+            {
+              "authorId": "47033130",
+              "name": "Li-Chao Huang"
+            },
+            {
+              "authorId": "48908475",
+              "name": "Chang Huang"
+            },
+            {
+              "authorId": "49020088",
+              "name": "Yun-Chao Wei"
+            },
+            {
+              "authorId": "48667025",
+              "name": "Humphrey Shi"
+            },
+            {
+              "authorId": "2109194747",
+              "name": "Wen-Yu Liu"
+            }
+          ],
+          "citationCount": 3203,
+          "influentialCitationCount": 273,
+          "referenceCount": 51,
+          "url": "https://www.semanticscholar.org/paper/5132500b23d2da47129b3f4f68dd30947a29e502",
+          "venue": "IEEE International Conference on Computer Vision"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "8d5b967fca549dad50e2ac7b6643fb504cfeb554",
+          "title": "MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets",
+          "year": 2017,
+          "abstract": "VOLUME 35 NUMBER 11 NOVEMBER 2017 NATURE BIOTECHNOLOGY performance was to combine the doublematch criterion with making k-mers as long as possible, which required finding similar and not just exact k-mers. This effectively bases our decision on up to 2 × 7 = 14 residues instead of just 2 × 3 in BLAST or 12 letters on a size-11 alphabet in DIAMOND. MMseqs2 is parallelized on three levels: time-critical parts are manually vectorized, queries can be distributed to multiple cores, and the target database can be split into chunks distributed to multiple servers. Because MMseqs2 needs no random memory access in its innermost loop, its runtime scales almost inversely with the number of cores used (Supplementary Fig. 2). MMseqs2 requires 13.4 GB plus 7 bytes per amino acid to store the database in memory, MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets",
+          "authors": [
+            {
+              "authorId": "3396092",
+              "name": "Martin Steinegger"
+            },
+            {
+              "authorId": "2225852",
+              "name": "J. Söding"
+            }
+          ],
+          "citationCount": 3913,
+          "influentialCitationCount": 589,
+          "referenceCount": 21,
+          "url": "https://www.semanticscholar.org/paper/8d5b967fca549dad50e2ac7b6643fb504cfeb554",
+          "venue": "Nature Biotechnology"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "In parallel, the success of attention-based networks for language processing 52 and, more recently, computer vision 31,53 has inspired the exploration of attention-based methods for interpreting protein sequences 54–56 ."
+        ],
+        "citedPaper": {
+          "paperId": "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+          "title": "Attention is All you Need",
+          "year": 2017,
+          "abstract": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles by over 2 BLEU. On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature. We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data.",
+          "authors": [
+            {
+              "authorId": "40348417",
+              "name": "Ashish Vaswani"
+            },
+            {
+              "authorId": "1846258",
+              "name": "Noam Shazeer"
+            },
+            {
+              "authorId": "3877127",
+              "name": "N. Parmar"
+            },
+            {
+              "authorId": "39328010",
+              "name": "J. Uszkoreit"
+            },
+            {
+              "authorId": "145024664",
+              "name": "L. Jones"
+            },
+            {
+              "authorId": "19177000",
+              "name": "Aidan N. Gomez"
+            },
+            {
+              "authorId": "40527594",
+              "name": "L. Kaiser"
+            },
+            {
+              "authorId": "3443442",
+              "name": "I. Polosukhin"
+            }
+          ],
+          "citationCount": 209070,
+          "influentialCitationCount": 21906,
+          "referenceCount": 41,
+          "url": "https://www.semanticscholar.org/paper/204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+          "venue": "Neural Information Processing Systems"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "91d4c8e1167f50b90a4f3f936af5a57bec7a3058",
+          "title": "OpenMM 7: Rapid development of high performance algorithms for molecular dynamics",
+          "year": 2016,
+          "abstract": "OpenMM is a molecular dynamics simulation toolkit with a unique focus on extensibility. It allows users to easily add new features, including forces with novel functional forms, new integration algorithms, and new simulation protocols. Those features automatically work on all supported hardware types (including both CPUs and GPUs) and perform well on all of them. In many cases they require minimal coding, just a mathematical description of the desired function. They also require no modification to OpenMM itself and can be distributed independently of OpenMM. This makes it an ideal tool for researchers developing new simulation methods, and also allows those new methods to be immediately available to the larger community.",
+          "authors": [
+            {
+              "authorId": "145097965",
+              "name": "P. Eastman"
+            },
+            {
+              "authorId": "4516171",
+              "name": "Jason M. Swails"
+            },
+            {
+              "authorId": "2789324",
+              "name": "John D. Chodera"
+            },
+            {
+              "authorId": "144431879",
+              "name": "Robert T. McGibbon"
+            },
+            {
+              "authorId": "2374942480",
+              "name": "Yutong Zhao"
+            },
+            {
+              "authorId": "2522824",
+              "name": "K. Beauchamp"
+            },
+            {
+              "authorId": "6683765",
+              "name": "Lee-Ping Wang"
+            },
+            {
+              "authorId": "1962790",
+              "name": "Andrew C. Simmonett"
+            },
+            {
+              "authorId": "8236814",
+              "name": "M. Harrigan"
+            },
+            {
+              "authorId": "47135475",
+              "name": "Chaya D. Stern"
+            },
+            {
+              "authorId": "7921354",
+              "name": "Rafal P. Wiewiora"
+            },
+            {
+              "authorId": "3044354",
+              "name": "B. Brooks"
+            }
+          ],
+          "citationCount": 2753,
+          "influentialCitationCount": 271,
+          "referenceCount": 42,
+          "url": "https://www.semanticscholar.org/paper/91d4c8e1167f50b90a4f3f936af5a57bec7a3058",
+          "venue": "bioRxiv"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "These approaches effectively leverage the rapid improvement in computer vision systems 46 by treating the problem of protein structure prediction as converting an ‘image’ of evolutionary couplings 22–24 to an ‘image’ of the protein distance matrix and then integrating the distance predictions into…"
+        ],
+        "citedPaper": {
+          "paperId": "2c03df8b48bf3fa39054345bafabfeff15bfd11d",
+          "title": "Deep Residual Learning for Image Recognition",
+          "year": 2015,
+          "abstract": "Deeper neural networks are more difficult to train. We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously. We explicitly reformulate the layers as learning residual functions with reference to the layer inputs, instead of learning unreferenced functions. We provide comprehensive empirical evidence showing that these residual networks are easier to optimize, and can gain accuracy from considerably increased depth. On the ImageNet dataset we evaluate residual nets with a depth of up to 152 layers - 8× deeper than VGG nets [40] but still having lower complexity. An ensemble of these residual nets achieves 3.57% error on the ImageNet test set. This result won the 1st place on the ILSVRC 2015 classification task. We also present analysis on CIFAR-10 with 100 and 1000 layers. The depth of representations is of central importance for many visual recognition tasks. Solely due to our extremely deep representations, we obtain a 28% relative improvement on the COCO object detection dataset. Deep residual nets are foundations of our submissions to ILSVRC & COCO 2015 competitions1, where we also won the 1st places on the tasks of ImageNet detection, ImageNet localization, COCO detection, and COCO segmentation.",
+          "authors": [
+            {
+              "authorId": "39353098",
+              "name": "Kaiming He"
+            },
+            {
+              "authorId": "1771551",
+              "name": "X. Zhang"
+            },
+            {
+              "authorId": "3080683",
+              "name": "Shaoqing Ren"
+            },
+            {
+              "authorId": "2032184078",
+              "name": "Jian Sun"
+            }
+          ],
+          "citationCount": 252057,
+          "influentialCitationCount": 33670,
+          "referenceCount": 55,
+          "url": "https://www.semanticscholar.org/paper/2c03df8b48bf3fa39054345bafabfeff15bfd11d",
+          "venue": "Computer Vision and Pattern Recognition"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "The iterative refinement using the whole network (which we term ‘recycling’ and is related to approaches in computer vision 28,29 ) contributes markedly to accuracy with minor extra training time (see Supplementary Methods 1.8 for details)."
+        ],
+        "citedPaper": {
+          "paperId": "66d4475f0eee4b65983e06b1fbafad533eb81b2a",
+          "title": "Human Pose Estimation with Iterative Error Feedback",
+          "year": 2015,
+          "abstract": "Hierarchical feature extractors such as Convolutional Networks (ConvNets) have achieved impressive performance on a variety of classification tasks using purely feedforward processing. Feedforward architectures can learn rich representations of the input space but do not explicitly model dependencies in the output spaces, that are quite structured for tasks such as articulated human pose estimation or object segmentation. Here we propose a framework that expands the expressive power of hierarchical feature extractors to encompass both input and output spaces, by introducing top-down feedback. Instead of directly predicting the outputs in one go, we use a self-correcting model that progressively changes an initial solution by feeding back error predictions, in a process we call Iterative Error Feedback (IEF). IEF shows excellent performance on the task of articulated pose estimation in the challenging MPII and LSP benchmarks, matching the state-of-the-art without requiring ground truth scale annotation.",
+          "authors": [
+            {
+              "authorId": "35681810",
+              "name": "J. Carreira"
+            },
+            {
+              "authorId": "33932184",
+              "name": "Pulkit Agrawal"
+            },
+            {
+              "authorId": "1705557",
+              "name": "Katerina Fragkiadaki"
+            },
+            {
+              "authorId": "143751119",
+              "name": "Jitendra Malik"
+            }
+          ],
+          "citationCount": 830,
+          "influentialCitationCount": 47,
+          "referenceCount": 50,
+          "url": "https://www.semanticscholar.org/paper/66d4475f0eee4b65983e06b1fbafad533eb81b2a",
+          "venue": "Computer Vision and Pattern Recognition"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "795dc87b4727b303d3672539e4578d41dfd3aeb3",
+          "title": "UniRef clusters: a comprehensive and scalable alternative for improving sequence similarity searches",
+          "year": 2014,
+          "abstract": "Motivation: UniRef databases provide full-scale clustering of UniProtKB sequences and are utilized for a broad range of applications, particularly similarity-based functional annotation. Non-redundancy and intra-cluster homogeneity in UniRef were recently improved by adding a sequence length overlap threshold. Our hypothesis is that these improvements would enhance the speed and sensitivity of similarity searches and improve the consistency of annotation within clusters. Results: Intra-cluster molecular function consistency was examined by analysis of Gene Ontology terms. Results show that UniRef clusters bring together proteins of identical molecular function in more than 97% of the clusters, implying that clusters are useful for annotation and can also be used to detect annotation inconsistencies. To examine coverage in similarity results, BLASTP searches against UniRef50 followed by expansion of the hit lists with cluster members demonstrated advantages compared with searches against UniProtKB sequences; the searches are concise (∼7 times shorter hit list before expansion), faster (∼6 times) and more sensitive in detection of remote similarities (>96% recall at e-value <0.0001). Our results support the use of UniRef clusters as a comprehensive and scalable alternative to native sequence databases for similarity searches and reinforces its reliability for use in functional annotation. Availability and implementation: Web access and file download from UniProt website at http://www.uniprot.org/uniref and ftp://ftp.uniprot.org/pub/databases/uniprot/uniref. BLAST searches against UniRef are available at http://www.uniprot.org/blast/ Contact: huang@dbi.udel.edu",
+          "authors": [
+            {
+              "authorId": "3069741",
+              "name": "Baris E. Suzek"
+            },
+            {
+              "authorId": "2108034646",
+              "name": "Yuqi Wang"
+            },
+            {
+              "authorId": "2446311",
+              "name": "Hong-Zhan Huang"
+            },
+            {
+              "authorId": "3250223",
+              "name": "P. McGarvey"
+            },
+            {
+              "authorId": "1744726",
+              "name": "Cathy H. Wu"
+            }
+          ],
+          "citationCount": 1989,
+          "influentialCitationCount": 182,
+          "referenceCount": 32,
+          "url": "https://www.semanticscholar.org/paper/795dc87b4727b303d3672539e4578d41dfd3aeb3",
+          "venue": "Bioinform."
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "40fbeff6d93623672ef693f513f37697820f02e2",
+          "title": "HHblits: lightning-fast iterative protein sequence searching by HMM-HMM alignment",
+          "year": 2011,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2112039",
+              "name": "M. Remmert"
+            },
+            {
+              "authorId": "3349330",
+              "name": "A. Biegert"
+            },
+            {
+              "authorId": "47752308",
+              "name": "A. Hauser"
+            },
+            {
+              "authorId": "2225852",
+              "name": "J. Söding"
+            }
+          ],
+          "citationCount": 2325,
+          "influentialCitationCount": 235,
+          "referenceCount": 26,
+          "url": "https://www.semanticscholar.org/paper/40fbeff6d93623672ef693f513f37697820f02e2",
+          "venue": "Nature Methods"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "ddf303100649ad7c66d17119de7ac00b41e466d7",
+          "title": "Accelerated Profile HMM Searches",
+          "year": 2011,
+          "abstract": "Profile hidden Markov models (profile HMMs) and probabilistic inference methods have made important contributions to the theory of sequence database homology search. However, practical use of profile HMM methods has been hindered by the computational expense of existing software implementations. Here I describe an acceleration heuristic for profile HMMs, the “multiple segment Viterbi” (MSV) algorithm. The MSV algorithm computes an optimal sum of multiple ungapped local alignment segments using a striped vector-parallel approach previously described for fast Smith/Waterman alignment. MSV scores follow the same statistical distribution as gapped optimal local alignment scores, allowing rapid evaluation of significance of an MSV score and thus facilitating its use as a heuristic filter. I also describe a 20-fold acceleration of the standard profile HMM Forward/Backward algorithms using a method I call “sparse rescaling”. These methods are assembled in a pipeline in which high-scoring MSV hits are passed on for reanalysis with the full HMM Forward/Backward algorithm. This accelerated pipeline is implemented in the freely available HMMER3 software package. Performance benchmarks show that the use of the heuristic MSV filter sacrifices negligible sensitivity compared to unaccelerated profile HMM searches. HMMER3 is substantially more sensitive and 100- to 1000-fold faster than HMMER2. HMMER3 is now about as fast as BLAST for protein searches.",
+          "authors": [
+            {
+              "authorId": "1708077",
+              "name": "S. Eddy"
+            }
+          ],
+          "citationCount": 6828,
+          "influentialCitationCount": 1159,
+          "referenceCount": 51,
+          "url": "https://www.semanticscholar.org/paper/ddf303100649ad7c66d17119de7ac00b41e466d7",
+          "venue": "PLoS Comput. Biol."
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "f77954e30151ed4de1d067f1b4b06baac1a45159",
+          "title": "Comparison of multiple Amber force fields and development of improved protein backbone parameters",
+          "year": 2006,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2211312",
+              "name": "V. Hornak"
+            },
+            {
+              "authorId": "144389612",
+              "name": "Robert Abel"
+            },
+            {
+              "authorId": "2374945",
+              "name": "Asim Okur"
+            },
+            {
+              "authorId": "2766141",
+              "name": "Bentley Strockbine"
+            },
+            {
+              "authorId": "145848913",
+              "name": "A. Roitberg"
+            },
+            {
+              "authorId": "3044292",
+              "name": "C. Simmerling"
+            }
+          ],
+          "citationCount": 6917,
+          "influentialCitationCount": 244,
+          "referenceCount": 80,
+          "url": "https://www.semanticscholar.org/paper/f77954e30151ed4de1d067f1b4b06baac1a45159",
+          "venue": "Proteins: Structure, Function, and Bioinformatics"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "c80520d6ef977f440775f2a3ceb256a3c0530056",
+          "title": "Scoring function for automated assessment of protein structure template quality",
+          "year": 2004,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2227779775",
+              "name": "Yang Zhang"
+            },
+            {
+              "authorId": "145660432",
+              "name": "J. Skolnick"
+            }
+          ],
+          "citationCount": 2279,
+          "influentialCitationCount": 369,
+          "referenceCount": 38,
+          "url": "https://www.semanticscholar.org/paper/c80520d6ef977f440775f2a3ceb256a3c0530056",
+          "venue": "Proteins: Structure, Function, and Bioinformatics"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "014b549953b0f9f15662a476d74a678da4075630",
+          "title": "Comparative protein modelling by satisfaction of spatial restraints.",
+          "year": 1993,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "152390738",
+              "name": "A. Sali"
+            },
+            {
+              "authorId": "2964862",
+              "name": "T. Blundell"
+            }
+          ],
+          "citationCount": 13132,
+          "influentialCitationCount": 1066,
+          "referenceCount": 0,
+          "url": "https://www.semanticscholar.org/paper/014b549953b0f9f15662a476d74a678da4075630",
+          "venue": "Journal of Molecular Biology"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "36e091c47b2330acf77f16205ad0d599cb190e82",
+          "title": "Principles that govern the folding of protein chains.",
+          "year": 1973,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "4637085",
+              "name": "C. Anfinsen"
+            }
+          ],
+          "citationCount": 6986,
+          "influentialCitationCount": 184,
+          "referenceCount": 51,
+          "url": "https://www.semanticscholar.org/paper/36e091c47b2330acf77f16205ad0d599cb190e82",
+          "venue": "Science"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "df2b0e26d0599ce3e70df8a9da02e51594e0e992",
+          "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "year": 2019,
+          "abstract": "We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers. Unlike recent language representation models (Peters et al., 2018a; Radford et al., 2018), BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers. As a result, the pre-trained BERT model can be fine-tuned with just one additional output layer to create state-of-the-art models for a wide range of tasks, such as question answering and language inference, without substantial task-specific architecture modifications. BERT is conceptually simple and empirically powerful. It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5 (7.7 point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement) and SQuAD v2.0 Test F1 to 83.1 (5.1 point absolute improvement).",
+          "authors": [
+            {
+              "authorId": "2261961752",
+              "name": "J. Devlin"
+            },
+            {
+              "authorId": "1744179",
+              "name": "Ming-Wei Chang"
+            },
+            {
+              "authorId": "2544107",
+              "name": "Kenton Lee"
+            },
+            {
+              "authorId": "3259253",
+              "name": "K. Toutanova"
+            }
+          ],
+          "citationCount": 127999,
+          "influentialCitationCount": 23733,
+          "referenceCount": 63,
+          "url": "https://www.semanticscholar.org/paper/df2b0e26d0599ce3e70df8a9da02e51594e0e992",
+          "venue": "North American Chapter of the Association for Computational Linguistics"
+        }
+      }
+    ]
+  },
+  "expansions": {
+    "19f7bc50c2b6f470033020802c7ad0be92553f42": {
+      "citations": {
+        "offset": 0,
+        "data": []
+      },
+      "references": {
+        "offset": 0,
+        "data": [
+          {
+            "isInfluential": false,
+            "contexts": [
+              "1-8B-Instruct (Grattafiori et al., 2024): 4-bit base, rank-32 adapter ( α = 16 ), two epochs, loss on the completion only.",
+              "1-8B-Instruct (Grattafiori et al., 2024) with QLoRA (Dettmers et al., 2023; Hu et al., 2022) on 348,867 Swiss-Prot proteins, each described by a partial, randomly sampled subset of thirteen physicochemical, developability, structural and functional descriptors written into the prompt, and evaluate…"
+            ],
+            "citedPaper": {
+              "paperId": "9da8ea6466d7142703d8771d8dcea44e19304abb",
+              "title": "The Llama 3 Herd of Models",
+              "year": 2024,
+              "abstract": "Modern artificial intelligence (AI) systems are powered by foundation models. This paper presents a new set of foundation models, called Llama 3. It is a herd of language models that natively support multilinguality, coding, reasoning, and tool usage. Our largest model is a dense Transformer with 405B parameters and a context window of up to 128K tokens. This paper presents an extensive empirical evaluation of Llama 3. We find that Llama 3 delivers comparable quality to leading language models such as GPT-4 on a plethora of tasks. We publicly release Llama 3, including pre-trained and post-trained versions of the 405B parameter language model and our Llama Guard 3 model for input and output safety. The paper also presents the results of experiments in which we integrate image, video, and speech capabilities into Llama 3 via a compositional approach. We observe this approach performs competitively with the state-of-the-art on image, video, and speech recognition tasks. The resulting models are not yet being broadly released as they are still under development.",
+              "authors": [
+                {
+                  "authorId": "2233294011",
+                  "name": "Aaron Grattafiori"
+                },
+                {
+                  "authorId": "2479521",
+                  "name": "Abhimanyu Dubey"
+                },
+                {
+                  "authorId": "2369482",
+                  "name": "Abhinav Jauhri"
+                },
+                {
+                  "authorId": "2299944289",
+                  "name": "Abhinav Pandey"
+                },
+                {
+                  "authorId": "89942851",
+                  "name": "Abhishek Kadian"
+                },
+                {
+                  "authorId": "2313916217",
+                  "name": "Ahmad Al-Dahle"
+                },
+                {
+                  "authorId": "2313924937",
+                  "name": "Aiesha Letman"
+                },
+                {
+                  "authorId": "2313975817",
+                  "name": "Akhil Mathur"
+                },
+                {
+                  "authorId": "14279694",
+                  "name": "Alan Schelten"
+                },
+                {
+                  "authorId": "2313910116",
+                  "name": "Alex Vaughan"
+                },
+                {
+                  "authorId": "2329138320",
+                  "name": "Amy Yang"
+                },
+                {
+                  "authorId": "144270981",
+                  "name": "Angela Fan"
+                }
+              ],
+              "citationCount": 22104,
+              "influentialCitationCount": 4001,
+              "referenceCount": 0,
+              "url": "https://www.semanticscholar.org/paper/9da8ea6466d7142703d8771d8dcea44e19304abb",
+              "venue": ""
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "Training combines DPO with an auxiliary negative-log-likelihood term on preferred responses (Pang et al., 2024).",
+              "To address this failure, we trained an alternative configuration from the supervised checkpoint, re-placing the preferred generation with the matching natural sequence, increasing β to 0.5, and adding a preferred-response negative-log-likelihood term with weight 1.0 (Pang et al., 2024)."
+            ],
+            "citedPaper": {
+              "paperId": "07d05f5e230ee5613bc287ab92d5452cc3af99b0",
+              "title": "Iterative Reasoning Preference Optimization",
+              "year": 2024,
+              "abstract": "Iterative preference optimization methods have recently been shown to perform well for general instruction tuning tasks, but typically make little improvement on reasoning tasks (Yuan et al., 2024, Chen et al., 2024). In this work we develop an iterative approach that optimizes the preference between competing generated Chain-of-Thought (CoT) candidates by optimizing for winning vs. losing reasoning steps that lead to the correct answer. We train using a modified DPO loss (Rafailov et al., 2023) with an additional negative log-likelihood term, which we find to be crucial. We show reasoning improves across repeated iterations of this scheme. While only relying on examples in the training set, our approach results in increasing accuracy on GSM8K, MATH, and ARC-Challenge for Llama-2-70B-Chat, outperforming other Llama-2-based models not relying on additionally sourced datasets. For example, we see a large improvement from 55.6% to 81.6% on GSM8K and an accuracy of 88.7% with majority voting out of 32 samples.",
+              "authors": [
+                {
+                  "authorId": "46230016",
+                  "name": "Richard Yuanzhe Pang"
+                },
+                {
+                  "authorId": "2281387619",
+                  "name": "Wei-Zhe Yuan"
+                },
+                {
+                  "authorId": "2279965735",
+                  "name": "Kyunghyun Cho"
+                },
+                {
+                  "authorId": "2266839290",
+                  "name": "He He"
+                },
+                {
+                  "authorId": "2265067",
+                  "name": "Sainbayar Sukhbaatar"
+                },
+                {
+                  "authorId": "2267341626",
+                  "name": "Jason E. Weston"
+                }
+              ],
+              "citationCount": 306,
+              "influentialCitationCount": 39,
+              "referenceCount": 35,
+              "url": "https://www.semanticscholar.org/paper/07d05f5e230ee5613bc287ab92d5452cc3af99b0",
+              "venue": "Neural Information Processing Systems"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "ProLLaMA (Lv et al., 2026) is pretrained on protein sequences and instruction-tuned for superfamily-conditioned generation.",
+              "For example, ProGen and ProGen2 condition on family or keyword tags, ProtGPT2 does not condition at all, and ProLLaMA (Lv et al., 2026) exposes a single categorical axis, the protein superfamily, treating physicochemical properties as a decode-time filter rather than as targets a user may set."
+            ],
+            "citedPaper": {
+              "paperId": "0d339adfc340b49b71e7197b862c66f2282069ec",
+              "title": "ProLLaMA: A Protein Large Language Model for Multitask Protein Language Processing",
+              "year": 2024,
+              "abstract": "Recent advances in protein language models (PLMs) have transformed protein engineering, yet unlike their counterparts in natural language processing (NLP), current PLMs exhibit a fundamental limitation: they excel in either protein language understanding (PLU) or protein language generation (PLG), but rarely both. This fragmentation hinders progress in protein engineering. To bridge this gap, we introduce ProLLaMA, a multitask PLM enhanced by the evolutionary protein generation framework (EPGF). We construct a comprehensive instruction dataset containing approximately 13 million samples with over 11 000 superfamily annotations to facilitate better modeling of sequence-function landscapes. We leverage a two-stage training approach to develop ProLLaMA, a multitask LLM with protein domain expertise. Our EPGF addresses the mismatch between statisticsl language modeling and biological constraints through three innovations: a multidimensional interpretable scorer, hierarchical efficient decoding, and a probabilistic-biophysical joint selection mechanism. Extensive experiments demonstrate that ProLLaMA excels in both unconditional and controllable protein generation tasks, achieving superior structural quality metrics compared to existing PLMs. Additionally, ProLLaMA demonstrates strong understanding capabilities with a 67.1% exact match rate in superfamily prediction. EPGF significantly enhances the biological viability of generated sequences, as evidenced by improved biophysical scores (+4.3%) and structural metrics (+14.5%).",
+              "authors": [
+                {
+                  "authorId": "2275174489",
+                  "name": "Liuzhenghao Lv"
+                },
+                {
+                  "authorId": "2287878794",
+                  "name": "Zong-Ying Lin"
+                },
+                {
+                  "authorId": "2279025790",
+                  "name": "Hao Li"
+                },
+                {
+                  "authorId": "2287806269",
+                  "name": "Yu-Yang Liu"
+                },
+                {
+                  "authorId": "2220852923",
+                  "name": "Jia-Xi Cui"
+                },
+                {
+                  "authorId": "2192589768",
+                  "name": "C. Chen"
+                },
+                {
+                  "authorId": "2278985775",
+                  "name": "Li Yuan"
+                },
+                {
+                  "authorId": "2287795064",
+                  "name": "Yong-Hong Tian"
+                }
+              ],
+              "citationCount": 112,
+              "influentialCitationCount": 13,
+              "referenceCount": 82,
+              "url": "https://www.semanticscholar.org/paper/0d339adfc340b49b71e7197b862c66f2282069ec",
+              "venue": "IEEE Transactions on Artificial Intelligence"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "To this end, first we apply natural-sequence-anchored direct preference optimization (DPO) as a post-training stage, which increases the relative likelihood of preferred natural sequences over generated alternatives (Rafailov et al., 2023).",
+              "Because predicted structural confidence can be evaluated from generated sequences, we use it to select training pairs for natural-sequence-anchored direct preference optimization (DPO) in four Pfam families (Rafailov et al., 2023)."
+            ],
+            "citedPaper": {
+              "paperId": "0d1c76d45afa012ded7ab741194baf142117c495",
+              "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+              "year": 2023,
+              "abstract": "While large-scale unsupervised language models (LMs) learn broad world knowledge and some reasoning skills, achieving precise control of their behavior is difficult due to the completely unsupervised nature of their training. Existing methods for gaining such steerability collect human labels of the relative quality of model generations and fine-tune the unsupervised LM to align with these preferences, often with reinforcement learning from human feedback (RLHF). However, RLHF is a complex and often unstable procedure, first fitting a reward model that reflects the human preferences, and then fine-tuning the large unsupervised LM using reinforcement learning to maximize this estimated reward without drifting too far from the original model. In this paper we introduce a new parameterization of the reward model in RLHF that enables extraction of the corresponding optimal policy in closed form, allowing us to solve the standard RLHF problem with only a simple classification loss. The resulting algorithm, which we call Direct Preference Optimization (DPO), is stable, performant, and computationally lightweight, eliminating the need for sampling from the LM during fine-tuning or performing significant hyperparameter tuning. Our experiments show that DPO can fine-tune LMs to align with human preferences as well as or better than existing methods. Notably, fine-tuning with DPO exceeds PPO-based RLHF in ability to control sentiment of generations, and matches or improves response quality in summarization and single-turn dialogue while being substantially simpler to implement and train.",
+              "authors": [
+                {
+                  "authorId": "102801230",
+                  "name": "Rafael Rafailov"
+                },
+                {
+                  "authorId": "50465276",
+                  "name": "Archit Sharma"
+                },
+                {
+                  "authorId": "49688913",
+                  "name": "E. Mitchell"
+                },
+                {
+                  "authorId": "2490652",
+                  "name": "Stefano Ermon"
+                },
+                {
+                  "authorId": "144783904",
+                  "name": "Christopher D. Manning"
+                },
+                {
+                  "authorId": "46881670",
+                  "name": "C. Finn"
+                }
+              ],
+              "citationCount": 12155,
+              "influentialCitationCount": 2455,
+              "referenceCount": 58,
+              "url": "https://www.semanticscholar.org/paper/0d1c76d45afa012ded7ab741194baf142117c495",
+              "venue": "Neural Information Processing Systems"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "Autoregressive models trained on large sequence corpora, among them ProGen (Madani et al., 2023), ProGen2 (Nijkamp et al., 2023) and ProtGPT2 (Ferruz et al., 2022), emit sequences that fold and resemble natural proteins, and encoder families such as ESM (Lin et al., 2023) represent them well enough…",
+              "For example, ProGen and ProGen2 condition on family or keyword tags, ProtGPT2 does not condition at all, and ProLLaMA (Lv et al., 2026) exposes a single categorical axis, the protein superfamily, treating physicochemical properties as a decode-time filter rather than as targets a user may set."
+            ],
+            "citedPaper": {
+              "paperId": "835c305e52769a8433f8383e91d33ba6c66ad55b",
+              "title": "Large language models generate functional protein sequences across diverse families",
+              "year": 2023,
+              "abstract": "A generative deep-learning model designs artificial proteins with desired enzymatic activities. Deep-learning language models have shown promise in various biotechnological applications, including protein design and engineering. Here we describe ProGen, a language model that can generate protein sequences with a predictable function across large protein families, akin to generating grammatically and semantically correct natural language sentences on diverse topics. The model was trained on 280 million protein sequences from >19,000 families and is augmented with control tags specifying protein properties. ProGen can be further fine-tuned to curated sequences and tags to improve controllable generation performance of proteins from families with sufficient homologous samples. Artificial proteins fine-tuned to five distinct lysozyme families showed similar catalytic efficiencies as natural lysozymes, with sequence identity to natural proteins as low as 31.4%. ProGen is readily adapted to diverse protein families, as we demonstrate with chorismate mutase and malate dehydrogenase.",
+              "authors": [
+                {
+                  "authorId": "145822841",
+                  "name": "Ali Madani"
+                },
+                {
+                  "authorId": "9340968",
+                  "name": "Ben Krause"
+                },
+                {
+                  "authorId": "39804011",
+                  "name": "E. Greene"
+                },
+                {
+                  "authorId": "145984176",
+                  "name": "Subu Subramanian"
+                },
+                {
+                  "authorId": "2545357883",
+                  "name": "Emily P. Mohr"
+                },
+                {
+                  "authorId": "5755311",
+                  "name": "J. Holton"
+                },
+                {
+                  "authorId": "78123726",
+                  "name": "J. L. Olmos"
+                },
+                {
+                  "authorId": "2228109",
+                  "name": "Caiming Xiong"
+                },
+                {
+                  "authorId": "8048346",
+                  "name": "Zachary Z. Sun"
+                },
+                {
+                  "authorId": "2166511",
+                  "name": "R. Socher"
+                },
+                {
+                  "authorId": "2160667",
+                  "name": "J. Fraser"
+                },
+                {
+                  "authorId": "48685423",
+                  "name": "N. Naik"
+                }
+              ],
+              "citationCount": 1288,
+              "influentialCitationCount": 50,
+              "referenceCount": 98,
+              "url": "https://www.semanticscholar.org/paper/835c305e52769a8433f8383e91d33ba6c66ad55b",
+              "venue": "Nature Biotechnology"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "Autoregressive models trained on large sequence corpora, among them ProGen (Madani et al., 2023), ProGen2 (Nijkamp et al., 2023) and ProtGPT2 (Ferruz et al., 2022), emit sequences that fold and resemble natural proteins, and encoder families such as ESM (Lin et al., 2023) represent them well enough…",
+              "For example, ProGen and ProGen2 condition on family or keyword tags, ProtGPT2 does not condition at all, and ProLLaMA (Lv et al., 2026) exposes a single categorical axis, the protein superfamily, treating physicochemical properties as a decode-time filter rather than as targets a user may set."
+            ],
+            "citedPaper": {
+              "paperId": "dcb31b98ec58f3fff9f94f148e2952595f017fd9",
+              "title": "ProtGPT2 is a deep unsupervised language model for protein design",
+              "year": 2022,
+              "abstract": "Protein design aims to build novel proteins customized for specific purposes, thereby holding the potential to tackle many environmental and biomedical problems. Recent progress in Transformer-based architectures has enabled the implementation of language models capable of generating text with human-like capabilities. Here, motivated by this success, we describe ProtGPT2, a language model trained on the protein space that generates de novo protein sequences following the principles of natural ones. The generated proteins display natural amino acid propensities, while disorder predictions indicate that 88% of ProtGPT2-generated proteins are globular, in line with natural sequences. Sensitive sequence searches in protein databases show that ProtGPT2 sequences are distantly related to natural ones, and similarity networks further demonstrate that ProtGPT2 is sampling unexplored regions of protein space. AlphaFold prediction of ProtGPT2-sequences yields well-folded non-idealized structures with embodiments and large loops and reveals topologies not captured in current structure databases. ProtGPT2 generates sequences in a matter of seconds and is freely available. Protein design aims to build novel proteins customized for specific purposes, thereby holding the potential to tackle many environmental and biomedical problems. Here the authors apply some of the latest advances in natural language processing, generative Transformers, to train ProtGPT2, a language model that explores unseen regions of the protein space while designing proteins with nature-like properties.",
+              "authors": [
+                {
+                  "authorId": "2239179019",
+                  "name": "Noelia Ferruz"
+                },
+                {
+                  "authorId": "2067704884",
+                  "name": "Steffen Schmidt"
+                },
+                {
+                  "authorId": "2484698107",
+                  "name": "B. Höcker"
+                }
+              ],
+              "citationCount": 999,
+              "influentialCitationCount": 47,
+              "referenceCount": 81,
+              "url": "https://www.semanticscholar.org/paper/dcb31b98ec58f3fff9f94f148e2952595f017fd9",
+              "venue": "Nature Communications"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "The authors are responsible for the final manuscript, including its analyses, citations, claims, and AI-assisted artifacts. et al., 2009) and an AGGRESCAN scale (Conchillo-Sol´e et al., 2007); structural and topological properties from AlphaFold (Jumper et al., 2021) and UniProt annotations; and curator-assigned functional annotations.",
+              "Evaluations across recent protein-generation studies (Madani et al., 2023; Nijkamp et al., 2023; Ferruz et al., 2022) are dominated by perplexity, predicted structural confidence (Jumper et al., 2021), and template-modeling scores (Zhang & Skolnick, 2004)."
+            ],
+            "citedPaper": {
+              "paperId": "dc32a984b651256a8ec282be52310e6bd33d9815",
+              "title": "Highly accurate protein structure prediction with AlphaFold",
+              "year": 2021,
+              "abstract": "Proteins are essential to life, and understanding their structure can facilitate a mechanistic understanding of their function. Through an enormous experimental effort1–4, the structures of around 100,000 unique proteins have been determined5, but this represents a small fraction of the billions of known protein sequences6,7. Structural coverage is bottlenecked by the months to years of painstaking effort required to determine a single protein structure. Accurate computational approaches are needed to address this gap and to enable large-scale structural bioinformatics. Predicting the three-dimensional structure that a protein will adopt based solely on its amino acid sequence—the structure prediction component of the ‘protein folding problem’8—has been an important open research problem for more than 50 years9. Despite recent progress10–14, existing methods fall far short of atomic accuracy, especially when no homologous structure is available. Here we provide the first computational method that can regularly predict protein structures with atomic accuracy even in cases in which no similar structure is known. We validated an entirely redesigned version of our neural network-based model, AlphaFold, in the challenging 14th Critical Assessment of protein Structure Prediction (CASP14)15, demonstrating accuracy competitive with experimental structures in a majority of cases and greatly outperforming other methods. Underpinning the latest version of AlphaFold is a novel machine learning approach that incorporates physical and biological knowledge about protein structure, leveraging multi-sequence alignments, into the design of the deep learning algorithm. AlphaFold predicts protein structures with an accuracy competitive with experimental structures in the majority of cases using a novel deep learning architecture.",
+              "authors": [
+                {
+                  "authorId": "47921134",
+                  "name": "J. Jumper"
+                },
+                {
+                  "authorId": "2115604214",
+                  "name": "Richard Evans"
+                },
+                {
+                  "authorId": "1863250",
+                  "name": "Alexander Pritzel"
+                },
+                {
+                  "authorId": "1484039896",
+                  "name": "T. Green"
+                },
+                {
+                  "authorId": "73776617",
+                  "name": "Michael Figurnov"
+                },
+                {
+                  "authorId": "1737326",
+                  "name": "O. Ronneberger"
+                },
+                {
+                  "authorId": "2119712884",
+                  "name": "Kathryn Tunyasuvunakool"
+                },
+                {
+                  "authorId": "144844239",
+                  "name": "Russell Bates"
+                },
+                {
+                  "authorId": "40501144",
+                  "name": "A. Žídek"
+                },
+                {
+                  "authorId": "13759734",
+                  "name": "Anna Potapenko"
+                },
+                {
+                  "authorId": "1392692054",
+                  "name": "A. Bridgland"
+                },
+                {
+                  "authorId": "1406288863",
+                  "name": "Clemens Meyer"
+                }
+              ],
+              "citationCount": 42215,
+              "influentialCitationCount": 4347,
+              "referenceCount": 91,
+              "url": "https://www.semanticscholar.org/paper/dc32a984b651256a8ec282be52310e6bd33d9815",
+              "venue": "Nature"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "Signal peptides use SignalP 6 (Teufel et al., 2022), transmembrane helices DeepTMHMM (Hallgren et al., 2022), domains hmmscan (Eddy, 2011) against Pfam-A (Mistry et al., 2021).",
+              "Domains are assigned using hmmscan (Eddy, 2011) against Pfam-A (Mistry et al., 2021), where lower E -values indicate stronger evidence for a sequence-profile match."
+            ],
+            "citedPaper": {
+              "paperId": "ddf303100649ad7c66d17119de7ac00b41e466d7",
+              "title": "Accelerated Profile HMM Searches",
+              "year": 2011,
+              "abstract": "Profile hidden Markov models (profile HMMs) and probabilistic inference methods have made important contributions to the theory of sequence database homology search. However, practical use of profile HMM methods has been hindered by the computational expense of existing software implementations. Here I describe an acceleration heuristic for profile HMMs, the “multiple segment Viterbi” (MSV) algorithm. The MSV algorithm computes an optimal sum of multiple ungapped local alignment segments using a striped vector-parallel approach previously described for fast Smith/Waterman alignment. MSV scores follow the same statistical distribution as gapped optimal local alignment scores, allowing rapid evaluation of significance of an MSV score and thus facilitating its use as a heuristic filter. I also describe a 20-fold acceleration of the standard profile HMM Forward/Backward algorithms using a method I call “sparse rescaling”. These methods are assembled in a pipeline in which high-scoring MSV hits are passed on for reanalysis with the full HMM Forward/Backward algorithm. This accelerated pipeline is implemented in the freely available HMMER3 software package. Performance benchmarks show that the use of the heuristic MSV filter sacrifices negligible sensitivity compared to unaccelerated profile HMM searches. HMMER3 is substantially more sensitive and 100- to 1000-fold faster than HMMER2. HMMER3 is now about as fast as BLAST for protein searches.",
+              "authors": [
+                {
+                  "authorId": "1708077",
+                  "name": "S. Eddy"
+                }
+              ],
+              "citationCount": 6828,
+              "influentialCitationCount": 1159,
+              "referenceCount": 51,
+              "url": "https://www.semanticscholar.org/paper/ddf303100649ad7c66d17119de7ac00b41e466d7",
+              "venue": "PLoS Comput. Biol."
+            }
+          }
+        ]
+      }
+    },
+    "5132500b23d2da47129b3f4f68dd30947a29e502": {
+      "citations": {
+        "offset": 0,
+        "data": [
+          {
+            "isInfluential": false,
+            "contexts": [],
+            "citingPaper": {
+              "paperId": "5c493e37b7911742ea9fe0648d54dbda3b80cac5",
+              "title": "Context-Guided Dynamic Convolution and Deformable Attention Network for visual representation learning",
+              "year": 2027,
+              "abstract": null,
+              "authors": [
+                {
+                  "authorId": "2592832805",
+                  "name": "Shuang Liu"
+                },
+                {
+                  "authorId": "2510555441",
+                  "name": "Yu Liu"
+                },
+                {
+                  "authorId": "2422765750",
+                  "name": "Ao Yu"
+                },
+                {
+                  "authorId": "2310233318",
+                  "name": "Chao-Fan Ye"
+                },
+                {
+                  "authorId": "2592833119",
+                  "name": "Chuan-Wen Wang"
+                },
+                {
+                  "authorId": "2278971910",
+                  "name": "Xiu-Long Wu"
+                },
+                {
+                  "authorId": "2341913002",
+                  "name": "Chun-Yu Peng"
+                },
+                {
+                  "authorId": "2592952605",
+                  "name": "Ming Zhu"
+                },
+                {
+                  "authorId": "2167011857",
+                  "name": "Li-Cai Hao"
+                },
+                {
+                  "authorId": "6612921",
+                  "name": "Zhi-Ting Lin"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 31,
+              "url": "https://www.semanticscholar.org/paper/5c493e37b7911742ea9fe0648d54dbda3b80cac5",
+              "venue": "Engineering applications of artificial intelligence"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [],
+            "citingPaper": {
+              "paperId": "f6dae04eaf8dae48814664cc155fd2806b351645",
+              "title": "Integrating reconstruction learning with spatial-frequency feature fusion for deepfake face detection",
+              "year": 2027,
+              "abstract": null,
+              "authors": [
+                {
+                  "authorId": "2497299003",
+                  "name": "Bei-Bei Ma"
+                },
+                {
+                  "authorId": "2523453",
+                  "name": "Xiao-Bing Kang"
+                },
+                {
+                  "authorId": "2478838623",
+                  "name": "Xue-Qian Chen"
+                },
+                {
+                  "authorId": "2297918756",
+                  "name": "Ya-Lin Miao"
+                },
+                {
+                  "authorId": "50580564",
+                  "name": "Ya-Jun Chen"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 43,
+              "url": "https://www.semanticscholar.org/paper/f6dae04eaf8dae48814664cc155fd2806b351645",
+              "venue": "Neurocomputing"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "…introduced criss-cross-attention, which aggregates contextual information along horizontal and vertical criss-cross paths B Yue Sun btrjsy@bgigc.com 1 Guangxi Beitou Software Co., Ltd., Nanning, Guangxi, China and reduces memory and computational overhead compared with full nonlocal attention [1].",
+              "To reduce this cost, CCNet proposed criss-cross-attention, which establishes contextual relations only within the same row and column andavoidsdirectlycomputingallpairwiserelationsinthefull two-dimensional space [1]."
+            ],
+            "citingPaper": {
+              "paperId": "8b3c52b9ef0144dfe908e19bc86483a976a5d600",
+              "title": "Efficient axis-aware context modelling and structure-guided feature refinement for lightweight semantic segmentation",
+              "year": 2026,
+              "abstract": null,
+              "authors": [
+                {
+                  "authorId": "2443010206",
+                  "name": "Yue-Ran Sun"
+                },
+                {
+                  "authorId": "2590110421",
+                  "name": "Guo-Lin Li"
+                },
+                {
+                  "authorId": "2590118651",
+                  "name": "Da-Chao Zhou"
+                },
+                {
+                  "authorId": "2590067259",
+                  "name": "Wei Fan"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 48,
+              "url": "https://www.semanticscholar.org/paper/8b3c52b9ef0144dfe908e19bc86483a976a5d600",
+              "venue": "The Visual Computer"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "The criss-cross attention module (CCAM) [37] reduces complexity by aggregating contextual information in horizontal and vertical directions, connecting each pixel only to others in its row and column, yielding a sparse AM of size ( H × W ) × ( H + W − 1 ) ."
+            ],
+            "citingPaper": {
+              "paperId": "72a34559f6c2be01f3285b2701e66b6e1885d9da",
+              "title": "Monocular Computer Vision-Based Simultaneous Pothole Segmentation and 3-D Volume Prediction Using 3DpredicNet",
+              "year": 2026,
+              "abstract": "A new 3DpredicNet is proposed to segment potholes and predict their 3-D volume using monocular computer vision (red, green, and blue (RGB) images) simultaneously. The network produces pixelwise segmentation masks and depth maps from a single RGB image. These outputs are combined with camera parameters such as height, viewing angle, focal length, and sensor dimensions using geometric formulas to calculate pothole volume. This approach allows quantitative damage assessment without specialized depth sensors. To develop a state-of-the-art deep learning network, various advanced modules were extensively modified and integrated, including convolution blocks, residual intensive convolution modules, depthwise separable convolution blocks, dual attention modules, downsampling and upsampling operations, and residual criss-cross attention modules. To train and test the 3DpredicNet, a dataset containing 440 images named Pothole440 was developed by collecting RGB images ($6000 \\times 4000 \\times 3$), and its corresponding 3-D scan data collected were used as the ground truth of pothole 3-D depth. The 3DpredicNet outperformed other recent networks, such as UNet, Deeplabv3+, AttentionUNet, MobileNetV3, YOLOv11, U-Mamba, ScSegamba, and SegResNet, for the pothole segmentation and its depth prediction on the Pothole440 dataset. 3DpredicNet achieved an average error of 0.036 across absolute relative error, squared relative error, root-mean-squared error, and root-mean-squared logarithmic error metrics, outperforming all the other networks by 37.93%. 3DPredicNet demonstrated strong segmentation performance, achieving the highest average across all evaluation metrics—including precision, recall, accuracy, F1-score, and mean intersection over union—although its accuracy was slightly lower than that of a competing method. Furthermore, its processing speed of 44.50 frames per second (FPS) comfortably meets the requirements for real-time video processing.",
+              "authors": [
+                {
+                  "authorId": "2449147187",
+                  "name": "Rahmat Ali"
+                },
+                {
+                  "authorId": "2527468190",
+                  "name": "Qasim Bin Saeed"
+                },
+                {
+                  "authorId": "3469877",
+                  "name": "O. Büyüköztürk"
+                },
+                {
+                  "authorId": "2286770752",
+                  "name": "SangHyun Lee"
+                },
+                {
+                  "authorId": "2845896",
+                  "name": "Y. Cha"
+                }
+              ],
+              "citationCount": 2,
+              "influentialCitationCount": 0,
+              "referenceCount": 53,
+              "url": "https://www.semanticscholar.org/paper/72a34559f6c2be01f3285b2701e66b6e1885d9da",
+              "venue": "IEEE Transactions on Industrial Informatics"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "Our spatial aggregation design (§2.3) draws on prior work that uses axis-aligned operations for efficient spatial context modeling, including strip pooling [38], criss-cross attention [39], and axial attention [40]."
+            ],
+            "citingPaper": {
+              "paperId": "d0aef1b04e714aee07f208f98bf56e88ed8ce8bf",
+              "title": "V-LUMEN: Visual Lookup Memory for Embedding Scaling in Vision-Language Models",
+              "year": 2026,
+              "abstract": "Embedding-level scaling expands the capacity of language models through lookup-based memory rather than by increasing model depth, width, or dense computation. Extending this idea to vision-language models (VLMs) is challenging because visual features are continuous, spatially structured, and query-dependent, unlike discrete text tokens that naturally support n-gram lookup. We introduce V-LUMEN, a visual lookup memory for VLMs. V-LUMEN discretizes visual features with a frozen codebook, builds spatially aware memory keys through spatial aggregation-based hashing, and modulates them with text-conditioned relevance signals; all addressing is non-parametric, and the retrieved embeddings are fused into the backbone through a gated residual pathway. On five reasoning-intensive benchmarks, V-LUMEN substantially improves a frozen Qwen3-VL-2B backbone and transfers zero-shot to three benchmarks whose images are disjoint from the training data. At a matched parameter budget, moving part of a LoRA or MoE adapter's capacity into V-LUMEN preserves accuracy on two backbones, indicating that external visual memory is an independent capacity axis rather than a stronger adaptation method. Because lookup cost is constant in table size and incurred only once at prefill, this capacity grows in storage rather than in per-token compute. Code is available at https://github.com/miso-choi/V-Lumen.",
+              "authors": [
+                {
+                  "authorId": "2371278888",
+                  "name": "Miso Choi"
+                },
+                {
+                  "authorId": "2144117023",
+                  "name": "Daekeun Kim"
+                },
+                {
+                  "authorId": "145567647",
+                  "name": "Eunji Kim"
+                },
+                {
+                  "authorId": "143758901",
+                  "name": "Jungbeom Lee"
+                }
+              ],
+              "citationCount": 1,
+              "influentialCitationCount": 0,
+              "referenceCount": 66,
+              "url": "https://www.semanticscholar.org/paper/d0aef1b04e714aee07f208f98bf56e88ed8ce8bf",
+              "venue": "arXiv.org"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "In this case, the AGCN blocks use CCNet[17] to implement adjacency matrix C and the ViTGCN blocks use MobileViT-v3 block to implement adjacency matrix C ."
+            ],
+            "citingPaper": {
+              "paperId": "758de15490bd3336ee652587ddd63ae8e6bea076",
+              "title": "Skeleton-based action recognition using two-stream ST-GCN and lightweight ViT",
+              "year": 2026,
+              "abstract": "Aiming at the issues of insufficient spatio-temporal feature extraction, fixed topological structure of skeletal graphs, and inadequate modeling of long-range joint dependencies in skeleton-based action recognition, a method named 2s-ViTGCN is proposed, which integrates a two-stream spatial-temporal graph convolutional network (ST-GCN) with a lightweight Vision Transformer (ViT). The method constructs a skeleton dataset using a pose estimation algorithm and employs a dual-stream architecture that takes joint coordinates and bone vectors as input to fuse multi-modal information. By embedding a lightweight ViT module into the spatio-temporal graph convolution, dynamic adjacency matrix learning and long short-term spatio-temporal dependency modeling are achieved. Experiments on a self-constructed dataset demonstrate that the proposed method outperforms current mainstream models in recognition accuracy. The ablation tests indicate that the small ViT unit and two-stream structure are also beneficial to the performance. This paper can be used to increase the precision and reliability of skeleton based action recognition by building topology adaptively as well as using multi-modal features.",
+              "authors": [
+                {
+                  "authorId": "2509363747",
+                  "name": "Lian-Bo Zhang"
+                },
+                {
+                  "authorId": "2505033440",
+                  "name": "Wen-Yan Zhang"
+                },
+                {
+                  "authorId": "2361254637",
+                  "name": "Ke-Jun Wang"
+                },
+                {
+                  "authorId": "32099056",
+                  "name": "Wu-Long Yu"
+                },
+                {
+                  "authorId": "2327675239",
+                  "name": "Bing-Hua Su"
+                }
+              ],
+              "citationCount": 1,
+              "influentialCitationCount": 0,
+              "referenceCount": 17,
+              "url": "https://www.semanticscholar.org/paper/758de15490bd3336ee652587ddd63ae8e6bea076",
+              "venue": "The International Conference on Optical Communication and Optoelectronic Technology"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "Restrictions apply. discrepancies, outperforming traditional single-stream architectures in complex scenarios [51], [52], [53], [54], [55], [56], [57], [58], [59], [60], [61], [62].",
+              "This design addresses the limitations of methods that primarily focus on high-level features, which often overlook ﬁne-grained details and shallow spatial information [42], [51], [56], [57], [59]."
+            ],
+            "citingPaper": {
+              "paperId": "7bba94afb42e8049a0eb0b5a705647d7f9a17ee0",
+              "title": "Fine-Grained Hierarchical Perception Siamese Network for Battery Surface Defect Detection",
+              "year": 2026,
+              "abstract": "Battery surface defect detection is an essential part of maintaining quality standards in battery production. However, challenges persist when addressing defects with complex and variable shapes, particularly when there is low separability between the defects and the background. To tackle these issues, this paper introduces the Fine-Grained Hierarchical Perception Siamese Network for Battery Surface Defect Detection (FHS-Net), which detects defects by leveraging the differences between the inspected image and a reference image. The framework comprises a weight-sharing visual encoder, a Fine-Grained Enhancement Module (FGEM), and a Hierarchical Perception Decoder (HPD). Specifically, FGEM fuses adjacent stage feature maps from the backbone to capture fine-grained details at shallow levels and semantics at deeper levels, improving defect feature extraction. HPD calculates loss at each decoding layer, forming a hierarchical perception that enhances defect awareness from intermediate layers, progressively improving recognition accuracy. Furthermore, to enrich defect detection datasets, we collected a battery surface defect dataset named BSD, which consists of 2,183 images obtained from actual production lines using an automated optical inspection (AOI) camera. Comprehensive experiments performed on the BSD, NEU-SEG, and Magnetic-Tile-Defect datasets highlight the outstanding performance of the proposed framework.",
+              "authors": [
+                {
+                  "authorId": "2244562978",
+                  "name": "Ying Xu"
+                },
+                {
+                  "authorId": "2331169015",
+                  "name": "Ying-Wen Chen"
+                },
+                {
+                  "authorId": "2205040886",
+                  "name": "Yi-Kui Zhai"
+                },
+                {
+                  "authorId": "2293796094",
+                  "name": "Wen-Feng Pan"
+                },
+                {
+                  "authorId": "2293772556",
+                  "name": "Hu-Fei Zhu"
+                },
+                {
+                  "authorId": "2260912912",
+                  "name": "Jian-Hong Zhou"
+                },
+                {
+                  "authorId": "2352913106",
+                  "name": "Tian-Lei Wang"
+                },
+                {
+                  "authorId": "29776698",
+                  "name": "Pasquale Coscia"
+                },
+                {
+                  "authorId": "2651918",
+                  "name": "A. Genovese"
+                },
+                {
+                  "authorId": "2267748989",
+                  "name": "C. L. Philip Chen"
+                }
+              ],
+              "citationCount": 1,
+              "influentialCitationCount": 0,
+              "referenceCount": 60,
+              "url": "https://www.semanticscholar.org/paper/7bba94afb42e8049a0eb0b5a705647d7f9a17ee0",
+              "venue": "IEEE Transactions on Emerging Topics in Computational Intelligence"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "Cross-attention layers [56] inject textual semantics into the U-Net [57] architecture, enabling alignment between linguistic concepts and pixel-level structures."
+            ],
+            "citingPaper": {
+              "paperId": "6af79e83472c386d04e102fe23a388359fcfe089",
+              "title": "One-Shot Unsupervised Domain Adaptation for Semantic Segmentation With Self-Constrained Style Decoupling",
+              "year": 2026,
+              "abstract": "One-shot unsupervised domain adaptation (OSUDA) aims to adapt a segmentation model from a labeled source domain to a target domain where only a single unlabeled datum is available. Although style transfer-based techniques, where the source images are stylized to have the appearance of the target domain, have shown impressive performance, they often suffer from a lack of content diversity, style distortion, or style overfitting. To mitigate these issues, we propose a novel Self-Constrained Style Decoupling (SCSD) framework to directly decouple the style of an image, extend the target style space, and leverage a text-to-image diffusion model to generate a synthetic target dataset with diverse photo-realistic images following the style of the target domain. Specifically, to realize OSUDA for semantic segmentation, SCSD carries out three learning stages, including a style decoupling stage, a self-constraining fine-tuning stage, and an adaptive segmentation stage. The style vector of the single target image is first decoupled by a style decoupling network in the style decoupling stage. Then, a fine-tuned text-to-image diffusion model with the style vectors of the target image’s patch-shuffled variants is deployed to generate style-diversified images aligned with the target style space. At the final adaptive segmentation stage, we integrate the source domain and generated target domain datasets to train the generalized UDA segmentation model. Our SCSD can be seamlessly integrated with any UDA segmentation models, underscoring the practical value. Extensive experiments on the Cityscapes, GTA, and SYNTHIA datasets show that our SCSD can achieve superior performance by outperforming state-of-the-art OSUDA and T2I personalization methods in the realistic synthetic source domain to real-world target domain adaptation task under the one-shot setting.",
+              "authors": [
+                {
+                  "authorId": "2279165428",
+                  "name": "Jing-Hui Qin"
+                },
+                {
+                  "authorId": "2338976162",
+                  "name": "Hao Tan"
+                },
+                {
+                  "authorId": "2331881961",
+                  "name": "Ke-Bing Jin"
+                }
+              ],
+              "citationCount": 2,
+              "influentialCitationCount": 0,
+              "referenceCount": 73,
+              "url": "https://www.semanticscholar.org/paper/6af79e83472c386d04e102fe23a388359fcfe089",
+              "venue": "IEEE transactions on circuits and systems for video technology (Print)"
+            }
+          }
+        ]
+      },
+      "references": {
+        "offset": 0,
+        "data": [
+          {
+            "isInfluential": true,
+            "contexts": [
+              "Most of methods [5, 22, 40, 27, 30, 41, 35, 19, 42, 36] adopt the same backbone as ours and the others [32, 34] utilize stronger backbones.",
+              "Among the approaches, most of methods [40, 41, 42, 20, 33, 39] adopt the ResNet-101 as backbone and ReﬁneNet [22] adopts a more powerful network, i.e ., ResNet-152, as the backbone."
+            ],
+            "citedPaper": {
+              "paperId": "4eee87d960754f755fdec073a160af3e2e31672f",
+              "title": "PSANet: Point-wise Spatial Attention Network for Scene Parsing",
+              "year": 2018,
+              "abstract": null,
+              "authors": [
+                {
+                  "authorId": "3459894",
+                  "name": "Heng-Shuang Zhao"
+                },
+                {
+                  "authorId": "2153911759",
+                  "name": "Yi Zhang"
+                },
+                {
+                  "authorId": "1779129",
+                  "name": "Shu Liu"
+                },
+                {
+                  "authorId": "1788070",
+                  "name": "Jian-Ping Shi"
+                },
+                {
+                  "authorId": "1717179",
+                  "name": "Chen Change Loy"
+                },
+                {
+                  "authorId": "1807606",
+                  "name": "Da-Hua Lin"
+                },
+                {
+                  "authorId": "1729056",
+                  "name": "Jia-Ya Jia"
+                }
+              ],
+              "citationCount": 1147,
+              "influentialCitationCount": 97,
+              "referenceCount": 49,
+              "url": "https://www.semanticscholar.org/paper/4eee87d960754f755fdec073a160af3e2e31672f",
+              "venue": "European Conference on Computer Vision"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "Among the approaches, most of methods [40, 41, 42, 20, 33, 39] adopt the ResNet-101 as backbone and ReﬁneNet [22] adopts a more powerful network, i.e ., ResNet-152, as the backbone.",
+              "EncNet [39] achieves previous best performance among the methods and utilizes global pooling with image-level super-vision to collect image-level context information."
+            ],
+            "citedPaper": {
+              "paperId": "e746c8eec81384bd37dede9700be9c8a3700f936",
+              "title": "Context Encoding for Semantic Segmentation",
+              "year": 2018,
+              "abstract": "Recent work has made significant progress in improving spatial resolution for pixelwise labeling with Fully Convolutional Network (FCN) framework by employing Dilated/Atrous convolution, utilizing multi-scale features and refining boundaries. In this paper, we explore the impact of global contextual information in semantic segmentation by introducing the Context Encoding Module, which captures the semantic context of scenes and selectively highlights class-dependent featuremaps. The proposed Context Encoding Module significantly improves semantic segmentation results with only marginal extra computation cost over FCN. Our approach has achieved new state-of-the-art results 51.7% mIoU on PASCAL-Context, 85.9% mIoU on PASCAL VOC 2012. Our single model achieves a final score of 0.5567 on ADE20K test set, which surpasses the winning entry of COCO-Place Challenge 2017. In addition, we also explore how the Context Encoding Module can improve the feature representation of relatively shallow networks for the image classification on CIFAR-10 dataset. Our 14 layer network has achieved an error rate of 3.45%, which is comparable with state-of-the-art approaches with over 10Ã— more layers. The source code for the complete system are publicly available1.",
+              "authors": [
+                {
+                  "authorId": "2483065898",
+                  "name": "Hang Zhang"
+                },
+                {
+                  "authorId": "1710772",
+                  "name": "Kristin J. Dana"
+                },
+                {
+                  "authorId": "1788070",
+                  "name": "Jian-Ping Shi"
+                },
+                {
+                  "authorId": "48806269",
+                  "name": "Zhong-Yue Zhang"
+                },
+                {
+                  "authorId": "31843833",
+                  "name": "Xiaogang Wang"
+                },
+                {
+                  "authorId": "36183106",
+                  "name": "Ambrish Tyagi"
+                },
+                {
+                  "authorId": "145972492",
+                  "name": "Amit Agrawal"
+                }
+              ],
+              "citationCount": 1399,
+              "influentialCitationCount": 147,
+              "referenceCount": 62,
+              "url": "https://www.semanticscholar.org/paper/e746c8eec81384bd37dede9700be9c8a3700f936",
+              "venue": "2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "Speciﬁcally, current state-of-the-art semantic segmentation approaches based on [31] generates a dense attention map which has H × W weights (in green).",
+              "OCNet [38] and DANet [15] utilized Non-local module [31] to harvest the contextual information."
+            ],
+            "citedPaper": {
+              "paperId": "8899094797e82c5c185a0893896320ef77f60e64",
+              "title": "Non-local Neural Networks",
+              "year": 2017,
+              "abstract": "Both convolutional and recurrent operations are building blocks that process one local neighborhood at a time. In this paper, we present non-local operations as a generic family of building blocks for capturing long-range dependencies. Inspired by the classical non-local means method [4] in computer vision, our non-local operation computes the response at a position as a weighted sum of the features at all positions. This building block can be plugged into many computer vision architectures. On the task of video classification, even without any bells and whistles, our nonlocal models can compete or outperform current competition winners on both Kinetics and Charades datasets. In static image recognition, our non-local models improve object detection/segmentation and pose estimation on the COCO suite of tasks. Code will be made available.",
+              "authors": [
+                {
+                  "authorId": "39849136",
+                  "name": "X. Wang"
+                },
+                {
+                  "authorId": "2983898",
+                  "name": "Ross B. Girshick"
+                },
+                {
+                  "authorId": "1726095131",
+                  "name": "A. Gupta"
+                },
+                {
+                  "authorId": "39353098",
+                  "name": "Kaiming He"
+                }
+              ],
+              "citationCount": 10852,
+              "influentialCitationCount": 1022,
+              "referenceCount": 57,
+              "url": "https://www.semanticscholar.org/paper/8899094797e82c5c185a0893896320ef77f60e64",
+              "venue": "2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "SAC [40] and Deformable Convolutional Networks [11] improved the standard convolutional operator to handle the deformation and various scale of objects.",
+              "Among the approaches, most of methods [41, 42, 43, 20, 34, 40] adopt the ResNet-101 as backbone and RefineNet [21] adopts a more powerful network, i."
+            ],
+            "citedPaper": {
+              "paperId": "99c69fe118efbc47efc91ceaa3b2e711405eef20",
+              "title": "Scale-Adaptive Convolutions for Scene Parsing",
+              "year": 2017,
+              "abstract": "Many existing scene parsing methods adopt Convolutional Neural Networks with fixed-size receptive fields, which frequently result in inconsistent predictions of large objects and invisibility of small objects. To tackle this issue, we propose a scale-adaptive convolution to acquire flexiblesize receptive fields during scene parsing. Through adding a new scale regression layer, we can dynamically infer the position-adaptive scale coefficients which are adopted to resize the convolutional patches. Consequently, the receptive fields can be adjusted automatically according to the various sizes of the objects in scene images. Thus, the problems of invisible small objects and inconsistent large-object predictions can be alleviated. Furthermore, our proposed scale-adaptive convolutions are not only differentiable to learn the convolutional parameters and scale coefficients in an end-to-end way, but also of high parallelizability for the convenience of GPU implementation. Additionally, since the new scale regression layers are learned implicitly, any extra training supervision of object sizes is unnecessary. Extensive experiments on Cityscapes and ADE20K datasets well demonstrate the effectiveness of the proposed scaleadaptive convolutions.",
+              "authors": [
+                {
+                  "authorId": "49775222",
+                  "name": "Rui Zhang"
+                },
+                {
+                  "authorId": "144044848",
+                  "name": "Sheng Tang"
+                },
+                {
+                  "authorId": "1699819",
+                  "name": "Yong-Dong Zhang"
+                },
+                {
+                  "authorId": "30821609",
+                  "name": "Jin-Tao Li"
+                },
+                {
+                  "authorId": "143653681",
+                  "name": "S. Yan"
+                }
+              ],
+              "citationCount": 199,
+              "influentialCitationCount": 19,
+              "referenceCount": 35,
+              "url": "https://www.semanticscholar.org/paper/99c69fe118efbc47efc91ceaa3b2e711405eef20",
+              "venue": "IEEE International Conference on Computer Vision"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "Squeeze-and-Excitation Networks [18] enhanced the representational power of the network by modeling channel-wise relationships in an attention mechanism.",
+              "SAC [40] and Deformable Convolutional Networks [11] improved the standard convolutional operator to handle the deformation and various scale of objects."
+            ],
+            "citedPaper": {
+              "paperId": "fb37561499573109fc2cebb6a7b08f44917267dd",
+              "title": "Squeeze-and-Excitation Networks",
+              "year": 2017,
+              "abstract": "Convolutional neural networks are built upon the convolution operation, which extracts informative features by fusing spatial and channel-wise information together within local receptive fields. In order to boost the representational power of a network, several recent approaches have shown the benefit of enhancing spatial encoding. In this work, we focus on the channel relationship and propose a novel architectural unit, which we term the \"Squeeze-and-Excitation\" (SE) block, that adaptively recalibrates channel-wise feature responses by explicitly modelling interdependencies between channels. We demonstrate that by stacking these blocks together, we can construct SENet architectures that generalise extremely well across challenging datasets. Crucially, we find that SE blocks produce significant performance improvements for existing state-of-the-art deep architectures at minimal additional computational cost. SENets formed the foundation of our ILSVRC 2017 classification submission which won first place and significantly reduced the top-5 error to 2.251%, achieving a ~25% relative improvement over the winning entry of 2016. Code and models are available at https://github.com/hujie-frank/SENet.",
+              "authors": [
+                {
+                  "authorId": "145815850",
+                  "name": "Jie Hu"
+                },
+                {
+                  "authorId": "152148573",
+                  "name": "Li Shen"
+                },
+                {
+                  "authorId": "2087137982",
+                  "name": "Gang Sun"
+                }
+              ],
+              "citationCount": 39215,
+              "influentialCitationCount": 2509,
+              "referenceCount": 85,
+              "url": "https://www.semanticscholar.org/paper/fb37561499573109fc2cebb6a7b08f44917267dd",
+              "venue": "2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "[6] used different dilation convolutions to harvest pixel-wise contextual information at the different range, donated as “+ASPP”; 4) Wang et al .",
+              "Among these approaches, Deeplabv3 [6] and CCNet adopt the same backbone and multi-scale testing strategy."
+            ],
+            "citedPaper": {
+              "paperId": "ee4a012a4b12d11d7ab8c0e79c61e807927a163c",
+              "title": "Rethinking Atrous Convolution for Semantic Image Segmentation",
+              "year": 2017,
+              "abstract": "In this work, we revisit atrous convolution, a powerful tool to explicitly adjust filter's field-of-view as well as control the resolution of feature responses computed by Deep Convolutional Neural Networks, in the application of semantic image segmentation. To handle the problem of segmenting objects at multiple scales, we design modules which employ atrous convolution in cascade or in parallel to capture multi-scale context by adopting multiple atrous rates. Furthermore, we propose to augment our previously proposed Atrous Spatial Pyramid Pooling module, which probes convolutional features at multiple scales, with image-level features encoding global context and further boost performance. We also elaborate on implementation details and share our experience on training our system. The proposed `DeepLabv3' system significantly improves over our previous DeepLab versions without DenseCRF post-processing and attains comparable performance with other state-of-art models on the PASCAL VOC 2012 semantic image segmentation benchmark.",
+              "authors": [
+                {
+                  "authorId": "34192119",
+                  "name": "Liang-Chieh Chen"
+                },
+                {
+                  "authorId": "2776496",
+                  "name": "G. Papandreou"
+                },
+                {
+                  "authorId": "3302320",
+                  "name": "Florian Schroff"
+                },
+                {
+                  "authorId": "2595180",
+                  "name": "Hartwig Adam"
+                }
+              ],
+              "citationCount": 10649,
+              "influentialCitationCount": 1247,
+              "referenceCount": 96,
+              "url": "https://www.semanticscholar.org/paper/ee4a012a4b12d11d7ab8c0e79c61e807927a163c",
+              "venue": "arXiv.org"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "Most of methods [5, 22, 40, 27, 30, 41, 35, 19, 42, 36] adopt the same backbone as ours and the others [32, 34] utilize stronger backbones.",
+              "[27] utilized global convolution network for contextual information aggregation, donated as “+GCN”."
+            ],
+            "citedPaper": {
+              "paperId": "3617ccfec4bed2d8ac15d0ad1a35b589d9b270cb",
+              "title": "Large Kernel Matters — Improve Semantic Segmentation by Global Convolutional Network",
+              "year": 2017,
+              "abstract": "One of recent trends [31, 32, 14] in network architecture design is stacking small filters (e.g., 1x1 or 3x3) in the entire network because the stacked small filters is more efficient than a large kernel, given the same computational complexity. However, in the field of semantic segmentation, where we need to perform dense per-pixel prediction, we find that the large kernel (and effective receptive field) plays an important role when we have to perform the classification and localization tasks simultaneously. Following our design principle, we propose a Global Convolutional Network to address both the classification and localization issues for the semantic segmentation. We also suggest a residual-based boundary refinement to further refine the object boundaries. Our approach achieves state-of-art performance on two public benchmarks and significantly outperforms previous results, 82.2% (vs 80.2%) on PASCAL VOC 2012 dataset and 76.9% (vs 71.8%) on Cityscapes dataset.",
+              "authors": [
+                {
+                  "authorId": "2113567716",
+                  "name": "Chao Peng"
+                },
+                {
+                  "authorId": "50875121",
+                  "name": "Xiangyu Zhang"
+                },
+                {
+                  "authorId": "2116565951",
+                  "name": "Gang Yu"
+                },
+                {
+                  "authorId": "1873167",
+                  "name": "G. Luo"
+                },
+                {
+                  "authorId": "2032184078",
+                  "name": "Jian Sun"
+                }
+              ],
+              "citationCount": 1646,
+              "influentialCitationCount": 145,
+              "referenceCount": 42,
+              "url": "https://www.semanticscholar.org/paper/3617ccfec4bed2d8ac15d0ad1a35b589d9b270cb",
+              "venue": "Computer Vision and Pattern Recognition"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "Most of methods [5, 22, 40, 27, 30, 41, 35, 19, 42, 36] adopt the same backbone as ours and the others [32, 34] utilize stronger backbones.",
+              "[41] further introduced PSPNet with pyramid pooling module to capture contextual information."
+            ],
+            "citedPaper": {
+              "paperId": "1031a69923b80ad01cf3fbb703d10757a80e699b",
+              "title": "Pyramid Scene Parsing Network",
+              "year": 2016,
+              "abstract": "Scene parsing is challenging for unrestricted open vocabulary and diverse scenes. In this paper, we exploit the capability of global context information by different-region-based context aggregation through our pyramid pooling module together with the proposed pyramid scene parsing network (PSPNet). Our global prior representation is effective to produce good quality results on the scene parsing task, while PSPNet provides a superior framework for pixel-level prediction. The proposed approach achieves state-of-the-art performance on various datasets. It came first in ImageNet scene parsing challenge 2016, PASCAL VOC 2012 benchmark and Cityscapes benchmark. A single PSPNet yields the new record of mIoU accuracy 85.4% on PASCAL VOC 2012 and accuracy 80.2% on Cityscapes.",
+              "authors": [
+                {
+                  "authorId": "3459894",
+                  "name": "Heng-Shuang Zhao"
+                },
+                {
+                  "authorId": "1788070",
+                  "name": "Jian-Ping Shi"
+                },
+                {
+                  "authorId": "50844674",
+                  "name": "Xiaojuan Qi"
+                },
+                {
+                  "authorId": "31843833",
+                  "name": "Xiaogang Wang"
+                },
+                {
+                  "authorId": "1729056",
+                  "name": "Jia-Ya Jia"
+                }
+              ],
+              "citationCount": 15305,
+              "influentialCitationCount": 1789,
+              "referenceCount": 47,
+              "url": "https://www.semanticscholar.org/paper/1031a69923b80ad01cf3fbb703d10757a80e699b",
+              "venue": "Computer Vision and Pattern Recognition"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

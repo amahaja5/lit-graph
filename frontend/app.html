@@ -31,6 +31,20 @@
         </div>
       </header>
 
+      <section id="demo-bar" class="demo-bar" aria-label="Interactive demo" hidden>
+        <div class="demo-bar-head">
+          <div class="demo-bar-copy">
+            <span class="demo-badge">Interactive demo</span>
+            <p class="muted">Exploring 3 preloaded papers. Sign in with an approved Zotero account for live paper search, full graph expansion, and exports.</p>
+          </div>
+          <div class="demo-bar-actions">
+            <button id="demo-signin-btn" type="button">Sign in with Zotero</button>
+            <a id="demo-request-link" class="demo-request-link" href="#" hidden>Request access</a>
+          </div>
+        </div>
+        <div id="demo-presets" class="demo-presets" role="group" aria-label="Preloaded demo papers"></div>
+      </section>
+
       <form id="search-form" class="search-form" novalidate>
           <label for="paper-id-input" class="sr-only">Semantic Scholar ID / DOI / arXiv ID / PubMed ID / NBER ID</label>
           <input
@@ -234,6 +248,7 @@
               <h3>Review Cart</h3>
             </div>
             <p class="muted">Export selected papers as BibTeX or identifier text.</p>
+            <p id="review-demo-note" class="muted review-demo-note" hidden>Demo cart — sign in with an approved Zotero account to export BibTeX, IDs, or save to Zotero.</p>
             <ul id="review-list" class="review-list"></ul>
           </div>
 

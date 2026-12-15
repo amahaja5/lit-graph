@@ -21,17 +21,22 @@ export function createReviewCart({
     onSelectNode?.(button.dataset.paperId);
   });
 
-  function render(nodes) {
+  function render(nodes, { exportLocked = false } = {}) {
     const items = Array.isArray(nodes) ? nodes : [];
+    const exportDisabled = exportLocked || items.length === 0;
+    const lockedTitle = exportLocked ? "Sign in with an approved Zotero account to export." : "";
     countEl.textContent = String(items.length);
     if (exportBibtexBtnEl) {
-      exportBibtexBtnEl.disabled = items.length === 0;
+      exportBibtexBtnEl.disabled = exportDisabled;
+      exportBibtexBtnEl.title = lockedTitle;
     }
     if (exportIdentifiersBtnEl) {
-      exportIdentifiersBtnEl.disabled = items.length === 0;
+      exportIdentifiersBtnEl.disabled = exportDisabled;
+      exportIdentifiersBtnEl.title = lockedTitle;
     }
     if (exportSortEl) {
-      exportSortEl.disabled = items.length === 0;
+      exportSortEl.disabled = exportDisabled;
+      exportSortEl.title = lockedTitle;
     }
 
     listEl.replaceChildren();

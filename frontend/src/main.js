@@ -1,5 +1,13 @@
 import { createApiClient } from "./apiClient.js";
 import {
+  DEFAULT_DEMO_KEY,
+  DEMO_PAPERS,
+  createDemoClient,
+  getPrebakedExpansion,
+  hasPrebakedExpansion,
+  isDemoMode,
+} from "./graph/demoCatalog.js";
+import {
   DEFAULT_EXPANSION_PAPERS_PER_SIDE,
   normalizeExpansionCount,
 } from "./graph/expansionSettings.js";
@@ -22,11 +30,14 @@ import { createZoteroCartSaver } from "./review/zoteroCart.js";
 import { onZoteroChange, signInToZotero, zoteroStatus } from "./shared/zoteroAccount.js";
 
 const EXPANSION_LIMIT = 100;
-const SIGNED_OUT_DEFAULT_PAPER = "ARXIV:1706.03762";
 const COPYRIGHT_START_YEAR = 2026;
 const $current_year = new Date().getFullYear();
 
 const elements = {
+  demoBar: document.querySelector("#demo-bar"),
+  demoPresets: document.querySelector("#demo-presets"),
+  demoSignInBtn: document.querySelector("#demo-signin-btn"),
+  demoRequestLink: document.querySelector("#demo-request-link"),
   searchForm: document.querySelector("#search-form"),
   searchInput: document.querySelector("#paper-id-input"),
   searchSubmit: document.querySelector("#search-submit"),
@@ -59,12 +70,18 @@ const elements = {
   exportSortSelect: document.querySelector("#export-bibtex-sort"),
   exportBibtexBtn: document.querySelector("#export-bibtex-btn"),
   exportIdentifiersBtn: document.querySelector("#export-identifiers-btn"),
+  reviewDemoNote: document.querySelector("#review-demo-note"),
   reviewSection: document.querySelector("#review-section"),
   copyrightText: document.querySelector("#copyright-text"),
 };
 
 const store = new GraphStore();
 const api = createApiClient();
+const demoClient = createDemoClient();
+let demoMode = false;
+let activeDemoKey = DEFAULT_DEMO_KEY;
+let activeDemoSnapshot = null;
+let contactFetched = false;
 const renderer = createGraphRenderer({
   svgEl: elements.graphSvg,
   onNodeClick: handleNodeClick,
@@ -106,8 +123,20 @@ const reviewCart = createReviewCart({
   exportBibtexBtnEl: elements.exportBibtexBtn,
   exportIdentifiersBtnEl: elements.exportIdentifiersBtn,
   exportSortEl: elements.exportSortSelect,
-  onExportBibtex: options => exportReview("bibtex", options),
-  onExportIdentifiers: options => exportReview("identifiers", options),
+  onExportBibtex: options => {
+    if (demoMode) {
+      setError("Sign in with an approved Zotero account to export BibTeX.");
+      return;
+    }
+    return exportReview("bibtex", options);
+  },
+  onExportIdentifiers: options => {
+    if (demoMode) {
+      setError("Sign in with an approved Zotero account to export identifiers.");
+      return;
+    }
+    return exportReview("identifiers", options);
+  },
   onSelectNode: selectNode,
 });
 
@@ -122,17 +151,123 @@ const zoteroCart = createZoteroCartSaver({
   getSeedTitle: () => store.getNode(store.seedPaperId)?.title,
   account: { status: zoteroStatus, signIn: signInToZotero },
 });
-onZoteroChange((status) => {
-  zoteroCart.render();
-  // Give signed-out visitors a useful starting point, while respecting an
-  // explicit paper search or a direct link to another workspace.
-  if (status?.connected === false
-    && (!location.hash || location.hash === "#explore")
-    && !store.seedPaperId
-    && !elements.searchInput.value.trim()) {
-    loadSeedPaper(SIGNED_OUT_DEFAULT_PAPER);
+
+function renderDemoPresets() {
+  if (!elements.demoPresets) return;
+  elements.demoPresets.replaceChildren();
+  for (const paper of DEMO_PAPERS) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "demo-preset-btn";
+    button.dataset.demoKey = paper.key;
+    button.setAttribute("aria-pressed", String(demoMode && activeDemoKey === paper.key));
+
+    const top = document.createElement("span");
+    top.className = "demo-preset-top";
+    const badge = document.createElement("span");
+    badge.className = "demo-preset-badge";
+    badge.textContent = paper.badge;
+    const idSpan = document.createElement("span");
+    idSpan.textContent = paper.seedInput;
+    top.append(badge, idSpan);
+
+    const title = document.createElement("span");
+    title.className = "demo-preset-title";
+    title.textContent = paper.title;
+
+    const meta = document.createElement("span");
+    meta.className = "demo-preset-meta";
+    meta.textContent = paper.subtitle;
+
+    button.append(top, title, meta);
+    button.addEventListener("click", () => loadDemoPaper(paper.key));
+    elements.demoPresets.append(button);
   }
+}
+
+function updateDemoPresetSelection() {
+  if (!elements.demoPresets) return;
+  for (const btn of elements.demoPresets.querySelectorAll("button[data-demo-key]")) {
+    btn.setAttribute("aria-pressed", String(demoMode && btn.dataset.demoKey === activeDemoKey));
+  }
+}
+
+async function hydrateDemoContactLink() {
+  if (contactFetched || !elements.demoRequestLink) return;
+  contactFetched = true;
+  try {
+    const res = await fetch("/api/contact", { headers: { Accept: "application/json" } });
+    const contact = res.ok ? await res.json() : null;
+    if (!contact?.email) return;
+    const body = [
+      "Hi,", "",
+      "I'd like access to Groundwork.", "",
+      "Name: ",
+      "Zotero username: ",
+      "What I would like to use it for: ",
+    ].join("\n");
+    elements.demoRequestLink.href = `mailto:${contact.email}?subject=${encodeURIComponent("Groundwork access request")}&body=${encodeURIComponent(body)}`;
+    elements.demoRequestLink.hidden = false;
+  } catch { /* Optional access-request link stays hidden when unconfigured. */ }
+}
+
+function applyAccessMode(status) {
+  const wasDemo = demoMode;
+  demoMode = isDemoMode(status, { search: window.location.search });
+
+  if (elements.demoBar) {
+    elements.demoBar.hidden = !demoMode;
+  }
+  if (elements.demoSignInBtn) {
+    const canSignIn = Boolean(status?.configured);
+    elements.demoSignInBtn.hidden = Boolean(status?.connected);
+    elements.demoSignInBtn.disabled = !canSignIn;
+    elements.demoSignInBtn.title = !canSignIn ? "Zotero sign-in is not set up on this server." : "";
+  }
+  if (elements.reviewDemoNote) {
+    elements.reviewDemoNote.hidden = !demoMode;
+  }
+
+  searchBar.setLocked(demoMode, {
+    placeholder: "Sign in with an approved Zotero account to load any DOI, arXiv, PMID, or NBER paper",
+    buttonLabel: "Sign in to search",
+  });
+
+  if (elements.expansionModeSelect) {
+    elements.expansionModeSelect.disabled = demoMode;
+    elements.expansionModeSelect.title = demoMode ? "Sign in with an approved account to change live expansion mode." : "";
+  }
+  if (elements.expansionCountInput) {
+    elements.expansionCountInput.disabled = demoMode;
+    elements.expansionCountInput.title = demoMode ? "Sign in with an approved account to change live expansion size." : "";
+  }
+
+  updateDemoPresetSelection();
+  zoteroCart.render();
+
+  if (demoMode) {
+    hydrateDemoContactLink();
+    const onExplore = !location.hash || location.hash === "#explore";
+    if (onExplore && (!store.seedPaperId || (!wasDemo && !activeDemoSnapshot))) {
+      loadDemoPaper(activeDemoKey || DEFAULT_DEMO_KEY);
+    } else {
+      renderApp();
+    }
+  } else {
+    activeDemoSnapshot = null;
+    if (wasDemo) {
+      setStatus("Signed in. Live paper search, full graph expansion, and exports are unlocked.");
+      clearError();
+    }
+    renderApp();
+  }
+}
+
+elements.demoSignInBtn?.addEventListener("click", () => {
+  signInToZotero().catch((error) => setError(formatErrorMessage(error)));
 });
+
+onZoteroChange(applyAccessMode);
 
 let activeSeedRequestId = 0;
 const pendingNodeDetailFetches = new Set();
@@ -146,12 +281,76 @@ elements.yearBarsBtn.addEventListener("click", toggleYearBars);
 elements.expansionModeSelect.addEventListener("change", handleExpansionModeChange);
 elements.expansionCountInput.addEventListener("change", handleExpansionCountChange);
 window.addEventListener("resize", () => renderApp());
+window.addEventListener("litgraph-workspace", (event) => {
+  if (event.detail === "explore" && demoMode && !store.seedPaperId) {
+    loadDemoPaper(activeDemoKey || DEFAULT_DEMO_KEY);
+  }
+});
 
+renderDemoPresets();
 renderApp();
 updateFooterYear();
+if (zoteroStatus() !== null) {
+  applyAccessMode(zoteroStatus());
+} else if (isDemoMode(null, { search: window.location.search }) && new URLSearchParams(window.location.search).has("demo")) {
+  applyAccessMode(null);
+}
 searchBar.focus();
 
+async function loadDemoPaper(demoKey) {
+  const requestId = ++activeSeedRequestId;
+  activeDemoKey = demoKey;
+  updateDemoPresetSelection();
+  setStatus("Loading preloaded demo graph...");
+  clearError();
+
+  try {
+    const { entry, snapshot } = await demoClient.loadDemo(demoKey);
+    if (requestId !== activeSeedRequestId) return;
+
+    activeDemoKey = entry.key;
+    activeDemoSnapshot = snapshot;
+    updateDemoPresetSelection();
+
+    const rootNode = toPaperNode(snapshot.paper, { isRoot: true, state: "unexplored" });
+    if (!rootNode) {
+      throw new Error("Demo snapshot contained invalid paper data.");
+    }
+
+    store.setRoot(rootNode);
+    pendingNodeDetailFetches.clear();
+    completedNodeDetailFetches.clear();
+
+    const citationBatch = normalizeCitationBatch(rootNode.paperId, snapshot.citations);
+    const referenceBatch = normalizeReferenceBatch(rootNode.paperId, snapshot.references);
+    const topCitations = selectCandidatesForMode(citationBatch.candidates, DEFAULT_EXPANSION_PAPERS_PER_SIDE, {
+      mode: EXPANSION_MODE_RELEVANCE,
+    });
+    const topReferences = selectCandidatesForMode(referenceBatch.candidates, DEFAULT_EXPANSION_PAPERS_PER_SIDE, {
+      mode: EXPANSION_MODE_RELEVANCE,
+    });
+
+    store.setNodeState(rootNode.paperId, "loading");
+    store.mergeExpansion(rootNode.paperId, [...topCitations, ...topReferences]);
+
+    const prebakedCount = Object.keys(snapshot.expansions || {}).length;
+    setStatus(
+      `Loaded ${entry.badge} demo: ${entry.title}${prebakedCount ? ` (${prebakedCount} neighbor node${prebakedCount === 1 ? "" : "s"} include a preloaded 2nd-hop expansion).` : "."}`,
+    );
+    renderApp();
+  } catch (error) {
+    if (requestId !== activeSeedRequestId) return;
+    setError(formatErrorMessage(error));
+    setStatus("");
+    renderApp();
+  }
+}
+
 async function loadSeedPaper(rawPaperId) {
+  if (demoMode) {
+    setError("Live paper search requires an approved Zotero account. Choose one of the 3 preloaded demo papers above.");
+    return;
+  }
   const paperId = String(rawPaperId || "").trim();
   if (!paperId) return;
 
@@ -195,6 +394,15 @@ async function loadSeedPaper(rawPaperId) {
 async function handleNodeClick(node) {
   if (!node?.paperId) return;
   selectNode(node.paperId);
+  if (demoMode) {
+    const canDemoExpand = store.canExpand(node.paperId) && hasPrebakedExpansion(activeDemoSnapshot, node.paperId);
+    setStatus(
+      canDemoExpand
+        ? "Node selected. This demo node has a preloaded 2nd-hop expansion — click Expand Node (Demo)."
+        : "Node selected. Review metadata and abstract in Paper Details.",
+    );
+    return;
+  }
   setStatus("Node selected. Review the abstract, then click Expand Node to expand.");
   await hydrateNodeDetailsIfNeeded(node.paperId);
 }
@@ -206,6 +414,7 @@ function selectNode(nodeId) {
 }
 
 async function hydrateNodeDetailsIfNeeded(nodeId) {
+  if (demoMode) return;
   const node = store.getNode(nodeId);
   if (!node) return;
 
@@ -270,6 +479,33 @@ async function expandNode(nodeId, { isBootstrap = false, requestId = activeSeedR
   if (!node) return;
   if (!store.canExpand(nodeId)) {
     setStatus(node.state === "expanded" ? "Node already expanded in MVP (no refetch)." : "Node expansion already in progress.");
+    renderApp();
+    return;
+  }
+
+  if (demoMode) {
+    const prebaked = getPrebakedExpansion(activeDemoSnapshot, nodeId);
+    if (!prebaked) {
+      setStatus("Demo mode: sign in with an approved Zotero account to expand live.");
+      renderApp();
+      return;
+    }
+
+    store.setNodeState(nodeId, "loading");
+    store.setSelectedNode(nodeId);
+    clearError();
+
+    const citationBatch = normalizeCitationBatch(nodeId, prebaked.citations);
+    const referenceBatch = normalizeReferenceBatch(nodeId, prebaked.references);
+    const topCitations = selectCandidatesForMode(citationBatch.candidates, DEFAULT_EXPANSION_PAPERS_PER_SIDE, {
+      mode: EXPANSION_MODE_RELEVANCE,
+    });
+    const topReferences = selectCandidatesForMode(referenceBatch.candidates, DEFAULT_EXPANSION_PAPERS_PER_SIDE, {
+      mode: EXPANSION_MODE_RELEVANCE,
+    });
+    const mergedCandidates = [...topCitations, ...topReferences];
+    store.mergeExpansion(nodeId, mergedCandidates);
+    setStatus(`Demo expansion complete: added ${topCitations.length} citing and ${topReferences.length} referenced papers.`);
     renderApp();
     return;
   }
@@ -358,11 +594,17 @@ function renderApp() {
     ? `${snapshot.nodes.length} node${snapshot.nodes.length === 1 ? "" : "s"} • ${snapshot.links.length} link${snapshot.links.length === 1 ? "" : "s"}`
     : "No graph loaded";
 
+  const canStoreExpand = selectedNode ? store.canExpand(selectedNode.paperId) : false;
+  const demoExpandable = Boolean(demoMode && canStoreExpand && selectedNode && hasPrebakedExpansion(activeDemoSnapshot, selectedNode.paperId));
+  const expandLocked = Boolean(demoMode && canStoreExpand && !demoExpandable);
+
   sidecar.render(selectedNode, {
-    canExpand: selectedNode ? store.canExpand(selectedNode.paperId) : false,
+    canExpand: demoMode ? demoExpandable : canStoreExpand,
+    expandLocked,
+    demoExpandable,
   });
 
-  reviewCart.render(reviewNodes);
+  reviewCart.render(reviewNodes, { exportLocked: demoMode });
   zoteroCart.render();
   renderNotices(snapshot.notices);
 }

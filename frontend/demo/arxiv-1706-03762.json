@@ -1,0 +1,2644 @@
+{
+  "meta": {
+    "key": "arxiv",
+    "badge": "arXiv",
+    "seedInput": "ARXIV:1706.03762",
+    "field": "Machine Learning",
+    "capturedAt": "2026-12-15"
+  },
+  "paper": {
+    "paperId": "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+    "title": "Attention is All you Need",
+    "year": 2017,
+    "abstract": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles by over 2 BLEU. On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature. We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data.",
+    "authors": [
+      {
+        "authorId": "40348417",
+        "name": "Ashish Vaswani"
+      },
+      {
+        "authorId": "1846258",
+        "name": "Noam Shazeer"
+      },
+      {
+        "authorId": "3877127",
+        "name": "N. Parmar"
+      },
+      {
+        "authorId": "39328010",
+        "name": "J. Uszkoreit"
+      },
+      {
+        "authorId": "145024664",
+        "name": "L. Jones"
+      },
+      {
+        "authorId": "19177000",
+        "name": "Aidan N. Gomez"
+      },
+      {
+        "authorId": "40527594",
+        "name": "L. Kaiser"
+      },
+      {
+        "authorId": "3443442",
+        "name": "I. Polosukhin"
+      }
+    ],
+    "citationCount": 209070,
+    "influentialCitationCount": 21906,
+    "referenceCount": 41,
+    "url": "https://www.semanticscholar.org/paper/204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+    "venue": "Neural Information Processing Systems"
+  },
+  "citations": {
+    "offset": 0,
+    "data": [
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "1505eda5f714555a6b661d52ba7d9ecf5f12a1d7",
+          "title": "3D HyFormer: A hybrid transformer with dense-sparse attention for point cloud semantic segmentation",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2316142526",
+              "name": "Zhi-Qiang Jiao"
+            },
+            {
+              "authorId": "2465542458",
+              "name": "Kang-Nian Wang"
+            },
+            {
+              "authorId": "2108027918",
+              "name": "Yan-Han Zhang"
+            },
+            {
+              "authorId": "2345485924",
+              "name": "Min Wang"
+            },
+            {
+              "authorId": "2325147077",
+              "name": "Si-Bo Qiao"
+            },
+            {
+              "authorId": "2283738466",
+              "name": "Zhan-Hua Huang"
+            }
+          ],
+          "citationCount": 1,
+          "influentialCitationCount": 0,
+          "referenceCount": 26,
+          "url": "https://www.semanticscholar.org/paper/1505eda5f714555a6b661d52ba7d9ecf5f12a1d7",
+          "venue": "Pattern Recognition"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "034f4510f8e43a7ba1c39ae33501bb4acbfea80d",
+          "title": "Wind-Mamba: Persistence-guided dual-domain multi-step forecasting for marine wind prediction on unmanned sailboats",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2163295809",
+              "name": "Ying-Jie Deng"
+            },
+            {
+              "authorId": "2590445085",
+              "name": "Ziang Yan"
+            },
+            {
+              "authorId": "2108134315",
+              "name": "Wei-Dong Zhang"
+            },
+            {
+              "authorId": "2590368745",
+              "name": "Peng-Fei Liang"
+            },
+            {
+              "authorId": "2367090403",
+              "name": "Fang-Cheng Liu"
+            },
+            {
+              "authorId": "2198882267",
+              "name": "Yi-Fei Xu"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 37,
+          "url": "https://www.semanticscholar.org/paper/034f4510f8e43a7ba1c39ae33501bb4acbfea80d",
+          "venue": "Applied Soft Computing"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "2cd93e9d1e32d6f8fd4dc8814122501b6506ab44",
+          "title": "Inferring gender from author names with local LLMs: A multi-model evaluation",
+          "year": 2027,
+          "abstract": "Gender identification of researchers is a common practice in scientometric studies examining inequalities in science. The most widely used approach relies on inferring gender from author names using commercial APIs or name-gender dictionaries, which often lack transparency. This study explores the use of local open-weight Large Language Models (LLMs) as an alternative for name-based gender classification. We evaluate 25 models from seven leading families (Llama, Gemma, Phi, Mistral, Qwen, DeepSeek, and Yi), ranging from 270 million to 70 billion parameters, using a reference dataset of nearly 200,000 names across 195 countries extracted from Wikidata, which allows for a systematic discussion of the size–performance relationship and of cross-family differences than is possible in other studies of the kind. Results show that top-performing models achieve F1-Scores above 0.90 for both gender categories, positioning local LLMs as a viable alternative to proprietary tools. A direct head-to-head comparison with two widely used traditional baselines (WGND 2.0 and Gender-Guesser) on the same reference dataset confirms that the best local LLMs outperform dictionary-based approaches in macro-F1, with the advantage driven primarily by coverage (≈ 95% versus ≈ 45%) rather than by per-prediction accuracy. All models exhibit systematic gender bias, showing higher precision for men and higher recall for women. Two models stand out for practical deployment: Llama3.1-8b, which combines near-top accuracy (macro-F1 ≈ 0.93) with the lowest abstention rate of the cohort (≈ 2%) and the smallest footprint among the top performers, and Mistral-Nemo-12b, which attains marginally higher macro-F1 (≈ 0.94) at a verified low operational cost. The two are practically equivalent in accuracy and differ mainly in computational footprint and coverage.",
+          "authors": [
+            {
+              "authorId": "2593447502",
+              "name": "Victor Herrero-Solana"
+            },
+            {
+              "authorId": "2261638742",
+              "name": "Elvira González-Salmón"
+            },
+            {
+              "authorId": "1403841396",
+              "name": "N. Robinson-García"
+            }
+          ],
+          "citationCount": 3,
+          "influentialCitationCount": 0,
+          "referenceCount": 54,
+          "url": "https://www.semanticscholar.org/paper/2cd93e9d1e32d6f8fd4dc8814122501b6506ab44",
+          "venue": "Jurnal Informa"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "1e70e0353c42e780446d5ef03cc4b2261598bd93",
+          "title": "CoSSMA: a deep cross-modal state-space coupling network for robust and trustworthy human-state perception toward health-care robot engineering",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2302360436",
+              "name": "Shi-Fan Niu"
+            },
+            {
+              "authorId": "2134886858",
+              "name": "Rong Deng"
+            },
+            {
+              "authorId": "2595018129",
+              "name": "Jian-Wei Zhang"
+            },
+            {
+              "authorId": "2057582839",
+              "name": "F. Cheng"
+            },
+            {
+              "authorId": "2594888263",
+              "name": "Yang Zhang"
+            },
+            {
+              "authorId": "2154925829",
+              "name": "Chun Yang"
+            },
+            {
+              "authorId": "2366681207",
+              "name": "Yu Zhong"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 39,
+          "url": "https://www.semanticscholar.org/paper/1e70e0353c42e780446d5ef03cc4b2261598bd93",
+          "venue": "Expert systems with applications"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "1e64f3849aea988c4c6e8cfe68a2ebb1996e0565",
+          "title": "An integrated early warning framework for backdraft forecasting based on TCN–Transformer and ensemble learning",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2331378895",
+              "name": "Zhi Hong"
+            },
+            {
+              "authorId": "2595556532",
+              "name": "Wan-Gen Wu"
+            },
+            {
+              "authorId": "2595508354",
+              "name": "Jia-Bin Liao"
+            },
+            {
+              "authorId": "2595491135",
+              "name": "Tao-Tao Gui"
+            },
+            {
+              "authorId": "2284525961",
+              "name": "Xi-Wen Lei"
+            },
+            {
+              "authorId": "2116231798",
+              "name": "Chun-Xiang Liu"
+            },
+            {
+              "authorId": "2258083874",
+              "name": "Long-Xing Yu"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 32,
+          "url": "https://www.semanticscholar.org/paper/1e64f3849aea988c4c6e8cfe68a2ebb1996e0565",
+          "venue": "Fire safety journal"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "01551f6fad612002ee45a48099214e99a99e7592",
+          "title": "BAMTR: behavior-aware mobile phone trajectory recovery via adaptive historical prior reasoning",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2348986458",
+              "name": "You-Jun Tu"
+            },
+            {
+              "authorId": "2462542038",
+              "name": "Zhi-Yuan Zhao"
+            },
+            {
+              "authorId": "2192503140",
+              "name": "Sheng Wu"
+            },
+            {
+              "authorId": "2596967058",
+              "name": "Bao-Hua Deng"
+            },
+            {
+              "authorId": "1476738431",
+              "name": "Pei-Xiao Wang"
+            },
+            {
+              "authorId": "2111468292",
+              "name": "Da-Wen Yu"
+            },
+            {
+              "authorId": "2320183501",
+              "name": "Qun-Yong Wu"
+            },
+            {
+              "authorId": "2329188774",
+              "name": "Shi-Yu Yang"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 45,
+          "url": "https://www.semanticscholar.org/paper/01551f6fad612002ee45a48099214e99a99e7592",
+          "venue": "Expert systems with applications"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "8c35f00bf4443cb85832297cd55609a0e167516d",
+          "title": "Multi-granularity 3D Visual Language Tracking from monocular videos: A benchmark and model",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2346637605",
+              "name": "Hong-Kai Wei"
+            },
+            {
+              "authorId": "2406880440",
+              "name": "Rongsheg Wang"
+            },
+            {
+              "authorId": "2344274603",
+              "name": "Ke-Yu Guo"
+            },
+            {
+              "authorId": "2351422308",
+              "name": "Yongle Huang"
+            },
+            {
+              "authorId": "2292412923",
+              "name": "Shi-Jie Sun"
+            },
+            {
+              "authorId": "2192034619",
+              "name": "Xiang-Yu Song"
+            },
+            {
+              "authorId": "3446916",
+              "name": "Ming-Tao Feng"
+            },
+            {
+              "authorId": "2371137112",
+              "name": "Naveed Akhtar"
+            }
+          ],
+          "citationCount": 3,
+          "influentialCitationCount": 0,
+          "referenceCount": 28,
+          "url": "https://www.semanticscholar.org/paper/8c35f00bf4443cb85832297cd55609a0e167516d",
+          "venue": "Pattern Recognition"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "36ffd485ac63d88bcddf158a722e352944ebd671",
+          "title": "CroIPNet: Cross-site Individual-Population Graph Integration Network for neurodevelopmental disorder understanding",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2337661927",
+              "name": "Kai Wu"
+            },
+            {
+              "authorId": "2268907754",
+              "name": "Hong Wang"
+            },
+            {
+              "authorId": "2304298459",
+              "name": "Tian-Yu Liu"
+            },
+            {
+              "authorId": "2337607431",
+              "name": "Fulin Zheng"
+            },
+            {
+              "authorId": "1966961",
+              "name": "Yan-Shen Sun"
+            }
+          ],
+          "citationCount": 3,
+          "influentialCitationCount": 0,
+          "referenceCount": 40,
+          "url": "https://www.semanticscholar.org/paper/36ffd485ac63d88bcddf158a722e352944ebd671",
+          "venue": "Pattern Recognition"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "152f487f79bdc6016463f71d343ac1e714ecf2cb",
+          "title": "FocusFormer: Progressive focus attention for camouflaged object detection",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2131830157",
+              "name": "Zhao-Bing Qiu"
+            },
+            {
+              "authorId": "2503572418",
+              "name": "Yang Xiang"
+            },
+            {
+              "authorId": "2363431513",
+              "name": "Qian-Qian Qiu"
+            },
+            {
+              "authorId": "2276266157",
+              "name": "Li-Qiong Chen"
+            },
+            {
+              "authorId": "2509634235",
+              "name": "Kun-Long Wu"
+            },
+            {
+              "authorId": "2504185202",
+              "name": "Zhen-Wei Fan"
+            },
+            {
+              "authorId": "2460616688",
+              "name": "Ren-Hui Wei"
+            },
+            {
+              "authorId": "2298949143",
+              "name": "Feng Huang"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 77,
+          "url": "https://www.semanticscholar.org/paper/152f487f79bdc6016463f71d343ac1e714ecf2cb",
+          "venue": "Expert systems with applications"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "ba9aaef5e406f6c2eebc920558919c2aadfc8c83",
+          "title": "PCR-SAITS: A lightweight disagreement-based residual corrector for SAITS-based multivariate time series imputation",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "9101626",
+              "name": "Sawet Somnugpong"
+            }
+          ],
+          "citationCount": 1,
+          "influentialCitationCount": 0,
+          "referenceCount": 40,
+          "url": "https://www.semanticscholar.org/paper/ba9aaef5e406f6c2eebc920558919c2aadfc8c83",
+          "venue": "Expert systems with applications"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "ad7748a68d6afe13cbdabc87e3f91ebd8a271d53",
+          "title": "Agentic and generative AI for intelligent autonomous vulnerability assessment and penetration testing: A systematic analysis",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2520754835",
+              "name": "Samuel Roy Anthony Truss"
+            },
+            {
+              "authorId": "2239103960",
+              "name": "Mohamed Chahine Ghanem"
+            },
+            {
+              "authorId": "1455969624",
+              "name": "M. Almaiah"
+            },
+            {
+              "authorId": "145669637",
+              "name": "M. Ortolani"
+            },
+            {
+              "authorId": "2350456841",
+              "name": "Mohammed B. Alshawki"
+            },
+            {
+              "authorId": "2823438",
+              "name": "Tayeb Kenaza"
+            },
+            {
+              "authorId": "1740183",
+              "name": "T. Kalganova"
+            }
+          ],
+          "citationCount": 2,
+          "influentialCitationCount": 0,
+          "referenceCount": 91,
+          "url": "https://www.semanticscholar.org/paper/ad7748a68d6afe13cbdabc87e3f91ebd8a271d53",
+          "venue": "Computer Science Review"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "26b9ded948ad7c003aab84d6a459f9ad34c4d209",
+          "title": "Deep learning for optical music recognition: A review",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "145007121",
+              "name": "Francisco J. Castellanos"
+            },
+            {
+              "authorId": "2150810039",
+              "name": "Josmar Suarez"
+            },
+            {
+              "authorId": "2275066049",
+              "name": "Antonio Javier Gallego"
+            },
+            {
+              "authorId": "2190426",
+              "name": "Ichiro Fujinaga"
+            }
+          ],
+          "citationCount": 6,
+          "influentialCitationCount": 1,
+          "referenceCount": 199,
+          "url": "https://www.semanticscholar.org/paper/26b9ded948ad7c003aab84d6a459f9ad34c4d209",
+          "venue": "Computer Science Review"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "1556840a8251785ac4ab638447afa6023cf2853b",
+          "title": "From predictive models to generative AI in medicine",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2152666243",
+              "name": "M. U. Ali"
+            },
+            {
+              "authorId": "8722088",
+              "name": "A. Zafar"
+            },
+            {
+              "authorId": "9197311",
+              "name": "K. D. Kallu"
+            },
+            {
+              "authorId": "144016112",
+              "name": "M. Masud"
+            },
+            {
+              "authorId": "2325949002",
+              "name": "Fadia Ali Khan"
+            },
+            {
+              "authorId": "2168512253",
+              "name": "Seung Won Lee"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 149,
+          "url": "https://www.semanticscholar.org/paper/1556840a8251785ac4ab638447afa6023cf2853b",
+          "venue": "Computer Science Review"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "96453287943e86f41a5ed02add9eb46e9f8ab336",
+          "title": "Geo2Flow: Hierarchical urban commuting flow prediction via multi-scale satellite-behavioral alignment and mixture of experts",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2218013686",
+              "name": "Chong-Hao Zhang"
+            },
+            {
+              "authorId": "2209116871",
+              "name": "Hao Yu"
+            },
+            {
+              "authorId": "2586883541",
+              "name": "Yuxuan Luo"
+            },
+            {
+              "authorId": "2248479565",
+              "name": "Zi-Xian Fang"
+            },
+            {
+              "authorId": "2261577753",
+              "name": "Hai-Liang Zhao"
+            },
+            {
+              "authorId": "2340186754",
+              "name": "Xuan-Yu Liu"
+            },
+            {
+              "authorId": "2378483498",
+              "name": "Xiao Luo"
+            }
+          ],
+          "citationCount": 2,
+          "influentialCitationCount": 0,
+          "referenceCount": 41,
+          "url": "https://www.semanticscholar.org/paper/96453287943e86f41a5ed02add9eb46e9f8ab336",
+          "venue": "Transportation Research Part C: Emerging Technologies"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "1497984c45c798c856ce9d67f3bf102e113bfec9",
+          "title": "A retrieval-augmented generation (RAG)-enhanced framework for knowledge-guided campus-scale building retrofit design",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "50202693",
+              "name": "Jung-Min Han"
+            },
+            {
+              "authorId": "2587300927",
+              "name": "Deunkyeol Chung"
+            },
+            {
+              "authorId": "2587462119",
+              "name": "Sanghwan Choi"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 46,
+          "url": "https://www.semanticscholar.org/paper/1497984c45c798c856ce9d67f3bf102e113bfec9",
+          "venue": "Applied Energy"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "03d7ccbcb3f57f665c5f927d18182c1f7e9cd2cb",
+          "title": "An efficient high-precision surrogate model for calculating the failure probability of gas pipelines",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2283287009",
+              "name": "Li Lai"
+            },
+            {
+              "authorId": "144101100",
+              "name": "C. Gong"
+            },
+            {
+              "authorId": "2266804756",
+              "name": "Jia-Peng Fang"
+            },
+            {
+              "authorId": "2029041612",
+              "name": "Ai-Jun Wang"
+            },
+            {
+              "authorId": "2148596531",
+              "name": "You Dong"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 41,
+          "url": "https://www.semanticscholar.org/paper/03d7ccbcb3f57f665c5f927d18182c1f7e9cd2cb",
+          "venue": "Engineering structures"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "061463562052a40022bee0afb252b651e85fb276",
+          "title": "Component-resolved voltage-loss monitoring of PEM water electrolyzers from routine operating data",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2233780259",
+              "name": "Zhi-Ye Lu"
+            },
+            {
+              "authorId": "9211955",
+              "name": "Pan-Bao Wang"
+            },
+            {
+              "authorId": "2590386479",
+              "name": "Wei-Kang Kong"
+            },
+            {
+              "authorId": "2407281236",
+              "name": "Dian-Guo Xu"
+            },
+            {
+              "authorId": "143883085",
+              "name": "Wei Wang"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 49,
+          "url": "https://www.semanticscholar.org/paper/061463562052a40022bee0afb252b651e85fb276",
+          "venue": "Applied Energy"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "0923a8ca5026ece312bd758347c510b3fbe23da6",
+          "title": "Image reconstruction through a multimode fiber under the small-data regime using global matrix encoding and vector memory",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2591224519",
+              "name": "Bin Zhou"
+            },
+            {
+              "authorId": "2296221268",
+              "name": "Kun Liu"
+            },
+            {
+              "authorId": "2248720868",
+              "name": "Sha Wang"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 33,
+          "url": "https://www.semanticscholar.org/paper/0923a8ca5026ece312bd758347c510b3fbe23da6",
+          "venue": "Optics Communications"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "12659ee8e7e986d18ca83d7cf9a3ca431f9c3e04",
+          "title": "DNSAGuard: Leakage-aware evaluation of identifier-stripped packet-size and inter-arrival-time sequences for DNS over HTTPS tunneling detection",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2269907649",
+              "name": "Tran Duc Le"
+            },
+            {
+              "authorId": "46406742",
+              "name": "M. Arifuzzaman"
+            },
+            {
+              "authorId": "2292666249",
+              "name": "Yi-Da Bao"
+            },
+            {
+              "authorId": "2404873037",
+              "name": "Truong Duy Dinh"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 42,
+          "url": "https://www.semanticscholar.org/paper/12659ee8e7e986d18ca83d7cf9a3ca431f9c3e04",
+          "venue": "Computer Networks"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "1c16990933129bf2fbce2995f50092c1c06c7928",
+          "title": "A distribution-aware sparse hybrid architecture for joint state estimation and remaining useful life prediction of lithium-ion batteries",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2501254346",
+              "name": "Zhi-Xuan Wang"
+            },
+            {
+              "authorId": "2507878192",
+              "name": "Yao-Wen Zhang"
+            },
+            {
+              "authorId": "2591711757",
+              "name": "Min Ren"
+            },
+            {
+              "authorId": "2393261359",
+              "name": "Hong-Jie Tang"
+            },
+            {
+              "authorId": "2298722344",
+              "name": "Yun-Xia Chen"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 43,
+          "url": "https://www.semanticscholar.org/paper/1c16990933129bf2fbce2995f50092c1c06c7928",
+          "venue": "Journal of Energy Storage"
+        }
+      }
+    ]
+  },
+  "references": {
+    "offset": 0,
+    "data": [
+      {
+        "isInfluential": true,
+        "contexts": [
+          "We also experimented with using learned positional embeddings [8] instead, and found that the two versions produced nearly identical results (see Table 3 row (E)).",
+          "The goal of reducing sequential computation also forms the foundation of the Extended Neural GPU [20], ByteNet [15] and ConvS2S [8], all of which use convolutional neural networks as basic building block, computing hidden representations in parallel for all input and output positions."
+        ],
+        "citedPaper": {
+          "paperId": "43428880d75b3a14257c3ee9bda054e61eb869c0",
+          "title": "Convolutional Sequence to Sequence Learning",
+          "year": 2017,
+          "abstract": "The prevalent approach to sequence to sequence learning maps an input sequence to a variable length output sequence via recurrent neural networks. We introduce an architecture based entirely on convolutional neural networks. Compared to recurrent models, computations over all elements can be fully parallelized during training and optimization is easier since the number of non-linearities is fixed and independent of the input length. Our use of gated linear units eases gradient propagation and we equip each decoder layer with a separate attention module. We outperform the accuracy of the deep LSTM setup of Wu et al. (2016) on both WMT'14 English-German and WMT'14 English-French translation at an order of magnitude faster speed, both on GPU and CPU.",
+          "authors": [
+            {
+              "authorId": "2401865",
+              "name": "J. Gehring"
+            },
+            {
+              "authorId": "2325985",
+              "name": "M. Auli"
+            },
+            {
+              "authorId": "2529182",
+              "name": "D. Grangier"
+            },
+            {
+              "authorId": "13759615",
+              "name": "D. Yarats"
+            },
+            {
+              "authorId": "2921469",
+              "name": "Y. Dauphin"
+            }
+          ],
+          "citationCount": 3612,
+          "influentialCitationCount": 311,
+          "referenceCount": 51,
+          "url": "https://www.semanticscholar.org/paper/43428880d75b3a14257c3ee9bda054e61eb869c0",
+          "venue": "International Conference on Machine Learning"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "We trained our models on one machine with 8 NVIDIA P100 GPUs.",
+          "We estimate the number of floating point operations used to train a model by multiplying the training time, the number of GPUs used, and an estimate of the sustained single-precision floating-point capacity of each GPU 5."
+        ],
+        "citedPaper": {
+          "paperId": "735d547fc75e0772d2a78c46a1cc5fad7da1474c",
+          "title": "Can Active Memory Replace Attention?",
+          "year": 2016,
+          "abstract": "Several mechanisms to focus attention of a neural network on selected parts of its input or memory have been used successfully in deep learning models in recent years. Attention has improved image classification, image captioning, speech recognition, generative models, and learning algorithmic tasks, but it had probably the largest impact on neural machine translation. Recently, similar improvements have been obtained using alternative mechanisms that do not focus on a single part of a memory but operate on all of it in parallel, in a uniform way. Such mechanism, which we call active memory, improved over attention in algorithmic tasks, image processing, and in generative modelling. So far, however, active memory has not improved over attention for most natural language processing tasks, in particular for machine translation. We analyze this shortcoming in this paper and propose an extended model of active memory that matches existing attention models on neural machine translation and generalizes better to longer sentences. We investigate this model and explain why previous active memory models did not succeed. Finally, we discuss when active memory brings most benefits and where attention can be a better choice.",
+          "authors": [
+            {
+              "authorId": "40527594",
+              "name": "L. Kaiser"
+            },
+            {
+              "authorId": "1751569",
+              "name": "Samy Bengio"
+            }
+          ],
+          "citationCount": 63,
+          "influentialCitationCount": 3,
+          "referenceCount": 27,
+          "url": "https://www.semanticscholar.org/paper/735d547fc75e0772d2a78c46a1cc5fad7da1474c",
+          "venue": "Neural Information Processing Systems"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "Separable convolutions [6], however, decrease the complexity considerably, to O(k · n · d + n · d(2))."
+        ],
+        "citedPaper": {
+          "paperId": "5b6ec746d309b165f9f9def873a2375b6fb40f3d",
+          "title": "Xception: Deep Learning with Depthwise Separable Convolutions",
+          "year": 2016,
+          "abstract": "We present an interpretation of Inception modules in convolutional neural networks as being an intermediate step in-between regular convolution and the depthwise separable convolution operation (a depthwise convolution followed by a pointwise convolution). In this light, a depthwise separable convolution can be understood as an Inception module with a maximally large number of towers. This observation leads us to propose a novel deep convolutional neural network architecture inspired by Inception, where Inception modules have been replaced with depthwise separable convolutions. We show that this architecture, dubbed Xception, slightly outperforms Inception V3 on the ImageNet dataset (which Inception V3 was designed for), and significantly outperforms Inception V3 on a larger image classification dataset comprising 350 million images and 17,000 classes. Since the Xception architecture has the same number of parameters as Inception V3, the performance gains are not due to increased capacity but rather to a more efficient use of model parameters.",
+          "authors": [
+            {
+              "authorId": "1565641737",
+              "name": "F. Chollet"
+            }
+          ],
+          "citationCount": 19455,
+          "influentialCitationCount": 2013,
+          "referenceCount": 27,
+          "url": "https://www.semanticscholar.org/paper/5b6ec746d309b165f9f9def873a2375b6fb40f3d",
+          "venue": "Computer Vision and Pattern Recognition"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "For English-French, we used the significantly larger WMT 2014 English-French dataset consisting of 36M sentences and split tokens into a 32000 word-piece vocabulary [31].",
+          "This mimics the typical encoder-decoder attention mechanisms in sequence-to-sequence models such as [31, 2, 8]."
+        ],
+        "citedPaper": {
+          "paperId": "c6850869aa5e78a107c378d2e8bfa39633158c0c",
+          "title": "Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation",
+          "year": 2016,
+          "abstract": "Neural Machine Translation (NMT) is an end-to-end learning approach for automated translation, with the potential to overcome many of the weaknesses of conventional phrase-based translation systems. Unfortunately, NMT systems are known to be computationally expensive both in training and in translation inference. Also, most NMT systems have difficulty with rare words. These issues have hindered NMT's use in practical deployments and services, where both accuracy and speed are essential. In this work, we present GNMT, Google's Neural Machine Translation system, which attempts to address many of these issues. Our model consists of a deep LSTM network with 8 encoder and 8 decoder layers using attention and residual connections. To improve parallelism and therefore decrease training time, our attention mechanism connects the bottom layer of the decoder to the top layer of the encoder. To accelerate the final translation speed, we employ low-precision arithmetic during inference computations. To improve handling of rare words, we divide words into a limited set of common sub-word units (\"wordpieces\") for both input and output. This method provides a good balance between the flexibility of \"character\"-delimited models and the efficiency of \"word\"-delimited models, naturally handles translation of rare words, and ultimately improves the overall accuracy of the system. Our beam search technique employs a length-normalization procedure and uses a coverage penalty, which encourages generation of an output sentence that is most likely to cover all the words in the source sentence. On the WMT'14 English-to-French and English-to-German benchmarks, GNMT achieves competitive results to state-of-the-art. Using a human side-by-side evaluation on a set of isolated simple sentences, it reduces translation errors by an average of 60% compared to Google's phrase-based production system.",
+          "authors": [
+            {
+              "authorId": "48607963",
+              "name": "Yong-Hui Wu"
+            },
+            {
+              "authorId": "144927151",
+              "name": "M. Schuster"
+            },
+            {
+              "authorId": "2545358",
+              "name": "Z. Chen"
+            },
+            {
+              "authorId": "2827616",
+              "name": "Quoc V. Le"
+            },
+            {
+              "authorId": "144739074",
+              "name": "Mohammad Norouzi"
+            },
+            {
+              "authorId": "3153147",
+              "name": "Wolfgang Macherey"
+            },
+            {
+              "authorId": "2048712",
+              "name": "Maxim Krikun"
+            },
+            {
+              "authorId": "145144022",
+              "name": "Yuan Cao"
+            },
+            {
+              "authorId": "145312180",
+              "name": "Qin Gao"
+            },
+            {
+              "authorId": "113439369",
+              "name": "Klaus Macherey"
+            },
+            {
+              "authorId": "2367620",
+              "name": "J. Klingner"
+            },
+            {
+              "authorId": "145825976",
+              "name": "Apurva Shah"
+            }
+          ],
+          "citationCount": 7572,
+          "influentialCitationCount": 482,
+          "referenceCount": 54,
+          "url": "https://www.semanticscholar.org/paper/c6850869aa5e78a107c378d2e8bfa39633158c0c",
+          "venue": "arXiv.org"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "(2014) [37] semi-supervised 92.1 Transformer (4 layers) semi-supervised 92.7 Luong et al. (2015) [23] multi-task 93.0 Dyer et al. (2016) [8] generative 93.3 increased the maximum output length to input length + 300 .",
+          "Our results in Table 4 show that despite the lack of task-specific tuning our model performs surprisingly well, yielding better results than all previously reported models with the exception of the Recurrent Neural Network Grammar [8]."
+        ],
+        "citedPaper": {
+          "paperId": "7345843e87c81e24e42264859b214d26042f8d51",
+          "title": "Recurrent Neural Network Grammars",
+          "year": 2016,
+          "abstract": "We introduce recurrent neural network grammars, probabilistic models of sentences with explicit phrase structure. We explain efficient inference procedures that allow application to both parsing and language modeling. Experiments show that they provide better parsing in English than any single previously published supervised generative model and better language modeling than state-of-the-art sequential RNNs in English and Chinese.",
+          "authors": [
+            {
+              "authorId": "1745899",
+              "name": "Chris Dyer"
+            },
+            {
+              "authorId": "3376845",
+              "name": "Adhiguna Kuncoro"
+            },
+            {
+              "authorId": "143668305",
+              "name": "Miguel Ballesteros"
+            },
+            {
+              "authorId": "144365875",
+              "name": "Noah A. Smith"
+            }
+          ],
+          "citationCount": 570,
+          "influentialCitationCount": 105,
+          "referenceCount": 56,
+          "url": "https://www.semanticscholar.org/paper/7345843e87c81e24e42264859b214d26042f8d51",
+          "venue": "North American Chapter of the Association for Computational Linguistics"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "We employ a residual connection [10] around each of the two sub-layers, followed by layer normalization [1]."
+        ],
+        "citedPaper": {
+          "paperId": "2c03df8b48bf3fa39054345bafabfeff15bfd11d",
+          "title": "Deep Residual Learning for Image Recognition",
+          "year": 2015,
+          "abstract": "Deeper neural networks are more difficult to train. We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously. We explicitly reformulate the layers as learning residual functions with reference to the layer inputs, instead of learning unreferenced functions. We provide comprehensive empirical evidence showing that these residual networks are easier to optimize, and can gain accuracy from considerably increased depth. On the ImageNet dataset we evaluate residual nets with a depth of up to 152 layers - 8× deeper than VGG nets [40] but still having lower complexity. An ensemble of these residual nets achieves 3.57% error on the ImageNet test set. This result won the 1st place on the ILSVRC 2015 classification task. We also present analysis on CIFAR-10 with 100 and 1000 layers. The depth of representations is of central importance for many visual recognition tasks. Solely due to our extremely deep representations, we obtain a 28% relative improvement on the COCO object detection dataset. Deep residual nets are foundations of our submissions to ILSVRC & COCO 2015 competitions1, where we also won the 1st places on the tasks of ImageNet detection, ImageNet localization, COCO detection, and COCO segmentation.",
+          "authors": [
+            {
+              "authorId": "39353098",
+              "name": "Kaiming He"
+            },
+            {
+              "authorId": "1771551",
+              "name": "X. Zhang"
+            },
+            {
+              "authorId": "3080683",
+              "name": "Shaoqing Ren"
+            },
+            {
+              "authorId": "2032184078",
+              "name": "Jian Sun"
+            }
+          ],
+          "citationCount": 252057,
+          "influentialCitationCount": 33670,
+          "referenceCount": 55,
+          "url": "https://www.semanticscholar.org/paper/2c03df8b48bf3fa39054345bafabfeff15bfd11d",
+          "venue": "Computer Vision and Pattern Recognition"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "23ffaa0fe06eae05817f527a47ac3291077f9e58",
+          "title": "Rethinking the Inception Architecture for Computer Vision",
+          "year": 2015,
+          "abstract": "Convolutional networks are at the core of most state of-the-art computer vision solutions for a wide variety of tasks. Since 2014 very deep convolutional networks started to become mainstream, yielding substantial gains in various benchmarks. Although increased model size and computational cost tend to translate to immediate quality gains for most tasks (as long as enough labeled data is provided for training), computational efficiency and low parameter count are still enabling factors for various use cases such as mobile vision and big-data scenarios. Here we are exploring ways to scale up networks in ways that aim at utilizing the added computation as efficiently as possible by suitably factorized convolutions and aggressive regularization. We benchmark our methods on the ILSVRC 2012 classification challenge validation set demonstrate substantial gains over the state of the art: 21:2% top-1 and 5:6% top-5 error for single frame evaluation using a network with a computational cost of 5 billion multiply-adds per inference and with using less than 25 million parameters. With an ensemble of 4 models and multi-crop evaluation, we report 3:5% top-5 error and 17:3% top-1 error on the validation set and 3:6% top-5 error on the official test set.",
+          "authors": [
+            {
+              "authorId": "2574060",
+              "name": "C. Szegedy"
+            },
+            {
+              "authorId": "2657155",
+              "name": "Vincent Vanhoucke"
+            },
+            {
+              "authorId": "2054165706",
+              "name": "S. Ioffe"
+            },
+            {
+              "authorId": "1789737",
+              "name": "Jonathon Shlens"
+            },
+            {
+              "authorId": "3282833",
+              "name": "Z. Wojna"
+            }
+          ],
+          "citationCount": 33163,
+          "influentialCitationCount": 3640,
+          "referenceCount": 24,
+          "url": "https://www.semanticscholar.org/paper/23ffaa0fe06eae05817f527a47ac3291077f9e58",
+          "venue": "Computer Vision and Pattern Recognition"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "(2014) [37] semi-supervised 92.1 Transformer (4 layers) semi-supervised 92.7 Luong et al. (2015) [23] multi-task 93.0 Dyer et al. (2016) [8] generative 93.3 increased the maximum output length to input length + 300 ."
+        ],
+        "citedPaper": {
+          "paperId": "d76c07211479e233f7c6a6f32d5346c983c5598f",
+          "title": "Multi-task Sequence to Sequence Learning",
+          "year": 2015,
+          "abstract": "Sequence to sequence learning has recently emerged as a new paradigm in supervised learning. To date, most of its applications focused on only one task and not much work explored this framework for multiple tasks. This paper examines three multi-task learning (MTL) settings for sequence to sequence models: (a) the oneto-many setting - where the encoder is shared between several tasks such as machine translation and syntactic parsing, (b) the many-to-one setting - useful when only the decoder can be shared, as in the case of translation and image caption generation, and (c) the many-to-many setting - where multiple encoders and decoders are shared, which is the case with unsupervised objectives and translation. Our results show that training on a small amount of parsing and image caption data can improve the translation quality between English and German by up to 1.5 BLEU points over strong single-task baselines on the WMT benchmarks. Furthermore, we have established a new state-of-the-art result in constituent parsing with 93.0 F1. Lastly, we reveal interesting properties of the two unsupervised learning objectives, autoencoder and skip-thought, in the MTL context: autoencoder helps less in terms of perplexities but more on BLEU scores compared to skip-thought.",
+          "authors": [
+            {
+              "authorId": "1707242",
+              "name": "Minh-Thang Luong"
+            },
+            {
+              "authorId": "2827616",
+              "name": "Quoc V. Le"
+            },
+            {
+              "authorId": "1701686",
+              "name": "I. Sutskever"
+            },
+            {
+              "authorId": "1689108",
+              "name": "O. Vinyals"
+            },
+            {
+              "authorId": "40527594",
+              "name": "L. Kaiser"
+            }
+          ],
+          "citationCount": 847,
+          "influentialCitationCount": 65,
+          "referenceCount": 34,
+          "url": "https://www.semanticscholar.org/paper/d76c07211479e233f7c6a6f32d5346c983c5598f",
+          "venue": "International Conference on Learning Representations"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "In terms of computational complexity, self-attention layers are faster than recurrent layers when the sequence length n is smaller than the representation dimensionality d, which is most often the case with sentence representations used by state-of-the-art models in machine translations, such as word-piece [31] and byte-pair [25] representations."
+        ],
+        "citedPaper": {
+          "paperId": "1518039b5001f1836565215eb047526b3ac7f462",
+          "title": "Neural Machine Translation of Rare Words with Subword Units",
+          "year": 2015,
+          "abstract": "Neural machine translation (NMT) models typically operate with a fixed vocabulary, but translation is an open-vocabulary problem. Previous work addresses the translation of out-of-vocabulary words by backing off to a dictionary. In this paper, we introduce a simpler and more effective approach, making the NMT model capable of open-vocabulary translation by encoding rare and unknown words as sequences of subword units. This is based on the intuition that various word classes are translatable via smaller units than words, for instance names (via character copying or transliteration), compounds (via compositional translation), and cognates and loanwords (via phonological and morphological transformations). We discuss the suitability of different word segmentation techniques, including simple character n-gram models and a segmentation based on the byte pair encoding compression algorithm, and empirically show that subword models improve over a back-off dictionary baseline for the WMT 15 translation tasks English-German and English-Russian by 1.1 and 1.3 BLEU, respectively.",
+          "authors": [
+            {
+              "authorId": "2082372",
+              "name": "Rico Sennrich"
+            },
+            {
+              "authorId": "2259100",
+              "name": "B. Haddow"
+            },
+            {
+              "authorId": "2539211",
+              "name": "Alexandra Birch"
+            }
+          ],
+          "citationCount": 9441,
+          "influentialCitationCount": 1118,
+          "referenceCount": 40,
+          "url": "https://www.semanticscholar.org/paper/1518039b5001f1836565215eb047526b3ac7f462",
+          "venue": "Annual Meeting of the Association for Computational Linguistics"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "Numerous efforts have since continued to push the boundaries of recurrent language models and encoder-decoder architectures [38, 24, 15]."
+        ],
+        "citedPaper": {
+          "paperId": "93499a7c7f699b6630a86fad964536f9423bb6d0",
+          "title": "Effective Approaches to Attention-based Neural Machine Translation",
+          "year": 2015,
+          "abstract": "An attentional mechanism has lately been used to improve neural machine translation (NMT) by selectively focusing on parts of the source sentence during translation. However, there has been little work exploring useful architectures for attention-based NMT. This paper examines two simple and effective classes of attentional mechanism: a global approach which always attends to all source words and a local one that only looks at a subset of source words at a time. We demonstrate the effectiveness of both approaches on the WMT translation tasks between English and German in both directions. With local attention, we achieve a significant gain of 5.0 BLEU points over non-attentional systems that already incorporate known techniques such as dropout. Our ensemble model using different attention architectures yields a new state-of-the-art result in the WMT’15 English to German translation task with 25.9 BLEU points, an improvement of 1.0 BLEU points over the existing best system backed by NMT and an n-gram reranker. 1",
+          "authors": [
+            {
+              "authorId": "1821711",
+              "name": "Thang Luong"
+            },
+            {
+              "authorId": "143950636",
+              "name": "Hieu Pham"
+            },
+            {
+              "authorId": "144783904",
+              "name": "Christopher D. Manning"
+            }
+          ],
+          "citationCount": 8689,
+          "influentialCitationCount": 665,
+          "referenceCount": 19,
+          "url": "https://www.semanticscholar.org/paper/93499a7c7f699b6630a86fad964536f9423bb6d0",
+          "venue": "Conference on Empirical Methods in Natural Language Processing"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "In contrast to RNN sequence-to-sequence models [37], the Transformer outperforms the BerkeleyParser [29] even when training only on the WSJ training set of 40K sentences.",
+          "We also trained it in a semi-supervised setting, using the larger high-confidence and BerkleyParser corpora from with approximately 17M sentences [37]."
+        ],
+        "citedPaper": {
+          "paperId": "47570e7f63e296f224a0e7f9a0d08b0de3cbaf40",
+          "title": "Grammar as a Foreign Language",
+          "year": 2014,
+          "abstract": "Syntactic constituency parsing is a fundamental problem in natural language processing and has been the subject of intensive research and engineering for decades. As a result, the most accurate parsers are domain specific, complex, and inefficient. In this paper we show that the domain agnostic attention-enhanced sequence-to-sequence model achieves state-of-the-art results on the most widely used syntactic constituency parsing dataset, when trained on a large synthetic corpus that was annotated using existing parsers. It also matches the performance of standard parsers when trained only on a small human-annotated dataset, which shows that this model is highly data-efficient, in contrast to sequence-to-sequence models without the attention mechanism. Our parser is also fast, processing over a hundred sentences per second with an unoptimized CPU implementation.",
+          "authors": [
+            {
+              "authorId": "1689108",
+              "name": "O. Vinyals"
+            },
+            {
+              "authorId": "40527594",
+              "name": "L. Kaiser"
+            },
+            {
+              "authorId": "2060101052",
+              "name": "Terry Koo"
+            },
+            {
+              "authorId": "1754497",
+              "name": "Slav Petrov"
+            },
+            {
+              "authorId": "1701686",
+              "name": "I. Sutskever"
+            },
+            {
+              "authorId": "1695689",
+              "name": "Geoffrey E. Hinton"
+            }
+          ],
+          "citationCount": 965,
+          "influentialCitationCount": 100,
+          "referenceCount": 36,
+          "url": "https://www.semanticscholar.org/paper/47570e7f63e296f224a0e7f9a0d08b0de3cbaf40",
+          "venue": "Neural Information Processing Systems"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "3 Optimizer We used the Adam optimizer [17] with β1 = 0."
+        ],
+        "citedPaper": {
+          "paperId": "cf5cf758f1b00214d70e34f8a57813557dc03e17",
+          "title": "Adam: A Method for Stochastic Optimization",
+          "year": 2014,
+          "abstract": "We introduce Adam, an algorithm for first-order gradient-based optimization of stochastic objective functions, based on adaptive estimates of lower-order moments. The method is straightforward to implement, is computationally efficient, has little memory requirements, is invariant to diagonal rescaling of the gradients, and is well suited for problems that are large in terms of data and/or parameters. The method is also appropriate for non-stationary objectives and problems with very noisy and/or sparse gradients. The hyper-parameters have intuitive interpretations and typically require little tuning. Some connections to related algorithms, on which Adam was inspired, are discussed. We also analyze the theoretical convergence properties of the algorithm and provide a regret bound on the convergence rate that is comparable to the best known results under the online convex optimization framework. Empirical results demonstrate that Adam works well in practice and compares favorably to other stochastic optimization methods. Finally, we discuss AdaMax, a variant of Adam based on the infinity norm.",
+          "authors": [
+            {
+              "authorId": "1726807",
+              "name": "Diederik P. Kingma"
+            },
+            {
+              "authorId": "2503659",
+              "name": "Jimmy Ba"
+            }
+          ],
+          "citationCount": 177431,
+          "influentialCitationCount": 27945,
+          "referenceCount": 26,
+          "url": "https://www.semanticscholar.org/paper/cf5cf758f1b00214d70e34f8a57813557dc03e17",
+          "venue": "International Conference on Learning Representations"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "Recurrent neural networks, long short-term memory [12] and gated recurrent [7] neural networks in particular, have been firmly established as state of the art approaches in sequence modeling and transduction problems such as language modeling and machine translation [29, 2, 5]."
+        ],
+        "citedPaper": {
+          "paperId": "ac3ee98020251797c2b401e1389461df88e52e62",
+          "title": "Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling",
+          "year": 2014,
+          "abstract": "In this paper we compare different types of recurrent units in recurrent neural networks (RNNs). Especially, we focus on more sophisticated units that implement a gating mechanism, such as a long short-term memory (LSTM) unit and a recently proposed gated recurrent unit (GRU). We evaluate these recurrent units on the tasks of polyphonic music modeling and speech signal modeling. Our experiments revealed that these advanced recurrent units are indeed better than more traditional recurrent units such as tanh units. Also, we found GRU to be comparable to LSTM.",
+          "authors": [
+            {
+              "authorId": "8270717",
+              "name": "Junyoung Chung"
+            },
+            {
+              "authorId": "1854385",
+              "name": "Çaglar Gülçehre"
+            },
+            {
+              "authorId": "1979489",
+              "name": "Kyunghyun Cho"
+            },
+            {
+              "authorId": "1751762",
+              "name": "Yoshua Bengio"
+            }
+          ],
+          "citationCount": 15680,
+          "influentialCitationCount": 1604,
+          "referenceCount": 20,
+          "url": "https://www.semanticscholar.org/paper/ac3ee98020251797c2b401e1389461df88e52e62",
+          "venue": "arXiv.org"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "Recurrent neural networks, long short-term memory [12] and gated recurrent [7] neural networks in particular, have been firmly established as state of the art approaches in sequence modeling and transduction problems such as language modeling and machine translation [29, 2, 5].",
+          "Most competitive neural sequence transduction models have an encoder-decoder structure [5, 2, 29]."
+        ],
+        "citedPaper": {
+          "paperId": "cea967b59209c6be22829699f05b8b1ac4dc092d",
+          "title": "Sequence to Sequence Learning with Neural Networks",
+          "year": 2014,
+          "abstract": "Deep Neural Networks (DNNs) are powerful models that have achieved excellent performance on difficult learning tasks. Although DNNs work well whenever large labeled training sets are available, they cannot be used to map sequences to sequences. In this paper, we present a general end-to-end approach to sequence learning that makes minimal assumptions on the sequence structure. Our method uses a multilayered Long Short-Term Memory (LSTM) to map the input sequence to a vector of a fixed dimensionality, and then another deep LSTM to decode the target sequence from the vector. Our main result is that on an English to French translation task from the WMT-14 dataset, the translations produced by the LSTM achieve a BLEU score of 34.8 on the entire test set, where the LSTM's BLEU score was penalized on out-of-vocabulary words. Additionally, the LSTM did not have difficulty on long sentences. For comparison, a phrase-based SMT system achieves a BLEU score of 33.3 on the same dataset. When we used the LSTM to rerank the 1000 hypotheses produced by the aforementioned SMT system, its BLEU score increases to 36.5, which is close to the previous state of the art. The LSTM also learned sensible phrase and sentence representations that are sensitive to word order and are relatively invariant to the active and the passive voice. Finally, we found that reversing the order of the words in all source sentences (but not target sentences) improved the LSTM's performance markedly, because doing so introduced many short term dependencies between the source and the target sentence which made the optimization problem easier.",
+          "authors": [
+            {
+              "authorId": "1701686",
+              "name": "I. Sutskever"
+            },
+            {
+              "authorId": "1689108",
+              "name": "O. Vinyals"
+            },
+            {
+              "authorId": "2827616",
+              "name": "Quoc V. Le"
+            }
+          ],
+          "citationCount": 23135,
+          "influentialCitationCount": 1434,
+          "referenceCount": 40,
+          "url": "https://www.semanticscholar.org/paper/cea967b59209c6be22829699f05b8b1ac4dc092d",
+          "venue": "Neural Information Processing Systems"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "Most competitive neural sequence transduction models have an encoder-decoder structure [5, 2, 29].",
+          "This mimics the typical encoder-decoder attention mechanisms in sequence-to-sequence models such as [31, 2, 8]."
+        ],
+        "citedPaper": {
+          "paperId": "fa72afa9b2cbc8f0d7b05d52548906610ffbb9c5",
+          "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+          "year": 2014,
+          "abstract": "Neural machine translation is a recently proposed approach to machine translation. Unlike the traditional statistical machine translation, the neural machine translation aims at building a single neural network that can be jointly tuned to maximize the translation performance. The models proposed recently for neural machine translation often belong to a family of encoder-decoders and consists of an encoder that encodes a source sentence into a fixed-length vector from which a decoder generates a translation. In this paper, we conjecture that the use of a fixed-length vector is a bottleneck in improving the performance of this basic encoder-decoder architecture, and propose to extend this by allowing a model to automatically (soft-)search for parts of a source sentence that are relevant to predicting a target word, without having to form these parts as a hard segment explicitly. With this new approach, we achieve a translation performance comparable to the existing state-of-the-art phrase-based system on the task of English-to-French translation. Furthermore, qualitative analysis reveals that the (soft-)alignments found by the model agree well with our intuition.",
+          "authors": [
+            {
+              "authorId": "3335364",
+              "name": "D. Bahdanau"
+            },
+            {
+              "authorId": "1979489",
+              "name": "Kyunghyun Cho"
+            },
+            {
+              "authorId": "1751762",
+              "name": "Yoshua Bengio"
+            }
+          ],
+          "citationCount": 31168,
+          "influentialCitationCount": 2674,
+          "referenceCount": 33,
+          "url": "https://www.semanticscholar.org/paper/fa72afa9b2cbc8f0d7b05d52548906610ffbb9c5",
+          "venue": "International Conference on Learning Representations"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "Recurrent neural networks, long short-term memory [12] and gated recurrent [7] neural networks in particular, have been firmly established as state of the art approaches in sequence modeling and transduction problems such as language modeling and machine translation [29, 2, 5].",
+          "Most competitive neural sequence transduction models have an encoder-decoder structure [5, 2, 29]."
+        ],
+        "citedPaper": {
+          "paperId": "0b544dfe355a5070b60986319a3f51fb45d1348e",
+          "title": "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation",
+          "year": 2014,
+          "abstract": "In this paper, we propose a novel neural network model called RNN Encoder‐ Decoder that consists of two recurrent neural networks (RNN). One RNN encodes a sequence of symbols into a fixedlength vector representation, and the other decodes the representation into another sequence of symbols. The encoder and decoder of the proposed model are jointly trained to maximize the conditional probability of a target sequence given a source sequence. The performance of a statistical machine translation system is empirically found to improve by using the conditional probabilities of phrase pairs computed by the RNN Encoder‐Decoder as an additional feature in the existing log-linear model. Qualitatively, we show that the proposed model learns a semantically and syntactically meaningful representation of linguistic phrases.",
+          "authors": [
+            {
+              "authorId": "1979489",
+              "name": "Kyunghyun Cho"
+            },
+            {
+              "authorId": "2309395471",
+              "name": "B. van Merriënboer"
+            },
+            {
+              "authorId": "1854385",
+              "name": "Çaglar Gülçehre"
+            },
+            {
+              "authorId": "3335364",
+              "name": "D. Bahdanau"
+            },
+            {
+              "authorId": "2076086",
+              "name": "F. Bougares"
+            },
+            {
+              "authorId": "144518416",
+              "name": "Holger Schwenk"
+            },
+            {
+              "authorId": "1751762",
+              "name": "Yoshua Bengio"
+            }
+          ],
+          "citationCount": 29264,
+          "influentialCitationCount": 3276,
+          "referenceCount": 33,
+          "url": "https://www.semanticscholar.org/paper/0b544dfe355a5070b60986319a3f51fb45d1348e",
+          "venue": "Conference on Empirical Methods in Natural Language Processing"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "During inference, we [40] semi-supervised 91.3 Huang & Harper (2009) [14] semi-supervised 91.3 McClosky et al. (2006) [26] semi-supervised 92.1 Vinyals & Kaiser el al."
+        ],
+        "citedPaper": {
+          "paperId": "78a9513e70f596077179101f6cb6eadc51602039",
+          "title": "Effective Self-Training for Parsing",
+          "year": 2006,
+          "abstract": "We present a simple, but surprisingly effective, method of self-training a two-phase parser-reranker system using readily available unlabeled data. We show that this type of bootstrapping is possible for parsing when the bootstrapped parses are processed by a discriminative reranker. Our improved model achieves an f-score of 92.1%, an absolute 1.1% improvement (12% error reduction) over the previous best result for Wall Street Journal parsing. Finally, we provide some analysis to better understand the phenomenon.",
+          "authors": [
+            {
+              "authorId": "2240597",
+              "name": "D. McClosky"
+            },
+            {
+              "authorId": "1749837",
+              "name": "E. Charniak"
+            },
+            {
+              "authorId": "145177220",
+              "name": "Mark Johnson"
+            }
+          ],
+          "citationCount": 709,
+          "influentialCitationCount": 58,
+          "referenceCount": 22,
+          "url": "https://www.semanticscholar.org/paper/78a9513e70f596077179101f6cb6eadc51602039",
+          "venue": "North American Chapter of the Association for Computational Linguistics"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "Recurrent neural networks, long short-term memory [12] and gated recurrent [7] neural networks in particular, have been firmly established as state of the art approaches in sequence modeling and transduction problems such as language modeling and machine translation [29, 2, 5]."
+        ],
+        "citedPaper": {
+          "paperId": "2e9d221c206e9503ceb452302d68d10e293f2a10",
+          "title": "Long Short-Term Memory",
+          "year": 1997,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "3308557",
+              "name": "S. Hochreiter"
+            },
+            {
+              "authorId": "2507554385",
+              "name": "J. Schmidhuber"
+            }
+          ],
+          "citationCount": 116439,
+          "influentialCitationCount": 10540,
+          "referenceCount": 48,
+          "url": "https://www.semanticscholar.org/paper/2e9d221c206e9503ceb452302d68d10e293f2a10",
+          "venue": "Neural Computation"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "We trained a 4-layer transformer with d model = 1024 on the Wall Street Journal (WSJ) portion of the Penn Treebank [25], about 40K training sentences.",
+          "We trained a 4-layer transformer with dmodel = 1024 on the Wall Street Journal (WSJ) portion of the Penn Treebank [25], about 40K training sentences."
+        ],
+        "citedPaper": {
+          "paperId": "0b44fcbeea9415d400c5f5789d6b892b6f98daff",
+          "title": "Building a Large Annotated Corpus of English: The Penn Treebank",
+          "year": 1993,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "1734174",
+              "name": "M. Marcus"
+            },
+            {
+              "authorId": "2424234",
+              "name": "B. Santorini"
+            },
+            {
+              "authorId": "2063206",
+              "name": "M. Marcinkiewicz"
+            }
+          ],
+          "citationCount": 9420,
+          "influentialCitationCount": 1379,
+          "referenceCount": 28,
+          "url": "https://www.semanticscholar.org/paper/0b44fcbeea9415d400c5f5789d6b892b6f98daff",
+          "venue": "International Conference on Computational Logic"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "34f25a8704614163c4095b3ee2fc969b60de4698",
+          "title": "Dropout: a simple way to prevent neural networks from overfitting",
+          "year": 2014,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2897313",
+              "name": "Nitish Srivastava"
+            },
+            {
+              "authorId": "1695689",
+              "name": "Geoffrey E. Hinton"
+            },
+            {
+              "authorId": "2064160",
+              "name": "A. Krizhevsky"
+            },
+            {
+              "authorId": "1701686",
+              "name": "I. Sutskever"
+            },
+            {
+              "authorId": "2257253563",
+              "name": "R. Salakhutdinov"
+            }
+          ],
+          "citationCount": 45919,
+          "influentialCitationCount": 4265,
+          "referenceCount": 37,
+          "url": "https://www.semanticscholar.org/paper/34f25a8704614163c4095b3ee2fc969b60de4698",
+          "venue": "Journal of machine learning research"
+        }
+      }
+    ]
+  },
+  "expansions": {
+    "26b9ded948ad7c003aab84d6a459f9ad34c4d209": {
+      "citations": {
+        "offset": 0,
+        "data": [
+          {
+            "isInfluential": true,
+            "contexts": [
+              "We tackle the “last frontier” of Optical Music Recognition (OMR) [Castellanos et al., 2027]: large, diverse handwritten archival collections, the most difficult class of notation documents and, at the same time, the most important for cultural heritage applications of OMR.",
+              "On these, reported staff-level SER is often below 1 % (PrIMuS, Camera-PrIMuS), and 2–5 % on pianoform GrandStaff systems [Castellanos et al., 2027]."
+            ],
+            "citingPaper": {
+              "paperId": "09f1bedc96725d93fc636b8dc6ba71e5efea3d8d",
+              "title": "End-to-end Optical Music Recognition on handwritten archival music: first results with Zeus and MuSViT",
+              "year": 2026,
+              "abstract": "Optical Music Recognition has recently made considerable progress, but none of it was measured on real-world musical manuscripts that make up most of written musical heritage. We present a first state of the art on the new Dolores and OmniOMR datasets of musical manuscripts, which finally enables OMR to directly measure its progress in this challenging domain. Experimenting with the recently released MuSViT foundational model for sheet music as the encoder and the attention-based Zeus decoder across configurations of fine-tuning, data augmentation, and label smoothing, we reach OMR-NED of 12.94 on Dolores and 27.61 on OmniOMR. We fully expect these results to be superseded soon, but they should serve as a strong baseline for further progress in OMR.",
+              "authors": [
+                {
+                  "authorId": "2595789630",
+                  "name": "Ondřej Boška"
+                },
+                {
+                  "authorId": "2131866662",
+                  "name": "Jiří Mayer"
+                },
+                {
+                  "authorId": "2250936695",
+                  "name": "Jan Hajič"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 28,
+              "url": "https://www.semanticscholar.org/paper/09f1bedc96725d93fc636b8dc6ba71e5efea3d8d",
+              "venue": ""
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "Variability arises not only from the writing style of the composer or the historical period, but also from the use of different staff systems (e.g., pentagrams vs. tetragrams) and notations [14, 56, 57], the presence or absence of lyrics, decorative elements, or other graphical artifacts.",
+              "Following the standard in OMR [14], and considering that the corpora considered contain agnostic encoding, we evaluate the performance of our system using the Symbol Error Rate (SER)."
+            ],
+            "citingPaper": {
+              "paperId": "2e729c02b5fd98b6109295424c233a5c3468db40",
+              "title": "Sample-efficient end-to-end Optical Music Recognition through Active Learning",
+              "year": 2026,
+              "abstract": "End-to-end approaches to Optical Music Recognition (OMR) have recently shown promising results, but their performance often degrades on unseen data. A common solution is to pretrain and fine-tune models with annotated samples from the target domain, improving adaptation to new distributions. However, this process typically requires extensive manual annotation to yield competitive models, making it costly and time-consuming. In this work, we explore Active Learning to reduce this burden by selecting informative samples for labeling in low-resource scenarios, where the amount of manual annotation that can be performed is limited. We evaluate both uncertainty- and diversity-based sampling strategies on staff-level and full-page corpora. Results show that confidence-based sampling performs comparably to oracle selection (based on true error), and that each scenario benefits from a tailored strategy.",
+              "authors": [
+                {
+                  "authorId": "2163782367",
+                  "name": "Eric Ayllon"
+                },
+                {
+                  "authorId": "145007121",
+                  "name": "Francisco J. Castellanos"
+                },
+                {
+                  "authorId": "1992948553",
+                  "name": "Antonio Ríos-Vila"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 51,
+              "url": "https://www.semanticscholar.org/paper/2e729c02b5fd98b6109295424c233a5c3468db40",
+              "venue": ""
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "Recognition (OMR) [8] or Automatic Music Transcription (AMT) [3], supporting applications such as audio–score alignment, score following, and navigation [41]."
+            ],
+            "citingPaper": {
+              "paperId": "b4006386809f79b23487c1a5b840dbc9a13b9969",
+              "title": "Parameter-Efficient Fine-Tuning of Transformer Encoders for Audio-Image-Symbolic Music Retrieval",
+              "year": 2026,
+              "abstract": "Score-based multimodal music retrieval requires representations that are both discriminative within each modality and compatible across audio recordings, sheet music images, and symbolic scores. This paper investigates the effectiveness of parameter-efficient fine-tuning (PEFT) for adapting pretrained music encoders and examines whether modality-specific improvements translate into better multimodal representations. We compare full fine-tuning, LoRA, and QLoRA across nine pretrained audio, image, and symbolic score encoders on TriScore and the Musical Theme Dataset. Encoders are first evaluated and selected through supervised unimodal classification, using frozen-encoder linear probing as a reference. We then introduce a controlled 2x2 design crossing encoder adaptation with task-specific shared projection, comparing frozen and adapted representations before and after projection. LoRA or QLoRA is selected in 14 of 18 modality-target combinations, frequently matching or outperforming full fine-tuning while optimizing substantially fewer parameters. However, these unimodal gains do not transfer uniformly to multimodal classification. Adaptation and projection are complementary for composer classification on TriScore, largely redundant for TriScore instrument and the Musical Theme Dataset instrument and ensemble tasks, and partially interfering for composer classification on the Musical Theme Dataset. The final adapted-and-projected title representation on TriScore supports piece-level retrieval, reaching average Top-5 and Top-10 accuracies of 55.32 and 64.68, respectively. Cross-modal exclusion and neighborhood analyses further reveal strong modality-specific local structure in the projected spaces. Overall, PEFT provides an effective and computationally efficient alternative to full fine-tuning, but improved unimodal discrimination alone does not guarantee better multimodal organization.",
+              "authors": [
+                {
+                  "authorId": "2307438368",
+                  "name": "Eliseo Fuentes-Martínez"
+                },
+                {
+                  "authorId": "2327893891",
+                  "name": "Antonio Hidalgo-Centeno"
+                },
+                {
+                  "authorId": "1388521984",
+                  "name": "Jorge Calvo-Zaragoza"
+                },
+                {
+                  "authorId": "2275066049",
+                  "name": "Antonio Javier Gallego"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 48,
+              "url": "https://www.semanticscholar.org/paper/b4006386809f79b23487c1a5b840dbc9a13b9969",
+              "venue": "arXiv.org"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "Building on their success in image-related tasks, OMR research increasingly relies on deep learning frameworks due to their strong representation learning capabilities [4, 5]."
+            ],
+            "citingPaper": {
+              "paperId": "8101ec59333810af074ddafc97b9ee0f67892a1c",
+              "title": "A Dataset and Benchmark for Optical Music Recognition of String Quartet Scores",
+              "year": 2026,
+              "abstract": "Optical music recognition (OMR) transcribes music scores into digital formats. While the field has advanced significantly on monophonic and piano-form scores, multi-part score transcription remains underexplored, largely due to the absence of a suitable dataset. We introduce OpenScore String Quartet for Optical Music Recognition (OSSQ-OMR), the first dataset dedicated to multi-part OMR. Built on the OpenScore String Quartet corpus, OSSQ-OMR pairs digitally encoded scores with their original scanned editions from IMSLP, with all images visually aligned to their transcriptions. The dataset is released with score images at system and staff levels, and paired transcriptions in three encoding formats: Extended Linearized MusicXML (LMXE), **kern, and ABC. In total, OSSQ-OMR contains 24,544 system images and 98,172 staff images drawn from 116 string quartet scores. We accompany the dataset with a benchmark protocol and baseline results from two representative OMR models, evaluated across four random score-level splits with mutually exclusive test sets. Baselines reach OMR-NED as low as 3.6% on synthetic and 5.9% on scanned inputs; results reveal substantial effects of encoding and segmentation choices, with the LSTM-based baseline degrading on scanned inputs roughly 2.6 times less than the Transformer-based baseline.",
+              "authors": [
+                {
+                  "authorId": "2314785409",
+                  "name": "Dongmin Kim"
+                },
+                {
+                  "authorId": "143799467",
+                  "name": "Brian Liu"
+                },
+                {
+                  "authorId": "1403978925",
+                  "name": "Jose J. Valero-Mas"
+                },
+                {
+                  "authorId": "2314692458",
+                  "name": "Dasaem Jeong"
+                }
+              ],
+              "citationCount": 1,
+              "influentialCitationCount": 1,
+              "referenceCount": 41,
+              "url": "https://www.semanticscholar.org/paper/8101ec59333810af074ddafc97b9ee0f67892a1c",
+              "venue": "arXiv.org"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "Domain adaptation has recently been identified in surveys as a key challenge for OMR [7,10]."
+            ],
+            "citingPaper": {
+              "paperId": "dc404ccbc91b0cff8c351da4c391fd6475fde6a6",
+              "title": "Optical Music Recognition for Real-World Manuscripts with Synthetic Data",
+              "year": 2026,
+              "abstract": "Optical Music Recognition (OMR) has seen major progress in model design, with end-to-end methods now capable of recognising notation at all levels of complexity. However, the impact of this progress has been limited by the visual domains of available training datasets, which are largely born-digital. Existing large collections of sheet music in libraries and other heritage institutions contain predominantly manuscripts, whose visual domains are highly diverse and different, so existing OMR systems fail when applied in the real world. These institutions are often resource-constrained, so large in-domain datasets cannot be expected. We provide a first baseline on real-world manuscripts with complex piano notation in the resource-constrained scenario. Using fine-grained music notation graph (MuNG) annotations and the Smashcima synthesis tool, we then show that while some direct transcriptions of in-domain data remain essential, domain adaptation using synthetic musical manuscript images brings significant improvement. Furthermore, the symbols used do not need to be in-domain, so the expensive fine-grained annotation can be avoided. We thus bring OMR closer to one of its stated goals: preserving and promoting musical cultural heritage.",
+              "authors": [
+                {
+                  "authorId": "2131866662",
+                  "name": "Jiří Mayer"
+                },
+                {
+                  "authorId": "11656580",
+                  "name": "Martina Dvořáková"
+                },
+                {
+                  "authorId": "2449256712",
+                  "name": "Vojtech Dvorák"
+                },
+                {
+                  "authorId": "2097032926",
+                  "name": "Markéta Vlková"
+                },
+                {
+                  "authorId": "2441464105",
+                  "name": "Filip B'im"
+                },
+                {
+                  "authorId": "2277188429",
+                  "name": "Pavel Pecina"
+                },
+                {
+                  "authorId": "2449256199",
+                  "name": "Samuel Somorjai"
+                },
+                {
+                  "authorId": "1778062",
+                  "name": "Petr Žabička"
+                },
+                {
+                  "authorId": "2250936695",
+                  "name": "Jan Hajič"
+                }
+              ],
+              "citationCount": 2,
+              "influentialCitationCount": 1,
+              "referenceCount": 51,
+              "url": "https://www.semanticscholar.org/paper/dc404ccbc91b0cff8c351da4c391fd6475fde6a6",
+              "venue": "IEEE International Conference on Document Analysis and Recognition"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "The rapid development of deep learning techniques has significantly advanced optical music recognition research [22], [23]."
+            ],
+            "citingPaper": {
+              "paperId": "18de958283415c18e8be155fa9b5e743aafadb88",
+              "title": "A High-Accuracy Optical Music Recognition Method Based on Bottleneck Residual Convolutions",
+              "year": 2026,
+              "abstract": "Optical Music Recognition (OMR) aims to convert printed or handwritten music score images into editable symbolic representations. This paper presents an end-to-end OMR framework that combines residual bottleneck convolutions with bidirectional gated recurrent unit (BiGRU)-based sequence modeling. A convolutional neural network with ResNet-v2-style residual bottleneck blocks and multi-scale dilated convolutions is used to extract features that encode both fine-grained symbol details and global staff-line structures. The extracted feature sequences are then fed into a BiGRU network to model temporal dependencies among musical symbols. The model is trained using the Connectionist Temporal Classification loss, enabling end-to-end prediction without explicit alignment annotations. Experimental results on the Camera-PrIMuS and PrIMuS datasets demonstrate the effectiveness of the proposed framework. On Camera-PrIMuS, the proposed method achieves a sequence error rate (SeER) of $7.52\\%$ and a symbol error rate (SyER) of $0.45\\%$, with pitch, type, and note accuracies of $99.33\\%$, $99.60\\%$, and $99.28\\%$, respectively. The average training time is 1.74~s per epoch, demonstrating high computational efficiency while maintaining strong recognition performance. On PrIMuS, the method achieves a SeER of $8.11\\%$ and a SyER of $0.49\\%$, with pitch, type, and note accuracies of $99.27\\%$, $99.58\\%$, and $99.21\\%$, respectively. A fine-grained error analysis further confirms the effectiveness of the proposed model.",
+              "authors": [
+                {
+                  "authorId": "2036261963",
+                  "name": "Jun-Wen Ma"
+                },
+                {
+                  "authorId": "2402440642",
+                  "name": "Huhu Xue"
+                },
+                {
+                  "authorId": "2143711211",
+                  "name": "Xingyuan Zhao"
+                },
+                {
+                  "authorId": "2068325487",
+                  "name": "Weicheng Fu"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 44,
+              "url": "https://www.semanticscholar.org/paper/18de958283415c18e8be155fa9b5e743aafadb88",
+              "venue": "arXiv.org"
+            }
+          }
+        ]
+      },
+      "references": {
+        "offset": 0,
+        "data": [
+          {
+            "isInfluential": false,
+            "contexts": [],
+            "citedPaper": {
+              "paperId": "b0f63f82dfc53800004f104a746d29a5dc06979e",
+              "title": "Sheet Music Benchmark: Standardized Optical Music Recognition Evaluation",
+              "year": 2025,
+              "abstract": "In this work, we introduce the Sheet Music Benchmark (SMB), a dataset of six hundred and eighty-five pages specifically designed to benchmark Optical Music Recognition (OMR) research. SMB encompasses a diverse array of musical textures, including monophony, pianoform, quartet, and others, all encoded in Common Western Modern Notation using the Humdrum **kern format. Alongside SMB, we introduce the OMR Normalized Edit Distance (OMR-NED), a new metric tailored explicitly for evaluating OMR performance. OMR-NED builds upon the widely-used Symbol Error Rate (SER), offering a fine-grained and detailed error analysis that covers individual musical elements such as note heads, beams, pitches, accidentals, and other critical notation features. The resulting numeric score provided by OMR-NED facilitates clear comparisons, enabling researchers and end-users alike to identify optimal OMR approaches. Our work thus addresses a long-standing gap in OMR evaluation, and we support our contributions with baseline experiments using standardized SMB dataset splits for training and assessing state-of-the-art methods.",
+              "authors": [
+                {
+                  "authorId": "2231604214",
+                  "name": "J. C. Martinez-Sevilla"
+                },
+                {
+                  "authorId": "2366563594",
+                  "name": "Joan Cerveto-Serrano"
+                },
+                {
+                  "authorId": "2345812462",
+                  "name": "Noelia N. Luna-Barahona"
+                },
+                {
+                  "authorId": "2542285445",
+                  "name": "G. Chapman"
+                },
+                {
+                  "authorId": "2270735097",
+                  "name": "C. S. Sapp"
+                },
+                {
+                  "authorId": "2044239",
+                  "name": "D. Rizo"
+                },
+                {
+                  "authorId": "1388521984",
+                  "name": "Jorge Calvo-Zaragoza"
+                }
+              ],
+              "citationCount": 17,
+              "influentialCitationCount": 1,
+              "referenceCount": 27,
+              "url": "https://www.semanticscholar.org/paper/b0f63f82dfc53800004f104a746d29a5dc06979e",
+              "venue": "International Society for Music Information Retrieval Conference"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [],
+            "citedPaper": {
+              "paperId": "0666c7638ccdd5b6339a61569e813d21b720d157",
+              "title": "U-MusT: A Unified Framework for Cross-Modal Translation of Score Images, Symbolic Music, and Performance Audio",
+              "year": 2025,
+              "abstract": "Music exists in various modalities, such as score images, symbolic scores, MIDI, and audio. Translations between such modalities are established as core tasks of music information retrieval, such as automatic music transcription (audio-to-MIDI) and optical music recognition (score image to symbolic score). However, most past work on multimodal translation utilizes specialized models trained for each translation task. In this paper, we propose a unified framework based on a common tokenization strategy. We use dedicated separate models for the Image-to-Audio and Audio-to-Image directions, sharing an identical encoder-decoder architecture to handle each task within a coherent framework. Two key factors make this unified approach viable: a new large-scale dataset, and the tokenization of each modality. Firstly, we propose a new dataset that consists of more than 1,300 hours of paired audio-score image data collected from YouTube videos, which is an order of magnitude larger than any existing music modal translation datasets. Secondly, our unified tokenization framework discretizes score images, audio, MIDI, and MusicXML into a sequence of tokens, enabling standard encoder–decoder Transformers to tackle multiple cross-modal translation as one coherent sequence-to-sequence task. Experimental results confirm that our unified framework improves upon single-task baselines in several key areas, notably reducing the symbol error rate for optical music recognition from 24.58% to a state-of-the-art 13.67%, while also seeing substantial improvements across the other translation tasks. Notably, our approach achieves the first musically-coherent score-image-conditioned audio generation, marking a significant breakthrough in cross-modal music generation.",
+              "authors": [
+                {
+                  "authorId": "2243389406",
+                  "name": "Jongmin Jung"
+                },
+                {
+                  "authorId": "2314785409",
+                  "name": "Dongmin Kim"
+                },
+                {
+                  "authorId": "2314753297",
+                  "name": "Si-Hun Lee"
+                },
+                {
+                  "authorId": "2362321060",
+                  "name": "Seola Cho"
+                },
+                {
+                  "authorId": "2293322732",
+                  "name": "H. Soh"
+                },
+                {
+                  "authorId": "2216524490",
+                  "name": "Irmak Bukey"
+                },
+                {
+                  "authorId": "2362303586",
+                  "name": "Chris Donahue"
+                },
+                {
+                  "authorId": "2314692458",
+                  "name": "Dasaem Jeong"
+                }
+              ],
+              "citationCount": 11,
+              "influentialCitationCount": 1,
+              "referenceCount": 64,
+              "url": "https://www.semanticscholar.org/paper/0666c7638ccdd5b6339a61569e813d21b720d157",
+              "venue": "IEEE Transactions on Audio, Speech, and Language Processing"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [],
+            "citedPaper": {
+              "paperId": "f13f19138419ec0c5167dd25fec1a9f9f0f66202",
+              "title": "End-to-End Full-Page Optical Music Recognition for Pianoform Sheet Music",
+              "year": 2024,
+              "abstract": "Optical Music Recognition (OMR) has made significant progress since its inception, with various approaches now capable of accurately transcribing music scores into digital formats. Despite these advancements, most so-called end-to-end OMR approaches still rely on multi-stage processing pipelines for transcribing full-page score images, which entails challenges such as the need for dedicated layout analysis and specific annotated data, thereby limiting the general applicability of such methods. In this paper, we present the first truly end-to-end approach for page-level OMR in complex layouts. Our system, which combines convolutional layers with autoregressive Transformers, processes an entire music score page and outputs a complete transcription in a music encoding format. This is made possible by both the architecture and the training procedure, which utilizes curriculum learning through incremental synthetic data generation. We evaluate the proposed system using pianoform corpora, which is one of the most complex sources in the OMR literature. This evaluation is conducted first in a controlled scenario with synthetic data, and subsequently against two real-world corpora of varying conditions. Our approach is compared with leading commercial OMR software. The results demonstrate that our system not only successfully transcribes full-page music scores but also outperforms the commercial tool in both zero-shot settings and after fine-tuning with the target domain, representing a significant contribution to the field of OMR.",
+              "authors": [
+                {
+                  "authorId": "1992948553",
+                  "name": "Antonio Ríos-Vila"
+                },
+                {
+                  "authorId": "1388521984",
+                  "name": "Jorge Calvo-Zaragoza"
+                },
+                {
+                  "authorId": "2044239",
+                  "name": "D. Rizo"
+                },
+                {
+                  "authorId": "1690399",
+                  "name": "T. Paquet"
+                }
+              ],
+              "citationCount": 25,
+              "influentialCitationCount": 1,
+              "referenceCount": 61,
+              "url": "https://www.semanticscholar.org/paper/f13f19138419ec0c5167dd25fec1a9f9f0f66202",
+              "venue": "International Journal of Computer Vision"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [],
+            "citedPaper": {
+              "paperId": "7c6900d8510e3c5184db921ddef98be1d74f1e77",
+              "title": "Practical End-to-End Optical Music Recognition for Pianoform Music",
+              "year": 2024,
+              "abstract": "The majority of recent progress in Optical Music Recognition (OMR) has been achieved with Deep Learning methods, especially models following the end-to-end paradigm, reading input images and producing a linear sequence of tokens. Unfortunately, many music scores, especially piano music, cannot be easily converted to a linear sequence. This has led OMR researchers to use custom linearized encodings, instead of broadly accepted structured formats for music notation. Their diversity makes it difficult to compare the performance of OMR systems directly. To bring recent OMR model progress closer to useful results: (a) We define a sequential format called Linearized MusicXML, allowing to train an end-to-end model directly and maintaining close cohesion and compatibility with the industry-standard MusicXML format. (b) We create a dev and test set for benchmarking typeset OMR with MusicXML ground truth based on the OpenScore Lieder corpus. They contain 1,438 and 1,493 pianoform systems, each with an image from IMSLP. (c) We train and fine-tune an end-to-end model to serve as a baseline on the dataset and employ the TEDn metric to evaluate the model. We also test our model against the recently published synthetic pianoform dataset GrandStaff and surpass the state-of-the-art results.",
+              "authors": [
+                {
+                  "authorId": "2131866662",
+                  "name": "Jiří Mayer"
+                },
+                {
+                  "authorId": "2757959",
+                  "name": "M. Straka"
+                },
+                {
+                  "authorId": "2250936695",
+                  "name": "Jan Hajič"
+                },
+                {
+                  "authorId": "2277188429",
+                  "name": "Pavel Pecina"
+                }
+              ],
+              "citationCount": 31,
+              "influentialCitationCount": 6,
+              "referenceCount": 39,
+              "url": "https://www.semanticscholar.org/paper/7c6900d8510e3c5184db921ddef98be1d74f1e77",
+              "venue": "IEEE International Conference on Document Analysis and Recognition"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [],
+            "citedPaper": {
+              "paperId": "b4137c5e552f06f16d0458e2593e641dd8298980",
+              "title": "Sheet Music Transformer: End-To-End Optical Music Recognition Beyond Monophonic Transcription",
+              "year": 2024,
+              "abstract": "State-of-the-art end-to-end Optical Music Recognition (OMR) has, to date, primarily been carried out using monophonic transcription techniques to handle complex score layouts, such as polyphony, often by resorting to simplifications or specific adaptations. Despite their efficacy, these approaches imply challenges related to scalability and limitations. This paper presents the Sheet Music Transformer, the first end-to-end OMR model designed to transcribe complex musical scores without relying solely on monophonic strategies. Our model employs a Transformer-based image-to-sequence framework that predicts score transcriptions in a standard digital music encoding format from input images. Our model has been tested on two polyphonic music datasets and has proven capable of handling these intricate music structures effectively. The experimental outcomes not only indicate the competence of the model, but also show that it is better than the state-of-the-art methods, thus contributing to advancements in end-to-end OMR transcription.",
+              "authors": [
+                {
+                  "authorId": "1992948553",
+                  "name": "Antonio Ríos-Vila"
+                },
+                {
+                  "authorId": "1388521984",
+                  "name": "Jorge Calvo-Zaragoza"
+                },
+                {
+                  "authorId": "1690399",
+                  "name": "T. Paquet"
+                }
+              ],
+              "citationCount": 42,
+              "influentialCitationCount": 5,
+              "referenceCount": 38,
+              "url": "https://www.semanticscholar.org/paper/b4137c5e552f06f16d0458e2593e641dd8298980",
+              "venue": "IEEE International Conference on Document Analysis and Recognition"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [],
+            "citedPaper": {
+              "paperId": "cab89641b293d560952ab2b2cd19e737bec65fde",
+              "title": "TrOMR:Transformer-Based Polyphonic Optical Music Recognition",
+              "year": 2023,
+              "abstract": "Optical Music Recognition (OMR) is an important technology in music and has been researched for a long time. Previous approaches for OMR are usually based on CNN for image understanding and RNN for music symbol classification. In this paper, we propose a transformer-based approach with excellent global perceptual capability for end-to-end polyphonic OMR, called TrOMR. We also introduce a novel consistency loss function and a reasonable approach for data annotation to improve recognition accuracy for complex music scores. Extensive experiments demonstrate that TrOMR outperforms current OMR methods, especially in real-world scenarios. We also develop a TrOMR system and build a camera scene dataset for full-page music scores in real-world. The code and datasets will be made available for reproducibility1.",
+              "authors": [
+                {
+                  "authorId": "2192681017",
+                  "name": "Yi-Xuan Li"
+                },
+                {
+                  "authorId": "2145489187",
+                  "name": "Huaping Liu"
+                },
+                {
+                  "authorId": "2072795927",
+                  "name": "Qiang Jin"
+                },
+                {
+                  "authorId": "2244439",
+                  "name": "Miao-Miao Cai"
+                },
+                {
+                  "authorId": "50492525",
+                  "name": "Peng Li"
+                }
+              ],
+              "citationCount": 18,
+              "influentialCitationCount": 1,
+              "referenceCount": 21,
+              "url": "https://www.semanticscholar.org/paper/cab89641b293d560952ab2b2cd19e737bec65fde",
+              "venue": "IEEE International Conference on Acoustics, Speech, and Signal Processing"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [],
+            "citedPaper": {
+              "paperId": "7433d44e4bd273a52defe5a7916c4d5e3d7a5ea2",
+              "title": "End-to-end optical music recognition for pianoform sheet music",
+              "year": 2023,
+              "abstract": "End-to-end solutions have brought about significant advances in the field of Optical Music Recognition. These approaches directly provide the symbolic representation of a given image of a musical score. Despite this, several documents, such as pianoform musical scores, cannot yet benefit from these solutions since their structural complexity does not allow their effective transcription. This paper presents a neural method whose objective is to transcribe these musical scores in an end-to-end fashion. We also introduce the GrandStaff dataset, which contains 53,882 single-system piano scores in common western modern notation. The sources are encoded in both a standard digital music representation and its adaptation for current transcription technologies. The method proposed in this paper is trained and evaluated using this dataset. The results show that the approach presented is, for the first time, able to effectively transcribe pianoform notation in an end-to-end manner.",
+              "authors": [
+                {
+                  "authorId": "1992948553",
+                  "name": "Antonio Ríos-Vila"
+                },
+                {
+                  "authorId": "2044239",
+                  "name": "D. Rizo"
+                },
+                {
+                  "authorId": "9447428",
+                  "name": "J. Iñesta"
+                },
+                {
+                  "authorId": "1388521984",
+                  "name": "Jorge Calvo-Zaragoza"
+                }
+              ],
+              "citationCount": 48,
+              "influentialCitationCount": 4,
+              "referenceCount": 52,
+              "url": "https://www.semanticscholar.org/paper/7433d44e4bd273a52defe5a7916c4d5e3d7a5ea2",
+              "venue": "International Journal on Document Analysis and Recognition"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [],
+            "citedPaper": {
+              "paperId": "09c2c92f5351327677a13eac9d7e2c9ae03afe70",
+              "title": "A detector for page-level handwritten music object recognition based on deep learning",
+              "year": 2023,
+              "abstract": null,
+              "authors": [
+                {
+                  "authorId": "2468272607",
+                  "name": "Yu-Sen Zhang"
+                },
+                {
+                  "authorId": "145374132",
+                  "name": "Zhiqing Huang"
+                },
+                {
+                  "authorId": "2108656051",
+                  "name": "Yanxin Zhang"
+                },
+                {
+                  "authorId": "46485831",
+                  "name": "Ke-Yan Ren"
+                }
+              ],
+              "citationCount": 11,
+              "influentialCitationCount": 2,
+              "referenceCount": 47,
+              "url": "https://www.semanticscholar.org/paper/09c2c92f5351327677a13eac9d7e2c9ae03afe70",
+              "venue": "Neural computing & applications (Print)"
+            }
+          }
+        ]
+      }
+    },
+    "fa72afa9b2cbc8f0d7b05d52548906610ffbb9c5": {
+      "citations": {
+        "offset": 0,
+        "data": [
+          {
+            "isInfluential": false,
+            "contexts": [],
+            "citingPaper": {
+              "paperId": "d56b9b3ebcc15890c81416eb85c86bf2d3b9ebfa",
+              "title": "HDHKT: Heterogeneous graph and difficulty-aware hypergraph fusion for knowledge tracing",
+              "year": 2027,
+              "abstract": null,
+              "authors": [
+                {
+                  "authorId": "2469654687",
+                  "name": "Hao-Tian Wang"
+                },
+                {
+                  "authorId": "2507870052",
+                  "name": "Xiang-Li Peng"
+                },
+                {
+                  "authorId": "40508880",
+                  "name": "Wei-Gang Lu"
+                },
+                {
+                  "authorId": "2374358329",
+                  "name": "Jing Qin"
+                },
+                {
+                  "authorId": "7671146",
+                  "name": "Shu-Gang Zhang"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 35,
+              "url": "https://www.semanticscholar.org/paper/d56b9b3ebcc15890c81416eb85c86bf2d3b9ebfa",
+              "venue": "Pattern Recognition"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [],
+            "citingPaper": {
+              "paperId": "b6f62a014f5acc88bc81af7869540f0594903bf4",
+              "title": "Long short-term memory networks for lithium-ion battery state-of-health estimation: Feature engineering, physics-guided fusion, and BMS-oriented deployment",
+              "year": 2027,
+              "abstract": null,
+              "authors": [
+                {
+                  "authorId": "2291854342",
+                  "name": "Shun-Li Wang"
+                },
+                {
+                  "authorId": "2591205922",
+                  "name": "Guo-Fang Li"
+                },
+                {
+                  "authorId": "2409573931",
+                  "name": "Wen-Xia Zhang"
+                },
+                {
+                  "authorId": "2337196675",
+                  "name": "Liang-Wei Cheng"
+                },
+                {
+                  "authorId": "2591219193",
+                  "name": "Yue-Bin Ma"
+                },
+                {
+                  "authorId": "2301019700",
+                  "name": "C. Fernandez"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 133,
+              "url": "https://www.semanticscholar.org/paper/b6f62a014f5acc88bc81af7869540f0594903bf4",
+              "venue": "Renewable & Sustainable Energy Reviews"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "…matter, three additional CNN–LSTM variants were evaluated: • Attention CNN–LSTM: replaces temporal mean pooling with a learned additive attention mechanism [2] that assigns a weight to each LSTM output before aggregation, allowing the model to emphasize the most informative time steps of the sign.",
+              "Attention pooling [2] did not help; with roughly 280 training clips, the additional attention parameters appear to add variance rather than useful selectivity, and its lower validation accuracy (63.86% versus 74.70"
+            ],
+            "citingPaper": {
+              "paperId": "dbd867f84fc1f9c8adf0908041abdb4f92a39393",
+              "title": "RGB vs. Landmark Based Deep Learning for Word Level ASL Recognition",
+              "year": 2026,
+              "abstract": "Word-level sign language recognition from video is a prerequisite for practical sign-to-text tools, yet it remains difficult because signs are dynamic, signer-dependent, and recorded under highly variable conditions. We investigate word-level American Sign Language (ASL) recognition from short clips of the MS-ASL dataset using two deep-learning pipelines that differ in their input representation: an appearance-based CNN-LSTM that couples a pretrained ResNet-18 frame encoder with a recurrent temporal model over raw RGB frames, and a landmark-based MediaPipe-LSTM that first extracts 21 three-dimensional keypoints per hand with the MediaPipe Hand Landmarker and then models the resulting 126-dimensional trajectories with an LSTM. Both pipelines operate on fixed-length sequences of 32 uniformly sampled frames and are evaluated first on five and then on ten ASL classes. In the five-class setting, the CNN-LSTM reached 85.71% test accuracy and the MediaPipe-LSTM 94.6%; in the ten-class setting, the CNN-LSTM reached 60.27% and the MediaPipe-LSTM 73.5% (72.5% balanced accuracy). Three CNN-LSTM ablations, attention pooling, layer normalization with partial fine-tuning, and a capacity-matched recurrent model, did not consistently improve on the baseline. In a webcam prototype, MediaPipe feature extraction required roughly 30-40 ms per frame versus 70-80 ms or more for the CNN encoder, although both systems streamed at a similar 7-8 frames per second. The results expose a trade-off between the richer visual context retained by RGB features and the compactness and interpretability of landmark features. Because the two pipelines applied different clip-level quality filters and were therefore evaluated on different test sets, the accuracy gap should be read as indicative rather than as a controlled comparison.",
+              "authors": [
+                {
+                  "authorId": "2597123633",
+                  "name": "Kai-Jun He"
+                },
+                {
+                  "authorId": "2597124219",
+                  "name": "Yaw Ofori-Addae"
+                },
+                {
+                  "authorId": "2597123910",
+                  "name": "Emma Park"
+                },
+                {
+                  "authorId": "2597127527",
+                  "name": "Ming-Chung Shi"
+                },
+                {
+                  "authorId": "11641152",
+                  "name": "Alhassan S. Yasin"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 22,
+              "url": "https://www.semanticscholar.org/paper/dbd867f84fc1f9c8adf0908041abdb4f92a39393",
+              "venue": ""
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "An autoregressive LSTM decoder with additive Bahdanau attention [Bahdanau et al., 2016] over the encoder outputs generates the LMX tokens.",
+              "The decoder has the architecture of the Zeus decoder (section 3.1), with model dimension d = 256 instead of 192: a single-layer autoregressive LSTM with additive attention [Bahdanau et al., 2016]."
+            ],
+            "citingPaper": {
+              "paperId": "09f1bedc96725d93fc636b8dc6ba71e5efea3d8d",
+              "title": "End-to-end Optical Music Recognition on handwritten archival music: first results with Zeus and MuSViT",
+              "year": 2026,
+              "abstract": "Optical Music Recognition has recently made considerable progress, but none of it was measured on real-world musical manuscripts that make up most of written musical heritage. We present a first state of the art on the new Dolores and OmniOMR datasets of musical manuscripts, which finally enables OMR to directly measure its progress in this challenging domain. Experimenting with the recently released MuSViT foundational model for sheet music as the encoder and the attention-based Zeus decoder across configurations of fine-tuning, data augmentation, and label smoothing, we reach OMR-NED of 12.94 on Dolores and 27.61 on OmniOMR. We fully expect these results to be superseded soon, but they should serve as a strong baseline for further progress in OMR.",
+              "authors": [
+                {
+                  "authorId": "2595789630",
+                  "name": "Ondřej Boška"
+                },
+                {
+                  "authorId": "2131866662",
+                  "name": "Jiří Mayer"
+                },
+                {
+                  "authorId": "2250936695",
+                  "name": "Jan Hajič"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 28,
+              "url": "https://www.semanticscholar.org/paper/09f1bedc96725d93fc636b8dc6ba71e5efea3d8d",
+              "venue": ""
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "LSTMa [5] regards multivariate time series as a series of multidimensional vectors and uses RNN to construct encoders for capturing the temporal evolution relationship of historical time series.",
+              "For example, LSTMa [5] treats multivariate time series as a sequence of multidimensional vectors and employs RNNs to learn temporal dependencies."
+            ],
+            "citingPaper": {
+              "paperId": "7d3d7bf253ff74570d22b643fc41cf58d452d299",
+              "title": "Trans2Mamba: A Hybrid Attention-Mamba Architecture for Time Series Forecasting",
+              "year": 2026,
+              "abstract": "Time series forecasting, particularly for data collected via Internet of Things (IoT) sensing innovations in transportation and energy sectors, plays a crucial role in understanding complex social behaviors and enhancing social intelligence. Accurate prediction of these sensor-driven signals is of great significance for optimizing societal resource allocation, proactively managing social dynamics, and solving complex urban challenges. However, because of the high nonlinearity, dynamism, and long-term dependence of time series, accurate prediction has become a challenging task. The existing models based on graph neural networks are challenging to adapt to dynamic dependencies that change over time, particularly when using static graph structures to represent dependency relationships. In addition, traditional structures have limitations in capturing long-term dependencies. Although attention-based methods have alleviated the above problems to some extent, their high computational complexity and memory overhead limit their practical application in large-scale scenarios. To this end, we propose a hybrid Attention-Mamba architecture named Trans2Mamba that combines attention and Mamba modules for efficient time series forecasting. This model can effectively capture the dynamic and remote dependency characteristics in time series. The model we propose consists of two main modules: an input embedding layer that adaptively characterizes the features of different time steps and variables through a learnable spatiotemporal embedding layer; a stacked ST Block consisting of an attention-based temporal block and a Mamba-based spatial block, aimed at accurately modeling spatiotemporal dependencies through division of labor and collaboration. We validated the effectiveness of the model on seven datasets covering electricity, meteorology, and transportation. In addition, the ablation experiment further verified the positive contribution and rational design of each key module in the model to the overall performance.",
+              "authors": [
+                {
+                  "authorId": "2313613077",
+                  "name": "Qian Liu"
+                },
+                {
+                  "authorId": "2410936583",
+                  "name": "Hao-Nan Jia"
+                },
+                {
+                  "authorId": "2143616411",
+                  "name": "Jun-Chen Ye"
+                },
+                {
+                  "authorId": "2304528612",
+                  "name": "Jin-Yan Feng"
+                },
+                {
+                  "authorId": "2351978538",
+                  "name": "Fa-Yang Lan"
+                },
+                {
+                  "authorId": "2215033004",
+                  "name": "Bo-Wen Du"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 43,
+              "url": "https://www.semanticscholar.org/paper/7d3d7bf253ff74570d22b643fc41cf58d452d299",
+              "venue": "IEEE Transactions on Computational Social Systems"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [],
+            "citingPaper": {
+              "paperId": "00e2977ef1d52872a84973cbe56973b90826c270",
+              "title": "Modelling human player behaviour with attention-based artificial-agent networks: Cross-context transfer learning between Dota 2 and Mobile Legends",
+              "year": 2026,
+              "abstract": null,
+              "authors": [
+                {
+                  "authorId": "102766287",
+                  "name": "Fajerin Biabdillah"
+                },
+                {
+                  "authorId": "71118106",
+                  "name": "Bedi Suprapty"
+                },
+                {
+                  "authorId": "72680017",
+                  "name": "Asrina Astagani"
+                },
+                {
+                  "authorId": "2589287276",
+                  "name": "Fransisca Angelia Sebayang"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 26,
+              "url": "https://www.semanticscholar.org/paper/00e2977ef1d52872a84973cbe56973b90826c270",
+              "venue": "Computers in Human Behavior"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "The attention mechanism was originally introduced in sequence-to-sequence (Seq2Seq) models [26] to address the information bottleneck problem in long sequence modeling."
+            ],
+            "citingPaper": {
+              "paperId": "30e56b987e4ddee97041263c94bb2e3d0f8474c6",
+              "title": "Multimodal Hierarchical Feature Adaptation With Bidirectional FiLM Gating for Depression Detection",
+              "year": 2026,
+              "abstract": "Major depressive disorder (MDD) assessment in computational social systems commonly relies on multimodal perception models to infer latent psychological states from heterogeneous behavioral signals. However, such systems often exhibit unstable decision behaviors due to: 1) the mismatch between pretrained representations and depression-specific semantic patterns; and 2) modality-dependent noise and inconsistent reliability in real-world multimodal interactions. Existing multimodal approaches typically fuse pretrained features in a static manner, which limits their robustness and adaptability across different individuals and social contexts. This article proposes a hierarchical feature adaptation (HFA) and regulated cross-modal interaction framework to enhance the reliability of multimodal depression sensing systems. Specifically, an HFA module progressively calibrates pretrained audio representations toward depression-relevant semantics by integrating global temporal dependencies, local dynamic patterns, and distribution-aware statistical descriptors. Furthermore, a FiLM-based gated cross-modal (FiLM-GCM) module performs bidirectional modulation between audio and visual modalities, enabling adaptive and noise-aware cross-modal interaction under heterogeneous conditions. In this way, modality-specific adaptation and cross-modal regulation are jointly achieved to improve system-level robustness. Experiments on public multimodal depression datasets demonstrate that the proposed framework consistently outperforms existing methods while maintaining stable performance across cross-validation folds and improved robustness under different training paradigms. Additional analyses further indicate that adaptive feature calibration and regulated cross-modal interaction play a critical role in improving the reliability of depression-oriented social perception systems.",
+              "authors": [
+                {
+                  "authorId": "2483143698",
+                  "name": "Jie Li"
+                },
+                {
+                  "authorId": "2310663146",
+                  "name": "Si-Xian Chan"
+                },
+                {
+                  "authorId": "2482152695",
+                  "name": "Zhi-Hao Wang"
+                },
+                {
+                  "authorId": "3096731",
+                  "name": "Jia-Fa Mao"
+                },
+                {
+                  "authorId": "2689392",
+                  "name": "Ya-Hong Hu"
+                }
+              ],
+              "citationCount": 1,
+              "influentialCitationCount": 0,
+              "referenceCount": 47,
+              "url": "https://www.semanticscholar.org/paper/30e56b987e4ddee97041263c94bb2e3d0f8474c6",
+              "venue": "IEEE Transactions on Computational Social Systems"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [],
+            "citingPaper": {
+              "paperId": "0b28c141f6501aa782e9247d1d4fb02b70ec4bf4",
+              "title": "Maintenance operation pose generation using recurrent neural networks for decision taking",
+              "year": 2026,
+              "abstract": null,
+              "authors": [
+                {
+                  "authorId": "2284030324",
+                  "name": "Xin-Yang Liu"
+                },
+                {
+                  "authorId": "2594172405",
+                  "name": "Ming-Xuan Wu"
+                },
+                {
+                  "authorId": "2385141994",
+                  "name": "Xiao-Dong Shao"
+                },
+                {
+                  "authorId": "2243527293",
+                  "name": "Zhong-Jian Han"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 60,
+              "url": "https://www.semanticscholar.org/paper/0b28c141f6501aa782e9247d1d4fb02b70ec4bf4",
+              "venue": "Expert systems with applications"
+            }
+          }
+        ]
+      },
+      "references": {
+        "offset": 0,
+        "data": [
+          {
+            "isInfluential": true,
+            "contexts": [
+              ", 2014a) and (Sutskever et al., 2014) to encode a variable-length source sentence into a fixed-length vector and to decode the vector into a variable-length target sentence.",
+              "It is therefore possible to use LSTM units instead of the gated hidden unit described here, as was done in a similar context by Sutskever et al. (2014)."
+            ],
+            "citedPaper": {
+              "paperId": "cea967b59209c6be22829699f05b8b1ac4dc092d",
+              "title": "Sequence to Sequence Learning with Neural Networks",
+              "year": 2014,
+              "abstract": "Deep Neural Networks (DNNs) are powerful models that have achieved excellent performance on difficult learning tasks. Although DNNs work well whenever large labeled training sets are available, they cannot be used to map sequences to sequences. In this paper, we present a general end-to-end approach to sequence learning that makes minimal assumptions on the sequence structure. Our method uses a multilayered Long Short-Term Memory (LSTM) to map the input sequence to a vector of a fixed dimensionality, and then another deep LSTM to decode the target sequence from the vector. Our main result is that on an English to French translation task from the WMT-14 dataset, the translations produced by the LSTM achieve a BLEU score of 34.8 on the entire test set, where the LSTM's BLEU score was penalized on out-of-vocabulary words. Additionally, the LSTM did not have difficulty on long sentences. For comparison, a phrase-based SMT system achieves a BLEU score of 33.3 on the same dataset. When we used the LSTM to rerank the 1000 hypotheses produced by the aforementioned SMT system, its BLEU score increases to 36.5, which is close to the previous state of the art. The LSTM also learned sensible phrase and sentence representations that are sensitive to word order and are relatively invariant to the active and the passive voice. Finally, we found that reversing the order of the words in all source sentences (but not target sentences) improved the LSTM's performance markedly, because doing so introduced many short term dependencies between the source and the target sentence which made the optimization problem easier.",
+              "authors": [
+                {
+                  "authorId": "1701686",
+                  "name": "I. Sutskever"
+                },
+                {
+                  "authorId": "1689108",
+                  "name": "O. Vinyals"
+                },
+                {
+                  "authorId": "2827616",
+                  "name": "Quoc V. Le"
+                }
+              ],
+              "citationCount": 23135,
+              "influentialCitationCount": 1434,
+              "referenceCount": 40,
+              "url": "https://www.semanticscholar.org/paper/cea967b59209c6be22829699f05b8b1ac4dc092d",
+              "venue": "Neural Information Processing Systems"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "3 As a comparison, we also report the performance of an RNN Encoder–Decoder which was proposed recently by Cho et al. (2014a).",
+              "Following the procedure described in Cho et al. (2014a), we reduce the size of the combined corpus to have 348M words using the data selection method by Axelrod et al. (2011)."
+            ],
+            "citedPaper": {
+              "paperId": "1eb09fecd75eb27825dce4f964b97f4f5cc399d7",
+              "title": "On the Properties of Neural Machine Translation: Encoder–Decoder Approaches",
+              "year": 2014,
+              "abstract": "Neural machine translation is a relatively new approach to statistical machine translation based purely on neural networks. The neural machine translation models often consist of an encoder and a decoder. The encoder extracts a fixed-length representation from a variable-length input sentence, and the decoder generates a correct translation from this representation. In this paper, we focus on analyzing the properties of the neural machine translation using two models; RNN Encoder--Decoder and a newly proposed gated recursive convolutional neural network. We show that the neural machine translation performs relatively well on short sentences without unknown words, but its performance degrades rapidly as the length of the sentence and the number of unknown words increase. Furthermore, we find that the proposed gated recursive convolutional network learns a grammatical structure of a sentence automatically.",
+              "authors": [
+                {
+                  "authorId": "1979489",
+                  "name": "Kyunghyun Cho"
+                },
+                {
+                  "authorId": "2309395471",
+                  "name": "B. van Merriënboer"
+                },
+                {
+                  "authorId": "3335364",
+                  "name": "D. Bahdanau"
+                },
+                {
+                  "authorId": "1751762",
+                  "name": "Yoshua Bengio"
+                }
+              ],
+              "citationCount": 7872,
+              "influentialCitationCount": 908,
+              "referenceCount": 15,
+              "url": "https://www.semanticscholar.org/paper/1eb09fecd75eb27825dce4f964b97f4f5cc399d7",
+              "venue": "SSST@EMNLP"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "3 As a comparison, we also report the performance of an RNN Encoder–Decoder which was proposed recently by Cho et al. (2014a).",
+              "Following the procedure described in Cho et al. (2014a), we reduce the size of the combined corpus to have 348M words using the data selection method by Axelrod et al. (2011)."
+            ],
+            "citedPaper": {
+              "paperId": "0b544dfe355a5070b60986319a3f51fb45d1348e",
+              "title": "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation",
+              "year": 2014,
+              "abstract": "In this paper, we propose a novel neural network model called RNN Encoder‐ Decoder that consists of two recurrent neural networks (RNN). One RNN encodes a sequence of symbols into a fixedlength vector representation, and the other decodes the representation into another sequence of symbols. The encoder and decoder of the proposed model are jointly trained to maximize the conditional probability of a target sequence given a source sequence. The performance of a statistical machine translation system is empirically found to improve by using the conditional probabilities of phrase pairs computed by the RNN Encoder‐Decoder as an additional feature in the existing log-linear model. Qualitatively, we show that the proposed model learns a semantically and syntactically meaningful representation of linguistic phrases.",
+              "authors": [
+                {
+                  "authorId": "1979489",
+                  "name": "Kyunghyun Cho"
+                },
+                {
+                  "authorId": "2309395471",
+                  "name": "B. van Merriënboer"
+                },
+                {
+                  "authorId": "1854385",
+                  "name": "Çaglar Gülçehre"
+                },
+                {
+                  "authorId": "3335364",
+                  "name": "D. Bahdanau"
+                },
+                {
+                  "authorId": "2076086",
+                  "name": "F. Bougares"
+                },
+                {
+                  "authorId": "144518416",
+                  "name": "Holger Schwenk"
+                },
+                {
+                  "authorId": "1751762",
+                  "name": "Yoshua Bengio"
+                }
+              ],
+              "citationCount": 29264,
+              "influentialCitationCount": 3276,
+              "referenceCount": 33,
+              "url": "https://www.semanticscholar.org/paper/0b544dfe355a5070b60986319a3f51fb45d1348e",
+              "venue": "Conference on Empirical Methods in Natural Language Processing"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              ", 2014a), with an encoder and a decoder for each language, or involve a language-specific encoder applied to each sentence whose outputs are then compared (Hermann and Blunsom, 2014).",
+              "Neural machine translation is a newly emerging approach to machine translation, recently proposed by Kalchbrenner and Blunsom (2013), Sutskever et al. (2014) and Cho et al."
+            ],
+            "citedPaper": {
+              "paperId": "c20ed3a1600122e6cf03b8ed74d3d2920ad0a8c6",
+              "title": "Multilingual Distributed Representations without Word Alignment",
+              "year": 2013,
+              "abstract": "Distributed representations of meaning are a natural way to encode covariance relationships between words and phrases in NLP. By overcoming data sparsity problems, as well as providing information about semantic relatedness which is not available in discrete representations, distributed representations have proven useful in many NLP tasks. Recent work has shown how compositional semantic representations can successfully be applied to a number of monolingual applications such as sentiment analysis. At the same time, there has been some initial success in work on learning shared word-level representations across languages. We combine these two approaches by proposing a method for learning distributed representations in a multilingual setup. Our model learns to assign similar embeddings to aligned sentences and dissimilar ones to sentence which are not aligned while not requiring word alignments. We show that our representations are semantically informative and apply them to a cross-lingual document classification task where we outperform the previous state of the art. Further, by employing parallel corpora of multiple language pairs we find that our model learns representations that capture semantic relationships across languages for which no parallel data was used.",
+              "authors": [
+                {
+                  "authorId": "2910877",
+                  "name": "K. Hermann"
+                },
+                {
+                  "authorId": "1685771",
+                  "name": "P. Blunsom"
+                }
+              ],
+              "citationCount": 164,
+              "influentialCitationCount": 17,
+              "referenceCount": 30,
+              "url": "https://www.semanticscholar.org/paper/c20ed3a1600122e6cf03b8ed74d3d2920ad0a8c6",
+              "venue": "International Conference on Learning Representations"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "Neural machine translation is a newly emerging approach to machine translation, recently proposed by Kalchbrenner and Blunsom (2013), Sutskever et al. (2014) and Cho et al. (2014b).",
+              "Recently, a number of papers have proposed the use of neural networks to directly learn this conditional distribution (see, e.g., Kalchbrenner and Blunsom, 2013; Cho et al. , 2014a; Sutskever et al. , 2014; Cho et al. , 2014b; Forcada and ˜ Neco, 1997)."
+            ],
+            "citedPaper": {
+              "paperId": "944a1cfd79dbfb6fef460360a0765ba790f4027a",
+              "title": "Recurrent Continuous Translation Models",
+              "year": 2013,
+              "abstract": "We introduce a class of probabilistic continuous translation models called Recurrent Continuous Translation Models that are purely based on continuous representations for words, phrases and sentences and do not rely on alignments or phrasal translation units. The models have a generation and a conditioning aspect. The generation of the translation is modelled with a target Recurrent Language Model, whereas the conditioning on the source sentence is modelled with a Convolutional Sentence Model. Through various experiments, we show first that our models obtain a perplexity with respect to gold translations that is > 43% lower than that of stateof-the-art alignment-based translation models. Secondly, we show that they are remarkably sensitive to the word order, syntax, and meaning of the source sentence despite lacking alignments. Finally we show that they match a state-of-the-art system when rescoring n-best lists of translations.",
+              "authors": [
+                {
+                  "authorId": "2583391",
+                  "name": "N. Kalchbrenner"
+                },
+                {
+                  "authorId": "1685771",
+                  "name": "P. Blunsom"
+                }
+              ],
+              "citationCount": 1489,
+              "influentialCitationCount": 95,
+              "referenceCount": 19,
+              "url": "https://www.semanticscholar.org/paper/944a1cfd79dbfb6fef460360a0765ba790f4027a",
+              "venue": "Conference on Empirical Methods in Natural Language Processing"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "We use a minibatch stochastic gradient descent (SGD) algorithm together with Adadelta (Zeiler, 2012) to train each model."
+            ],
+            "citedPaper": {
+              "paperId": "8729441d734782c3ed532a7d2d9611b438c0a09a",
+              "title": "ADADELTA: An Adaptive Learning Rate Method",
+              "year": 2012,
+              "abstract": "We present a novel per-dimension learning rate method for gradient descent called ADADELTA. The method dynamically adapts over time using only first order information and has minimal computational overhead beyond vanilla stochastic gradient descent. The method requires no manual tuning of a learning rate and appears robust to noisy gradient information, different model architecture choices, various data modalities and selection of hyperparameters. We show promising results compared to other methods on the MNIST digit classification task using a single machine and on a large scale voice dataset in a distributed cluster environment.",
+              "authors": [
+                {
+                  "authorId": "48799969",
+                  "name": "M. Zeiler"
+                }
+              ],
+              "citationCount": 7004,
+              "influentialCitationCount": 879,
+              "referenceCount": 8,
+              "url": "https://www.semanticscholar.org/paper/8729441d734782c3ed532a7d2d9611b438c0a09a",
+              "venue": "arXiv.org"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "This gated unit is similar to a long short-term memory (LSTM) unit proposed earlier by Hochreiter and Schmidhuber (1997), sharing with it the ability to better model and learn long-term dependencies."
+            ],
+            "citedPaper": {
+              "paperId": "2e9d221c206e9503ceb452302d68d10e293f2a10",
+              "title": "Long Short-Term Memory",
+              "year": 1997,
+              "abstract": null,
+              "authors": [
+                {
+                  "authorId": "3308557",
+                  "name": "S. Hochreiter"
+                },
+                {
+                  "authorId": "2507554385",
+                  "name": "J. Schmidhuber"
+                }
+              ],
+              "citationCount": 116439,
+              "influentialCitationCount": 10540,
+              "referenceCount": 48,
+              "url": "https://www.semanticscholar.org/paper/2e9d221c206e9503ceb452302d68d10e293f2a10",
+              "venue": "Neural Computation"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              ", Graves, 2012; Boulanger-Lewandowski et al., 2013). Sutskever et al. (2014) used this approach to generate translations from their neural machine translation model.",
+              "Following the procedure described in Cho et al. (2014a), we reduce the size of the combined corpus to have 348M words using the data selection method by Axelrod et al."
+            ],
+            "citedPaper": {
+              "paperId": "e27d81521dc4e8b6ea93947c05ffccf06784f569",
+              "title": "Audio Chord Recognition with Recurrent Neural Networks",
+              "year": 2013,
+              "abstract": null,
+              "authors": [
+                {
+                  "authorId": "1395619597",
+                  "name": "Nicolas Boulanger-Lewandowski"
+                },
+                {
+                  "authorId": "1751762",
+                  "name": "Yoshua Bengio"
+                },
+                {
+                  "authorId": "120247189",
+                  "name": "Pascal Vincent"
+                }
+              ],
+              "citationCount": 192,
+              "influentialCitationCount": 15,
+              "referenceCount": 26,
+              "url": "https://www.semanticscholar.org/paper/e27d81521dc4e8b6ea93947c05ffccf06784f569",
+              "venue": "International Society for Music Information Retrieval Conference"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

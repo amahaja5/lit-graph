@@ -22,7 +22,7 @@ test('paper validation rejects malformed inputs before resolving or fetching', a
     const handler = createPaperHandler(kind, { client: { getPaper: unexpected, getCitations: unexpected, getReferences: unexpected }, resolver: { resolveSeedPaperId: unexpected } });
     for (const [id, query] of [[{}, {}], [['a', 'b'], {}], ['a', { fields: {} }], ['a', { fields: ['a', 'b'] }], ['a', { unknown: 'x' }], ['a', { offset: '1e2' }], ['a', { limit: '0x10' }]]) {
       const res = response();
-      await handler({ method: 'GET' }, res, id, query);
+      await handler({ method: 'GET', headers: { host: 'localhost' }, socket: { remoteAddress: '127.0.0.1' } }, res, id, query);
       assert.equal(res.statusCode, 400);
     }
   }
@@ -63,7 +63,7 @@ test('Express and Vercel return the same boundary errors', async t => {
   const base = `http://127.0.0.1:${server.address().port}`;
   const local = await fetch(`${base}/api/paper/a?fields[bad]=x`);
   const deployed = response();
-  await deployedPaper({ method: 'GET', query: { paperId: 'a', fields: { bad: 'x' } } }, deployed);
+  await deployedPaper({ method: 'GET', query: { paperId: 'a', fields: { bad: 'x' } }, headers: { host: 'localhost' }, socket: { remoteAddress: '127.0.0.1' } }, deployed);
   assert.equal(local.status, deployed.statusCode);
   assert.deepEqual(await local.json(), deployed.body);
   const malformed = await fetch(`${base}/api/review/generate`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: '{' });

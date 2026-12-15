@@ -30,5 +30,11 @@ test('the landing page is at /, the app at /app, SEO files are served, and unkno
   assert.match((await get('/robots.txt')).body, /Sitemap: https:\/\/groundwork\.avijmahajan\.com\/sitemap\.xml/);
   assert.match((await get('/sitemap.xml')).body, /<loc>https:\/\/groundwork\.avijmahajan\.com\/<\/loc>/);
   assert.match((await get('/og-image.png')).type, /image\/png/);
+  for (const demoPath of ['/demo/arxiv-1706-03762.json', '/demo/nber-w31161.json', '/demo/pmid-34265844.json']) {
+    const demo = await get(demoPath);
+    assert.equal(demo.status, 200, `Expected ${demoPath} to be served`);
+    assert.match(demo.type, /application\/json/);
+    assert.ok(JSON.parse(demo.body).paper?.paperId);
+  }
   assert.equal((await get('/no-such-page')).status, 404);
 });

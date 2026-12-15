@@ -3,8 +3,27 @@ export function createSearchBar({ formEl, inputEl, submitBtnEl, statusEl, errorE
     throw new Error("Search bar elements are required");
   }
 
+  const defaultPlaceholder = inputEl.placeholder;
+  const defaultButtonLabel = submitBtnEl.textContent || "Load Seed";
+  let isLoading = false;
+  let isLocked = false;
+  let lockedPlaceholder = defaultPlaceholder;
+  let lockedButtonLabel = defaultButtonLabel;
+
+  function syncControls() {
+    submitBtnEl.disabled = isLoading || isLocked;
+    inputEl.disabled = isLoading || isLocked;
+    inputEl.placeholder = isLocked ? lockedPlaceholder : defaultPlaceholder;
+    submitBtnEl.textContent = isLoading
+      ? "Loading..."
+      : isLocked
+        ? lockedButtonLabel
+        : defaultButtonLabel;
+  }
+
   formEl.addEventListener("submit", async (event) => {
     event.preventDefault();
+    if (isLocked) return;
     const value = inputEl.value.trim();
     if (!value) {
       setError("Enter a paper identifier (DOI, ARXIV, PMID, NBER, or Semantic Scholar paperId).");
@@ -14,10 +33,16 @@ export function createSearchBar({ formEl, inputEl, submitBtnEl, statusEl, errorE
     await onSubmit?.(value);
   });
 
-  function setLoading(isLoading) {
-    submitBtnEl.disabled = Boolean(isLoading);
-    submitBtnEl.textContent = isLoading ? "Loading..." : "Load Seed";
-    inputEl.disabled = Boolean(isLoading);
+  function setLoading(loading) {
+    isLoading = Boolean(loading);
+    syncControls();
+  }
+
+  function setLocked(locked, { placeholder = defaultPlaceholder, buttonLabel = defaultButtonLabel } = {}) {
+    isLocked = Boolean(locked);
+    lockedPlaceholder = placeholder;
+    lockedButtonLabel = buttonLabel;
+    syncControls();
   }
 
   function setStatus(message = "") {
@@ -34,11 +59,12 @@ export function createSearchBar({ formEl, inputEl, submitBtnEl, statusEl, errorE
 
   return {
     setLoading,
+    setLocked,
     setStatus,
     setError,
     clearError,
     focus() {
-      inputEl.focus();
+      if (!isLocked) inputEl.focus();
     },
     setValue(value) {
       inputEl.value = value ?? "";

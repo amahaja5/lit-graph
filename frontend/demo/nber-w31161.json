@@ -1,0 +1,2189 @@
+{
+  "meta": {
+    "key": "nber",
+    "badge": "NBER",
+    "seedInput": "NBER:w31161",
+    "field": "Economics",
+    "capturedAt": "2026-12-15"
+  },
+  "paper": {
+    "paperId": "5a23a489bb9e742edacc8b8e778b06e1594365d3",
+    "title": "Generative AI at Work",
+    "year": 2023,
+    "abstract": "\n We study the staggered introduction of a generative AI–based conversational assistant using data from 5,172 customer-support agents. Access to AI assistance increases worker productivity, as measured by issues resolved per hour, by 15% on average, with substantial heterogeneity across workers. The effects vary significantly across different agents. Less experienced and lower-skilled workers improve both the speed and quality of their output, while the most experienced and highest-skilled workers see small gains in speed and small declines in quality. We also find evidence that AI assistance facilitates worker learning and improves English fluency, particularly among international agents. While AI systems improve with more training data, we find that the gains from AI adoption are largest for moderately rare problems, where human agents have less baseline experience but the system still has adequate training data. Finally, we provide evidence that AI assistance improves the experience of work along several dimensions: customers are more polite and less likely to ask to speak to a manager.",
+    "authors": [
+      {
+        "authorId": "2841157",
+        "name": "Erik Brynjolfsson"
+      },
+      {
+        "authorId": "2215241660",
+        "name": "Danielle Li"
+      },
+      {
+        "authorId": "144687532",
+        "name": "Lindsey Raymond"
+      }
+    ],
+    "citationCount": 2251,
+    "influentialCitationCount": 90,
+    "referenceCount": 97,
+    "url": "https://www.semanticscholar.org/paper/5a23a489bb9e742edacc8b8e778b06e1594365d3",
+    "venue": "Social Science Research Network"
+  },
+  "citations": {
+    "offset": 0,
+    "data": [
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "40045b833b64af5052e4b04170eabd042cd90385",
+          "title": "Public responses to the impact of ChatGPT on employment: Topic modeling and sentiment analysis",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "151399599",
+              "name": "Erin Chao Ling"
+            },
+            {
+              "authorId": "2212649731",
+              "name": "Simona Bisiani"
+            },
+            {
+              "authorId": "2596259705",
+              "name": "Al-Hussein Abutaleb"
+            },
+            {
+              "authorId": "2596325237",
+              "name": "Feng Zhang"
+            },
+            {
+              "authorId": "2305569390",
+              "name": "Shi (Tracy) Xu"
+            },
+            {
+              "authorId": "2934077",
+              "name": "B. Heravi"
+            },
+            {
+              "authorId": "2294677683",
+              "name": "Xia-Tian Zhu"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 49,
+          "url": "https://www.semanticscholar.org/paper/40045b833b64af5052e4b04170eabd042cd90385",
+          "venue": "Computers in Human Behavior Reports"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "9251f0227c3b6777a1cc8036cbdf14301cf5dda7",
+          "title": "GenAI-enabled human-AI collaboration: An integrative review of local augmentation, hidden work, and governable synergy",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2486240925",
+              "name": "Jian Liu"
+            },
+            {
+              "authorId": "2216675854",
+              "name": "Chen Zhong"
+            },
+            {
+              "authorId": "2086783793",
+              "name": "Fan-Lin Meng"
+            },
+            {
+              "authorId": "35217759",
+              "name": "D. Shank"
+            },
+            {
+              "authorId": "145033828",
+              "name": "D. Wunsch"
+            }
+          ],
+          "citationCount": 1,
+          "influentialCitationCount": 1,
+          "referenceCount": 235,
+          "url": "https://www.semanticscholar.org/paper/9251f0227c3b6777a1cc8036cbdf14301cf5dda7",
+          "venue": "International Journal of Information Management"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "bc3c5b002147fa351c99f83bebb6f8d5f26c54e3",
+          "title": "Avoiding the AI knowledge trap: A simulation-based forecast of entry-level automation, talent pipelines, and innovation capacity",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2152959712",
+              "name": "Y. Choi"
+            },
+            {
+              "authorId": "2115581873",
+              "name": "C. Park"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 38,
+          "url": "https://www.semanticscholar.org/paper/bc3c5b002147fa351c99f83bebb6f8d5f26c54e3",
+          "venue": "Technological forecasting & social change"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "8c8a9e1079065105bbb50e7081349ff35aab33c5",
+          "title": "Smart imperfection falls short: How deliberately lowering the writing quality of service recovery emails shapes AI inferences and consumer responses",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2301403239",
+              "name": "John Yang"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 53,
+          "url": "https://www.semanticscholar.org/paper/8c8a9e1079065105bbb50e7081349ff35aab33c5",
+          "venue": "Journal of Retailing and Consumer Services"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "d3b4ade23da1b10a48431cfc0115608dd55e83d9",
+          "title": "Review of AI agents in engineering design workflows",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2421688273",
+              "name": "Zoie McCreery"
+            },
+            {
+              "authorId": "2378234151",
+              "name": "M. Naser"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 92,
+          "url": "https://www.semanticscholar.org/paper/d3b4ade23da1b10a48431cfc0115608dd55e83d9",
+          "venue": "Automation in Construction"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "bb8e6db73ad7c48656d922b2f77bfc20ce475494",
+          "title": "The formation and evolution of financing fragility: A hidden Markov analysis of thematic investment booms",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2386925696",
+              "name": "Bo-Yan Zou"
+            },
+            {
+              "authorId": "2362219808",
+              "name": "Yue Liu"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 38,
+          "url": "https://www.semanticscholar.org/paper/bb8e6db73ad7c48656d922b2f77bfc20ce475494",
+          "venue": "The North American journal of economics and finance"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "3ae2feb3036ffdec0000ffb9e1ace655f43d1440",
+          "title": "Expectation governance in AI diffusion: Measuring discursive legitimacy friction in AI-employment transitions",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2157186103",
+              "name": "Hana Kim"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 43,
+          "url": "https://www.semanticscholar.org/paper/3ae2feb3036ffdec0000ffb9e1ace655f43d1440",
+          "venue": "Technovation"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "5cc00cb8bfd1c8c6f49e78e40f910d935dc276fc",
+          "title": "The role of trustworthiness, risk, and social influence in acceptance of generative AI before deployment among state transportation agency employees",
+          "year": 2027,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2594820958",
+              "name": "Fatemeh Banani Ardecani"
+            },
+            {
+              "authorId": "98127546",
+              "name": "O. Shoghli"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 64,
+          "url": "https://www.semanticscholar.org/paper/5cc00cb8bfd1c8c6f49e78e40f910d935dc276fc",
+          "venue": "Transportation Research Interdisciplinary Perspectives"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "Early evidence on generative AI documents substantial productivity gains in specific tasks and workplaces, although its effects across the economy remain uncertain (Noy & Zhang, 2023; Brynjolfsson et al., 2025; Acemoglu, 2025).",
+          "Ex - periments show that less experienced or initially less productive workers can achieve larger productivity gains from generative AI than stronger performers, narrowing performance gaps within specific tasks and workplaces (Noy & Zhang, 2023; Brynjolfsson et al., 2025)."
+        ],
+        "citingPaper": {
+          "paperId": "5d537cef3151880a3b66712f2d4f1489b80fbd60",
+          "title": "WHO BENEFITS FROM ARTIFICIAL INTELLIGENCE? UNEQUAL CAPABILITIES, DISTRIBUTIONAL EFFECTS, AND DEVELOPMENT DIVERGENCE ACROSS ADVANCED AND DEVELOPING ECONOMIES",
+          "year": 2026,
+          "abstract": "Abstract Artificial intelligence (AI) is generating substantial productivity gains in selected tasks and workplaces. Its implications for international development, however, depend on the capabilities and institutions that shape how these gains are captured, distributed and translated into technological upgrading. This structured integrative review synthesizes evidence on AI readiness, absorptive capacity, labour market adjustment, functional income distribution, aggregate demand, international trade, digitally tradable services, governance and sectoral adoption in developing economies. It distinguishes technological access from productive capability, occupational exposure from realized displacement, and adoption in specific applications from economy-wide catching-up. Drawing on theories of absorptive capacity, social capability, technological catching-up and cumulative causation, the review develops a testable framework of cumulative AI-driven development divergence, explaining how AI could cumulatively widen development disparities. Initial capability differences may shape value capture, while distributional outcomes influence labour income and demand. Shifts in comparative advantage may affect external earnings, with these outcomes jointly shaping subsequent capability formation. Governance moderates each relationship. The framework remains conditional: declining access costs, worker augmentation, technological diffusion, local adaptation and effective capability building can support convergence. AI diffusion alone therefore neither guarantees convergence nor makes divergence inevitable.",
+          "authors": [
+            {
+              "authorId": "7397923",
+              "name": "Semra Boğa"
+            },
+            {
+              "authorId": "120580381",
+              "name": "Kemal Erkişi"
+            },
+            {
+              "authorId": "2596945664",
+              "name": "Efe Kozan"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 80,
+          "url": "https://www.semanticscholar.org/paper/5d537cef3151880a3b66712f2d4f1489b80fbd60",
+          "venue": ""
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "086818e5d82fbff29820b0122f2ba8f5206d212c",
+          "title": "Fear for the occupation, doubt about the self: AI self-efficacy as a moderator among IT professionals",
+          "year": 2026,
+          "abstract": "\n \n Artificial intelligence (AI) can perform tasks that IT professionals once considered central to their expertise, threatening occupation and identity. Drawing on Job Demands–Resources and Social Cognitive Theory, this study examined how AI-induced occupation insecurity (content, COIS, and global, GOIS, dimensions) relates to AI identity threat (AIT), and whether AI self-efficacy (AISE) is directly linked to AIT and moderates these relationships.\n \n \n \n A cross-sectional survey of 250 purposively sampled IT professionals (Chennai and Bangalore; January–June 2026) used seven-point adaptations of validated scales. Data were analysed with partial least squares structural equation modelling (PLS-SEM; SmartPLS 4.1.2.1), including simple slopes, PLSpredict and a cross-validated predictive ability test (CVPAT). Robustness was examined with a confirmatory factor analysis of the insecurity items, separate-dimension models, a single-construct model and control variables.\n \n \n \n \n The model explained 47.8% of the variance in AIT. COIS was positively associated with AIT (β = 0.429,\n p\n  < 0.001), whereas GOIS was not significant once COIS was controlled (β = 0.104,\n p\n  = 0.232). COIS and GOIS could not be empirically distinguished (heterotrait–monotrait ratio = 1.027; a one-factor model fitted as well as a two-factor model), so this contrast is not interpreted as a difference between them. AISE had a small direct association with AIT that was not robust (β = −0.130,\n p\n  = 0.036; the bias-corrected interval included zero). AISE moderated both COIS (β = −0.237,\n p\n  = 0.005) and GOIS (β = −0.328,\n p\n  < 0.001) effects, and this held in separate-dimension, single-construct and control-variable models. The COIS–AIT association was strongest at low AISE (β = 0.667) and not significant at high AISE (β = 0.192,\n p\n  = 0.098). Predictive power was high (Q\n 2\n predict = 0.448).\n \n \n \n \n Occupation insecurity was positively associated with identity threat, and AI self-efficacy buffered this association, which was strongest among employees with low self-efficacy. Organisations should communicate specifically about how tasks and roles will change, alongside reassurance on job security, and may prioritise confidence-building training for employees with low AISE. Findings are associational and self-reported; longitudinal designs and measures that separate content from global insecurity are needed.\n",
+          "authors": [
+            {
+              "authorId": "2596659530",
+              "name": "N. Archana"
+            },
+            {
+              "authorId": "31046319",
+              "name": "R. S. Mekhala"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 49,
+          "url": "https://www.semanticscholar.org/paper/086818e5d82fbff29820b0122f2ba8f5206d212c",
+          "venue": "Frontiers in Psychology"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "0ae21a06d729d1c981bf06cd210018e08b528f69",
+          "title": "Institutional Bilingual Price Discovery: Large Language Models and Cross‐Linguistic News Tone Analysis in Crude Oil Futures Markets",
+          "year": 2026,
+          "abstract": "\n This study examines whether LLM‐coded English‐ and Chinese‐language oil‐news tone contains information relevant to Shanghai crude oil futures returns and further evaluates this relationship in intraday tests that account for Brent and WTI movements. Using bilingual news, timestamped intraday tests, domain‐lexicon prompting, and ensemble measures, we find that Brent remains the leading external price‐discovery venue, whereas Chinese tone retains contemporaneous information for local SC price adjustment. Domain‐lexicon prompt integration strengthens the pricing relevance of Chinese tone, and ensemble gains are larger where the information environment is more ambiguous. The results highlight the value of context‐sensitive multilingual measurement in benchmark‐linked commodity markets.",
+          "authors": [
+            {
+              "authorId": "2240257282",
+              "name": "Rong-Da Chen"
+            },
+            {
+              "authorId": "2319958956",
+              "name": "Wen-Hao Xiao"
+            },
+            {
+              "authorId": "2036474786",
+              "name": "Sheng-Nan Wang"
+            },
+            {
+              "authorId": "2191375058",
+              "name": "Xin-Yu Zhang"
+            },
+            {
+              "authorId": "2114039411",
+              "name": "Cheng-Lu Jin"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 30,
+          "url": "https://www.semanticscholar.org/paper/0ae21a06d729d1c981bf06cd210018e08b528f69",
+          "venue": "Journal of futures markets"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "02bf36383712ec343884b63ef13571b90d396c2f",
+          "title": "Generative artificial intelligence and firms’ technological space expansion: a knowledge recombination perspective",
+          "year": 2026,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2594987144",
+              "name": "Xiang Cai"
+            },
+            {
+              "authorId": "2367147369",
+              "name": "Le Chen"
+            },
+            {
+              "authorId": "2594856940",
+              "name": "Ru-Xin Luo"
+            },
+            {
+              "authorId": "2595005103",
+              "name": "Shuo Han"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 95,
+          "url": "https://www.semanticscholar.org/paper/02bf36383712ec343884b63ef13571b90d396c2f",
+          "venue": "Economics of Innovation and New Technology"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "0900ea6c726589a30236c6bcc501d874a49214e1",
+          "title": "INTELIGÊNCIA ARTIFICIAL NO AMBIENTE DE TRABALHO: IMPACTOS, DESAFIOS E PERSPECTIVAS PARA O FUTURO",
+          "year": 2026,
+          "abstract": "Este trabalho sintetiza a literatura publicada entre 2015 e 2026 sobre os impactos da inteligência artificial (IA) no ambiente de trabalho, abrangendo os ganhos de produtividade, os riscos de vigilância e privacidade e as exigências de qualificação profissional. Trata-se de uma revisão narrativa de literatura, de natureza qualitativa e caráter analítico-descritivo, com artigos científicos, relatórios de organismos nacionais e internacionais e legislação, sem protocolo de busca definido previamente. O estudo se organiza em três eixos: os benefícios da IA para as organizações, os desafios e impactos de sua adoção e as tendências e competências para o trabalho futuro. Os estudos com resultados medidos apontam ganhos de produtividade em tarefas específicas, mas não permitem generalizar para o conjunto do trabalho nem para o Brasil. Os riscos de vigilância e de privacidade já são tratados por normas em vigor e por projetos de lei, enquanto os neurodireitos têm caráter prospectivo. A cooperação entre humanos e sistemas inteligentes é um caminho possível, ainda a ser testado, e as iniciativas públicas de qualificação foram descritas, mas não avaliadas.",
+          "authors": [
+            {
+              "authorId": "2593436018",
+              "name": "João Victor do Nascimento"
+            },
+            {
+              "authorId": "134137860",
+              "name": "J. H. Borges"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 16,
+          "url": "https://www.semanticscholar.org/paper/0900ea6c726589a30236c6bcc501d874a49214e1",
+          "venue": "RECIMA21 - Revista Científica Multidisciplinar - ISSN 2675-6218"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "Recent research therefore turns to AI-based knowledge systems (AIbKS) to address this loss of knowledge [1], [4], [6].",
+          "Others hold that TK cannot be codified as a set of rules at all [6], or report that employees lack the vocabulary for what they have learned [24]."
+        ],
+        "citingPaper": {
+          "paperId": "c8a5e06eaf35ba75c9abc47b2a4ae9944e4c6bff",
+          "title": "What Should AI-Based Knowledge Systems Actually Capture? Rethinking Michael Polanyi's and Ikujiro Nonaka's&Hirotaka Takeuchi's concept of Tacit Knowledge as a Prerequisite for System Design and Usage",
+          "year": 2026,
+          "abstract": "AI-based knowledge systems and large language models are increasingly expected to elicit, preserve, and transfer the Tacit Knowledge (TK) of experienced employees, for instance to counter knowledge loss in complex socio-technical production environments. Some authors even attribute Tacit Knowledge to AI systems themselves. However, such claims rest on an unresolved conceptual question. What exactly constitutes the concept of TK, and which parts of it can be externalized by AI at all? Research on AI and TK management frequently builds on the SECI model by Nonaka&Takeuchi, which assumes that TK can be converted into explicit knowledge. This assumption contrasts with Polanyis original understanding of TK as a process that resists complete formalization. This paper employs a critical comparison of both explanation approaches as a prerequisite for building and using AI-bKS. On this basis, unresolved theoretical gaps in explaining the concept of TK are derived, and a research agenda for the future design and usage of AI-bKS is outlined.",
+          "authors": [
+            {
+              "authorId": "73392787",
+              "name": "Malte Rolf Teichmann"
+            },
+            {
+              "authorId": "8903092",
+              "name": "N. Gronau"
+            },
+            {
+              "authorId": "2441799674",
+              "name": "Virginie Lettkemann"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 38,
+          "url": "https://www.semanticscholar.org/paper/c8a5e06eaf35ba75c9abc47b2a4ae9944e4c6bff",
+          "venue": ""
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "005e3012cf062f27f981c958642dbd190bc72bad",
+          "title": "Creepy but useful? Behavioral acceptance of AI-generated customer-service replies",
+          "year": 2026,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2089055612",
+              "name": "Nico Ehrhardt"
+            },
+            {
+              "authorId": "2315475",
+              "name": "S. Utz"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 41,
+          "url": "https://www.semanticscholar.org/paper/005e3012cf062f27f981c958642dbd190bc72bad",
+          "venue": "Comput. Hum. Behav. Artif. Humans"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "This is not an argument against GenAI assistance, which can improve performance in bounded work 6, 7 ; the implication is selective delegation.",
+          "…not support a simple displacement story: GenAI assistance can raise productivity and accelerate learning, especially for less experienced workers 6 , while other studies report or anticipate job insecurity, technostress, checker-role shifts, overreliance and uneven effects on well-being, work…"
+        ],
+        "citingPaper": {
+          "paperId": "0687103cd50720139f127c212fe9e8229bb50e28",
+          "title": "From risk lists to answerable decisions: a mechanism–institution–control framework for generative AI in employment and public administration",
+          "year": 2026,
+          "abstract": "Generative artificial intelligence (GenAI) is entering employment and public-administration decisions while governance often remains organised around broad risk lists and generic safeguards. This narrative review offers a mechanism-centred synthesis of 69 scholarly, methodological, legal and institutional sources, asking not only what can go wrong but who exercises authority, which forum can demand reasons, and which control can interrupt the pathway to harm. It identifies eight mechanisms: unequal treatment; epistemic unreliability; opacity and explanation failure; fragmented responsibility and answerability; privacy and surveillance intrusion; security and system-integrity compromise; autonomy, dignity and participation erosion; and capability erosion and displacement. The resulting Mechanism–Institution–Control framework links these mechanisms to distinct accountability orders in employment and public administration and to controls across anticipation, in-use verification, contestation and remedy. Its contribution is to turn responsible artificial intelligence principles into operationalisable, auditable governance claims: human oversight is treated as meaningful only when reviewers have authority, evidence access, competence and time, independence, and a traceable capacity to correct decisions. Direct GenAI evidence is uneven, and the framework is not yet empirically validated. This synthesis is timely because GenAI adoption is outpacing institution-specific evidence on accountability and remedy, with direct implications for workers, applicants, civil servants and citizens.",
+          "authors": [
+            {
+              "authorId": "2458558194",
+              "name": "Sushanta Paul"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 68,
+          "url": "https://www.semanticscholar.org/paper/0687103cd50720139f127c212fe9e8229bb50e28",
+          "venue": "Scientific Reviews"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citingPaper": {
+          "paperId": "06fe1cdf8e06bd4cbc660440d53476b9b58bd71d",
+          "title": "AI Technology Application and Employee Compensation: Evidence from China",
+          "year": 2026,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2431990458",
+              "name": "Tian-Jian Huang"
+            },
+            {
+              "authorId": "2529833481",
+              "name": "Liang Wang"
+            },
+            {
+              "authorId": "2596315454",
+              "name": "Hao-Quan Huang"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 33,
+          "url": "https://www.semanticscholar.org/paper/06fe1cdf8e06bd4cbc660440d53476b9b58bd71d",
+          "venue": "Structural Change and Economic Dynamics"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "Field evidence from customer support similarly found productivity gains, with greater improvements among less experienced workers [224]."
+        ],
+        "citingPaper": {
+          "paperId": "346ea408b91db14d214d14b9a1a6faa842762dd8",
+          "title": "AI-Augmented Cyber-Social Dynamics and Collective Decision-Making: A Survey",
+          "year": 2026,
+          "abstract": "Artificial intelligence (AI) is increasingly participating in cyber-social systems rather than serving only as an external tool for prediction, optimization, or automation. This review develops an integrative framework for understanding how AI enters collective processes as a surrogate, teammate, competitor, delegate, influencer, or autonomous population. We connect theoretical and computational research on AI-augmented agent-based models, large-language-model-driven social simulation, multiagent learning, networked AI-social dynamics, and artificial populations with human-subject evidence on cooperation, strategic interaction, resource allocation, teamwork, and collective intelligence. Across these research traditions, a central finding is that improvements in individual accuracy, productivity, or creativity do not necessarily translate into human–AI synergy or desirable population-level outcomes. Collective effects depend on interaction structure, task allocation, network position, institutional incentives, reliance patterns, and the dependence among human and AI judgments. The participation of AI also creates moral and epistemic risks at the system level, including distributed and misallocated responsibility, manipulation, group-level privacy harms, correlated errors, artificial consensus, and changes to the production and preservation of collective knowledge. We therefore argue that AI should be evaluated not only by standalone capability, but also by its compatibility with collective agency, welfare, fairness, diversity, resilience, and epistemic robustness. The review concludes with a research agenda centered on cross-model validation, mechanisms linking local interaction to collective outcomes, networked and longitudinal experiments, collective-compatible AI design, and distributed governance for hybrid human–AI societies.",
+          "authors": [
+            {
+              "authorId": "2345440600",
+              "name": "Min-Yu Feng"
+            },
+            {
+              "authorId": "2075413521",
+              "name": "Zi-Yan Zeng"
+            },
+            {
+              "authorId": "2170415910",
+              "name": "Qin Li"
+            },
+            {
+              "authorId": "1724342",
+              "name": "A. Szolnoki"
+            },
+            {
+              "authorId": "73774143",
+              "name": "M. Perc"
+            }
+          ],
+          "citationCount": 6,
+          "influentialCitationCount": 0,
+          "referenceCount": 249,
+          "url": "https://www.semanticscholar.org/paper/346ea408b91db14d214d14b9a1a6faa842762dd8",
+          "venue": "IEEE Transactions on Systems, Man & Cybernetics. Systems"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "Similarly, Brynjolfsson et al. (2025), in a study involving 5,172 customer support employees, reported an average productivity improvement of 15% following the introduction of generative AI assistance.",
+          "Similarly, Brynjolfsson et al. (2025), in a study involving 5,172 customer support employees, found that AI assistance increased average worker productivity by 15%."
+        ],
+        "citingPaper": {
+          "paperId": "20f92064d96eabf6aeec7ecf08492efd914a107f",
+          "title": "Artificial Intelligence Integration and Sustainable Human Resource Management: A Systematic Literature Review of Workforce Adaptability, Employee Well-Being, and Organizational Resilience",
+          "year": 2026,
+          "abstract": "This study examined artificial intelligence (AI) integration and sustainable human resource management (SHRM), focusing on workforce adaptability, employee well-being, and organizational resilience. Using a systematic literature review design guided by PRISMA 2020, the study synthesized peer-reviewed empirical research published from 2022 to 2026 across diverse industries and geographical settings. Data extraction, methodological appraisal, descriptive analysis, and thematic synthesis were employed to examine technological applications, workforce outcomes, and governance mechanisms. Individual studies reported productivity improvements of 15%, professional task completion time reductions of 40%, and output quality improvements of 18%. Evidence also identified positive associations between AI-enabled HRM, psychological empowerment, employee engagement, adaptive performance, and workforce resilience. However, technological stress, employment insecurity, privacy concerns, algorithmic bias, and digital inequality emerged as barriers to sustainable implementation. The study concluded that favorable workforce outcomes depended on responsible AI governance, continuous competency development, employee participation, and organizational support rather than technological adoption alone. Organizations are encouraged to institutionalize inclusive workforce development, ethical AI governance, employee well-being initiatives, and human-centered performance evaluation. Methodological heterogeneity and reliance on secondary evidence limited direct comparability and causal inference. The principal contribution was the proposed RAISE-HRM Framework (Responsible Artificial Intelligence for Sustainable Employment and Human Resource Management), which integrated responsible AI governance, AI-enabled sustainable HRM practices, inclusive workforce adaptability, sustainable employee well-being, and enhanced organizational resilience. The framework provides an evidence-informed conceptual foundation for aligning technological innovation with human capital development, ethical responsibility, and long-term institutional sustainability.",
+          "authors": [
+            {
+              "authorId": "2591717632",
+              "name": "Mirnife M. Guro"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 30,
+          "url": "https://www.semanticscholar.org/paper/20f92064d96eabf6aeec7ecf08492efd914a107f",
+          "venue": "International Journal of Sustainable and Integrated Studies"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "Evidence from field studies includes a 14–15% productivity improvement in customer support and substantial improvements in writing and analytical work [12]–[14].",
+          "Reported productivity benefits are concentrated in customer operations, software engineering and other knowledge-intensive work [12], [13], [38], whereas macroeconomic estimates remain more restrained [39]."
+        ],
+        "citingPaper": {
+          "paperId": "0ca5acd5c460ee9990bd20c3611c14997726f8e0",
+          "title": "Generative-AI Transformation of Banks and Financial Institutions: A Generalised Transformation Model and Its Validation on Open Data",
+          "year": 2026,
+          "abstract": "Banks are evaluating GenAI and tool-using agents for customer operations, risk management, software engineering and data services. Existing guidance is largely supplied as reference architectures or strategic recommendations. Fewer approaches specify decisions that can be evaluated with observations. We compare seven transformation strategies and the frameworks used to implement them, then formulate a Generalised Transformation Model (GTM) combining capability maturity, scenario requirements, regulatory risk and investment priorities. Readiness is assessed with open data from 135 countries. The four IMF preparedness pillars show high internal consistency (Cronbach's alpha = 0.95), and readiness is associated with digital financial use (Spearman's rho = 0.87, dropping to 0.48 after controlling for GDP). The weakest-capability gate improves out-of-sample fit under 80% of random weight configurations, although the mean improvement is modest. No corresponding relationship is found for bank cost-to-income ratios. We then evaluate ten GenAI scenarios using 732,123 CFPB bank-product complaints, three illustrative bank profiles and a two-year capability roadmap. Capability-based planning obtains 97-100% of the exact optimal value versus 93-96% for scoring, outranking and demand-based alternatives, but produces less stable rankings. Delivery capacity and readiness thresholds determine first-year feasible value, while value weights affect ranking. A one-level capability assessment error can reduce first-year value by as much as 68%. Ukraine has higher digital-service use than its readiness level predicts, with innovation and integration its lowest-scoring pillar. Further analysis covers financial propositions, evidence checks before decisions, risk-adjusted portfolios, cluster-derived archetypes and topic modelling of 1,145 research abstracts.",
+          "authors": [
+            {
+              "authorId": "2205511695",
+              "name": "Vasyl Yaremovych Lyashkevych"
+            },
+            {
+              "authorId": "2745300",
+              "name": "Oleg Illiashenko"
+            },
+            {
+              "authorId": "123594559",
+              "name": "L. Zomchak"
+            },
+            {
+              "authorId": "2512572031",
+              "name": "Максим Азаров"
+            },
+            {
+              "authorId": "2205500973",
+              "name": "M. Lyashkevych"
+            }
+          ],
+          "citationCount": 0,
+          "influentialCitationCount": 0,
+          "referenceCount": 160,
+          "url": "https://www.semanticscholar.org/paper/0ca5acd5c460ee9990bd20c3611c14997726f8e0",
+          "venue": ""
+        }
+      }
+    ]
+  },
+  "references": {
+    "offset": 0,
+    "data": [
+      {
+        "isInfluential": true,
+        "contexts": [
+          "LLMs are neural network models designed to process sequential data (Bubeck et al., 2023). An LLM is trained by learning to predict the next word in a sequence, given what has come before, using a large corpus of text (such as Wikipedia, digitized books, or portions of the Internet). This knowledge of the statistical co-occurrence of words allows it to generate new text that is grammatically correct and semantically meaningful. Though “large language model” implies human language, the same techniques can be used to produce other forms of sequential data (“text”) such as protein sequences, audio, computer code, or chess moves (Eloundou et al., 2023). Recent progress in generative AI has been driven by four factors: computing scale, earlier innovations in model architecture, the ability to “pre-train” using large amounts of unlabeled data and refinements in training techniques.8 First, the quality of LLMs is strongly dependent on scale: the amount of computing power used for training, the number of model parameters, and dataset size (Kaplan et al., 2020). Firms are increasingly devoting more resources to increasing this scale. The GPT-3 model included 175 billion parameters, was trained on 300 billion tokens, and generated approximately $5 million dollars in computing costs alone; the GPT-4 model, meanwhile, is estimated to include 1.8 trillion parameters, trained on 13 trillion tokens, at a rumored computing-only cost of $ 65 million (Li, 2020; Brown et al., 2020; Patel and Wong, 2023) (8)For a more detailed technical review of progress, see Radford and Narasimhan (2018); Radford et al. (2019); Liu et al.",
+          "LLMs are neural network models designed to process sequential data (Bubeck et al., 2023). An LLM is trained by learning to predict the next word in a sequence, given what has come before, using a large corpus of text (such as Wikipedia, digitized books, or portions of the Internet). This knowledge of the statistical co-occurrence of words allows it to generate new text that is grammatically correct and semantically meaningful. Though “large language model” implies human language, the same techniques can be used to produce other forms of sequential data (“text”) such as protein sequences, audio, computer code, or chess moves (Eloundou et al., 2023). Recent progress in generative AI has been driven by four factors: computing scale, earlier innovations in model architecture, the ability to “pre-train” using large amounts of unlabeled data and refinements in training techniques.8 First, the quality of LLMs is strongly dependent on scale: the amount of computing power used for training, the number of model parameters, and dataset size (Kaplan et al., 2020). Firms are increasingly devoting more resources to increasing this scale. The GPT-3 model included 175 billion parameters, was trained on 300 billion tokens, and generated approximately $5 million dollars in computing costs alone; the GPT-4 model, meanwhile, is estimated to include 1.8 trillion parameters, trained on 13 trillion tokens, at a rumored computing-only cost of $ 65 million (Li, 2020; Brown et al., 2020; Patel and Wong, 2023) (8)For a more detailed technical review of progress, see Radford and Narasimhan (2018); Radford et al. (2019); Liu et al. (2023); Ouyang et al. (2022)."
+        ],
+        "citedPaper": {
+          "paperId": "8dbd57469bb32e6d57f23f5e765bf1c9ac8e080c",
+          "title": "Sparks of Artificial General Intelligence: Early experiments with GPT-4",
+          "year": 2023,
+          "abstract": "Artificial intelligence (AI) researchers have been developing and refining large language models (LLMs) that exhibit remarkable capabilities across a variety of domains and tasks, challenging our understanding of learning and cognition. The latest model developed by OpenAI, GPT-4, was trained using an unprecedented scale of compute and data. In this paper, we report on our investigation of an early version of GPT-4, when it was still in active development by OpenAI. We contend that (this early version of) GPT-4 is part of a new cohort of LLMs (along with ChatGPT and Google's PaLM for example) that exhibit more general intelligence than previous AI models. We discuss the rising capabilities and implications of these models. We demonstrate that, beyond its mastery of language, GPT-4 can solve novel and difficult tasks that span mathematics, coding, vision, medicine, law, psychology and more, without needing any special prompting. Moreover, in all of these tasks, GPT-4's performance is strikingly close to human-level performance, and often vastly surpasses prior models such as ChatGPT. Given the breadth and depth of GPT-4's capabilities, we believe that it could reasonably be viewed as an early (yet still incomplete) version of an artificial general intelligence (AGI) system. In our exploration of GPT-4, we put special emphasis on discovering its limitations, and we discuss the challenges ahead for advancing towards deeper and more comprehensive versions of AGI, including the possible need for pursuing a new paradigm that moves beyond next-word prediction. We conclude with reflections on societal influences of the recent technological leap and future research directions.",
+          "authors": [
+            {
+              "authorId": "121645690",
+              "name": "Sébastien Bubeck"
+            },
+            {
+              "authorId": "143754359",
+              "name": "Varun Chandrasekaran"
+            },
+            {
+              "authorId": "2315830",
+              "name": "Ronen Eldan"
+            },
+            {
+              "authorId": "143614516",
+              "name": "J. Gehrke"
+            },
+            {
+              "authorId": "145479841",
+              "name": "E. Horvitz"
+            },
+            {
+              "authorId": "1783184",
+              "name": "Ece Kamar"
+            },
+            {
+              "authorId": "2111215464",
+              "name": "Peter Lee"
+            },
+            {
+              "authorId": "2109308930",
+              "name": "Yin Lee"
+            },
+            {
+              "authorId": "152244300",
+              "name": "Yuan-Fang Li"
+            },
+            {
+              "authorId": "23451726",
+              "name": "Scott M. Lundberg"
+            },
+            {
+              "authorId": "40900039",
+              "name": "H. Nori"
+            },
+            {
+              "authorId": "2542427",
+              "name": "Hamid Palangi"
+            }
+          ],
+          "citationCount": 4722,
+          "influentialCitationCount": 266,
+          "referenceCount": 0,
+          "url": "https://www.semanticscholar.org/paper/8dbd57469bb32e6d57f23f5e765bf1c9ac8e080c",
+          "venue": "arXiv.org"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "10For instance, GPT-4 has recently been shown to outperform humans in taking the US legal bar exam (Liu et al., 2023; Bubeck et al., 2023; OpenAI, 2023).\npossess complementary skills such as programming, data analysis, and research.",
+          "OpenAI, “GPT-4 Technical Report,” Technical Report, OpenAI March 2023."
+        ],
+        "citedPaper": {
+          "paperId": "163b4d6a79a5b19af88b8585456363340d9efd04",
+          "title": "GPT-4 Technical Report",
+          "year": 2023,
+          "abstract": "We report the development of GPT-4, a large-scale, multimodal model which can accept image and text inputs and produce text outputs. While less capable than humans in many real-world scenarios, GPT-4 exhibits human-level performance on various professional and academic benchmarks, including passing a simulated bar exam with a score around the top 10% of test takers. GPT-4 is a Transformer-based model pre-trained to predict the next token in a document. The post-training alignment process results in improved performance on measures of factuality and adherence to desired behavior. A core component of this project was developing infrastructure and optimization methods that behave predictably across a wide range of scales. This allowed us to accurately predict some aspects of GPT-4's performance based on models trained with no more than 1/1,000th the compute of GPT-4.",
+          "authors": [
+            {
+              "authorId": "51139888",
+              "name": "OpenAI"
+            },
+            {
+              "authorId": "2318703608",
+              "name": "Josh Achiam"
+            },
+            {
+              "authorId": "2318703660",
+              "name": "Steven Adler"
+            },
+            {
+              "authorId": "144517868",
+              "name": "S. Agarwal"
+            },
+            {
+              "authorId": "2274773568",
+              "name": "Lama Ahmad"
+            },
+            {
+              "authorId": "2258629",
+              "name": "Ilge Akkaya"
+            },
+            {
+              "authorId": "2275244794",
+              "name": "Florencia Leoni Aleman"
+            },
+            {
+              "authorId": "2275252021",
+              "name": "Diogo Almeida"
+            },
+            {
+              "authorId": "2275252424",
+              "name": "Janko Altenschmidt"
+            },
+            {
+              "authorId": "2275245579",
+              "name": "Sam Altman"
+            },
+            {
+              "authorId": "2275246437",
+              "name": "Shyamal Anadkat"
+            },
+            {
+              "authorId": "2275139370",
+              "name": "Red Avila"
+            }
+          ],
+          "citationCount": 29200,
+          "influentialCitationCount": 3443,
+          "referenceCount": 0,
+          "url": "https://www.semanticscholar.org/paper/163b4d6a79a5b19af88b8585456363340d9efd04",
+          "venue": ""
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "Finally, general-purpose LLMs can be further “fine-tuned” to generate output that matches the priorities of any specific setting (Ouyang et al., 2022; Liu et al., 2023).",
+          "The AI firm further trains its model using a process similar in spirit to Ouyang et al. (2022) to prioritize agent responses that express empathy, provide appropriate technical documentation, and limit unprofessional language."
+        ],
+        "citedPaper": {
+          "paperId": "d766bffc357127e0dc86dd69561d5aeb520d6f4c",
+          "title": "Training language models to follow instructions with human feedback",
+          "year": 2022,
+          "abstract": "Making language models bigger does not inherently make them better at following a user's intent. For example, large language models can generate outputs that are untruthful, toxic, or simply not helpful to the user. In other words, these models are not aligned with their users. In this paper, we show an avenue for aligning language models with user intent on a wide range of tasks by fine-tuning with human feedback. Starting with a set of labeler-written prompts and prompts submitted through the OpenAI API, we collect a dataset of labeler demonstrations of the desired model behavior, which we use to fine-tune GPT-3 using supervised learning. We then collect a dataset of rankings of model outputs, which we use to further fine-tune this supervised model using reinforcement learning from human feedback. We call the resulting models InstructGPT. In human evaluations on our prompt distribution, outputs from the 1.3B parameter InstructGPT model are preferred to outputs from the 175B GPT-3, despite having 100x fewer parameters. Moreover, InstructGPT models show improvements in truthfulness and reductions in toxic output generation while having minimal performance regressions on public NLP datasets. Even though InstructGPT still makes simple mistakes, our results show that fine-tuning with human feedback is a promising direction for aligning language models with human intent.",
+          "authors": [
+            {
+              "authorId": "31793034",
+              "name": "Long Ouyang"
+            },
+            {
+              "authorId": "49387725",
+              "name": "Jeff Wu"
+            },
+            {
+              "authorId": "2115903168",
+              "name": "Xu Jiang"
+            },
+            {
+              "authorId": "2275252021",
+              "name": "Diogo Almeida"
+            },
+            {
+              "authorId": "2275245962",
+              "name": "Carroll L. Wainwright"
+            },
+            {
+              "authorId": "2051714782",
+              "name": "Pamela Mishkin"
+            },
+            {
+              "authorId": "2262080679",
+              "name": "Chong Zhang"
+            },
+            {
+              "authorId": "144517868",
+              "name": "S. Agarwal"
+            },
+            {
+              "authorId": "2117680841",
+              "name": "Katarina Slama"
+            },
+            {
+              "authorId": "2064770039",
+              "name": "Alex Ray"
+            },
+            {
+              "authorId": "47971768",
+              "name": "John D. Schulman"
+            },
+            {
+              "authorId": "2052366271",
+              "name": "Jacob Hilton"
+            }
+          ],
+          "citationCount": 26822,
+          "influentialCitationCount": 2604,
+          "referenceCount": 83,
+          "url": "https://www.semanticscholar.org/paper/d766bffc357127e0dc86dd69561d5aeb520d6f4c",
+          "venue": "Neural Information Processing Systems"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          ", 2019; de Chaisemartin and D’Haultfœuille, 2020; Sun and Abraham, 2021; Goodman-Bacon, 2021; Callaway and Sant’Anna, 2021; Borusyak et al., 2022). For example, workers may take time to adjust to using the AI system, in which case its impact in the first month may be smaller. Alternatively, the onboarding of later cohorts of agents may be smoother, so that their treatment effects may be larger. We study the dynamics of treatment effects using the interaction weighted (IW) estimator proposed in Sun and Abraham (2021). Sun and Abraham (2021) show that this estimator is consistent assuming parallel trends, no anticipatory behavior, and cohort-specific treatment effects that follow the same dynamic profile.14 In the appendix, we show that both our main differences-in-differences and event study estimates are similar using robust estimators introduced in de Chaisemartin and D’Haultfœuille (2020), Borusyak et al. (2022), Callaway and Sant’Anna (2021), and Sun and Abraham (2021), as well as using traditional two-way fixed effects OLS.",
+          "A rapidly growing literature has shown that two-way fixed effects regressions deliver consistent estimates only with strong assumptions about the homogeneity of treatment effects, and may be biased when treatment effects vary over time or by adoption cohort (Cengiz et al., 2019; de Chaisemartin and D’Haultfœuille, 2020; Sun and Abraham, 2021; Goodman-Bacon, 2021; Callaway and Sant’Anna, 2021; Borusyak et al., 2022)."
+        ],
+        "citedPaper": {
+          "paperId": "1b18ed99b0363bc9ed7b77a2100b235698bfebe2",
+          "title": "Revisiting event study designs: robust and efficient estimation",
+          "year": 2021,
+          "abstract": "We develop a framework for difference-in-differences designs with staggered treatment adoption and heterogeneous causal effects. We show that conventional regression-based estimators fail to provide unbiased estimates of relevant estimands absent strong restrictions on treatment-effect homogeneity. We then derive the efficient estimator addressing this challenge, which takes an intuitive\"imputation\"form when treatment-effect heterogeneity is unrestricted. We characterize the asymptotic behavior of the estimator, propose tools for inference, and develop tests for identifying assumptions. Our method applies with time-varying controls, in triple-difference designs, and with certain non-binary treatments. We show the practical relevance of our results in a simulation study and an application. Studying the consumption response to tax rebates in the United States, we find that the notional marginal propensity to consume is between 8 and 11 percent in the first quarter - about half as large as benchmark estimates used to calibrate macroeconomic models - and predominantly occurs in the first month after the rebate.",
+          "authors": [
+            {
+              "authorId": "75131187",
+              "name": "K. Borusyak"
+            },
+            {
+              "authorId": "73822534",
+              "name": "Xavier Jaravel"
+            },
+            {
+              "authorId": "47281276",
+              "name": "Jann Spiess"
+            }
+          ],
+          "citationCount": 2251,
+          "influentialCitationCount": 167,
+          "referenceCount": 71,
+          "url": "https://www.semanticscholar.org/paper/1b18ed99b0363bc9ed7b77a2100b235698bfebe2",
+          "venue": ""
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "76e9e2ec3de437ffb30d8b7b629f7fe3e61de5c2",
+          "title": "On the Opportunities and Risks of Foundation Models",
+          "year": 2021,
+          "abstract": "AI is undergoing a paradigm shift with the rise of models (e.g., BERT, DALL-E, GPT-3) that are trained on broad data at scale and are adaptable to a wide range of downstream tasks. We call these models foundation models to underscore their critically central yet incomplete character. This report provides a thorough account of the opportunities and risks of foundation models, ranging from their capabilities (e.g., language, vision, robotics, reasoning, human interaction) and technical principles(e.g., model architectures, training procedures, data, systems, security, evaluation, theory) to their applications (e.g., law, healthcare, education) and societal impact (e.g., inequity, misuse, economic and environmental impact, legal and ethical considerations). Though foundation models are based on standard deep learning and transfer learning, their scale results in new emergent capabilities,and their effectiveness across so many tasks incentivizes homogenization. Homogenization provides powerful leverage but demands caution, as the defects of the foundation model are inherited by all the adapted models downstream. Despite the impending widespread deployment of foundation models, we currently lack a clear understanding of how they work, when they fail, and what they are even capable of due to their emergent properties. To tackle these questions, we believe much of the critical research on foundation models will require deep interdisciplinary collaboration commensurate with their fundamentally sociotechnical nature.",
+          "authors": [
+            {
+              "authorId": "150272855",
+              "name": "Rishi Bommasani"
+            },
+            {
+              "authorId": "152951058",
+              "name": "Drew A. Hudson"
+            },
+            {
+              "authorId": "3419364",
+              "name": "E. Adeli"
+            },
+            {
+              "authorId": "2299940266",
+              "name": "R. Altman"
+            },
+            {
+              "authorId": "47038321",
+              "name": "Simran Arora"
+            },
+            {
+              "authorId": "1825243321",
+              "name": "Sydney von Arx"
+            },
+            {
+              "authorId": "145879842",
+              "name": "Michael S. Bernstein"
+            },
+            {
+              "authorId": "1775407",
+              "name": "Jeannette Bohg"
+            },
+            {
+              "authorId": "2691021",
+              "name": "Antoine Bosselut"
+            },
+            {
+              "authorId": "2563117",
+              "name": "Emma Brunskill"
+            },
+            {
+              "authorId": "2841157",
+              "name": "Erik Brynjolfsson"
+            },
+            {
+              "authorId": "8983218",
+              "name": "S. Buch"
+            }
+          ],
+          "citationCount": 8206,
+          "influentialCitationCount": 360,
+          "referenceCount": 2,
+          "url": "https://www.semanticscholar.org/paper/76e9e2ec3de437ffb30d8b7b629f7fe3e61de5c2",
+          "venue": "arXiv.org"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "90abbc2cf38462b954ae1b772fac9532e2ccd8b0",
+          "title": "Language Models are Few-Shot Learners",
+          "year": 2020,
+          "abstract": "Recent work has demonstrated substantial gains on many NLP tasks and benchmarks by pre-training on a large corpus of text followed by fine-tuning on a specific task. While typically task-agnostic in architecture, this method still requires task-specific fine-tuning datasets of thousands or tens of thousands of examples. By contrast, humans can generally perform a new language task from only a few examples or from simple instructions - something which current NLP systems still largely struggle to do. Here we show that scaling up language models greatly improves task-agnostic, few-shot performance, sometimes even reaching competitiveness with prior state-of-the-art fine-tuning approaches. Specifically, we train GPT-3, an autoregressive language model with 175 billion parameters, 10x more than any previous non-sparse language model, and test its performance in the few-shot setting. For all tasks, GPT-3 is applied without any gradient updates or fine-tuning, with tasks and few-shot demonstrations specified purely via text interaction with the model. GPT-3 achieves strong performance on many NLP datasets, including translation, question-answering, and cloze tasks, as well as several tasks that require on-the-fly reasoning or domain adaptation, such as unscrambling words, using a novel word in a sentence, or performing 3-digit arithmetic. At the same time, we also identify some datasets where GPT-3's few-shot learning still struggles, as well as some datasets where GPT-3 faces methodological issues related to training on large web corpora. Finally, we find that GPT-3 can generate samples of news articles which human evaluators have difficulty distinguishing from articles written by humans. We discuss broader societal impacts of this finding and of GPT-3 in general.",
+          "authors": [
+            {
+              "authorId": "31035595",
+              "name": "Tom B. Brown"
+            },
+            {
+              "authorId": "2056658938",
+              "name": "Benjamin Mann"
+            },
+            {
+              "authorId": "2260406867",
+              "name": "N. Ryder"
+            },
+            {
+              "authorId": "2065894334",
+              "name": "Melanie Subbiah"
+            },
+            {
+              "authorId": "2053807409",
+              "name": "Jared Kaplan"
+            },
+            {
+              "authorId": "6515819",
+              "name": "Prafulla Dhariwal"
+            },
+            {
+              "authorId": "2072676",
+              "name": "Arvind Neelakantan"
+            },
+            {
+              "authorId": "67311962",
+              "name": "Pranav Shyam"
+            },
+            {
+              "authorId": "144864359",
+              "name": "G. Sastry"
+            },
+            {
+              "authorId": "119609682",
+              "name": "Amanda Askell"
+            },
+            {
+              "authorId": "144517868",
+              "name": "S. Agarwal"
+            },
+            {
+              "authorId": "1404060687",
+              "name": "A. Herbert-Voss"
+            }
+          ],
+          "citationCount": 68345,
+          "influentialCitationCount": 5747,
+          "referenceCount": 146,
+          "url": "https://www.semanticscholar.org/paper/90abbc2cf38462b954ae1b772fac9532e2ccd8b0",
+          "venue": "Neural Information Processing Systems"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "e6c561d02500b2596a230b341a8eb8b921ca5bf2",
+          "title": "Scaling Laws for Neural Language Models",
+          "year": 2020,
+          "abstract": "We study empirical scaling laws for language model performance on the cross-entropy loss. The loss scales as a power-law with model size, dataset size, and the amount of compute used for training, with some trends spanning more than seven orders of magnitude. Other architectural details such as network width or depth have minimal effects within a wide range. Simple equations govern the dependence of overfitting on model/dataset size and the dependence of training speed on model size. These relationships allow us to determine the optimal allocation of a fixed compute budget. Larger models are significantly more sample-efficient, such that optimally compute-efficient training involves training very large models on a relatively modest amount of data and stopping significantly before convergence.",
+          "authors": [
+            {
+              "authorId": "2053807409",
+              "name": "Jared Kaplan"
+            },
+            {
+              "authorId": "52238703",
+              "name": "Sam McCandlish"
+            },
+            {
+              "authorId": "103143311",
+              "name": "T. Henighan"
+            },
+            {
+              "authorId": "31035595",
+              "name": "Tom B. Brown"
+            },
+            {
+              "authorId": "1490681878",
+              "name": "Benjamin Chess"
+            },
+            {
+              "authorId": "48422824",
+              "name": "R. Child"
+            },
+            {
+              "authorId": "145565184",
+              "name": "Scott Gray"
+            },
+            {
+              "authorId": "38909097",
+              "name": "A. Radford"
+            },
+            {
+              "authorId": "49387725",
+              "name": "Jeff Wu"
+            },
+            {
+              "authorId": "2698777",
+              "name": "D. Amodei"
+            }
+          ],
+          "citationCount": 10001,
+          "influentialCitationCount": 679,
+          "referenceCount": 59,
+          "url": "https://www.semanticscholar.org/paper/e6c561d02500b2596a230b341a8eb8b921ca5bf2",
+          "venue": "arXiv.org"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "be9aa6c68d4df56a55444b15a83ff1e62c869bb5",
+          "title": "Robots and Jobs: Evidence from US Labor Markets",
+          "year": 2019,
+          "abstract": "We study the effects of industrial robots on US labor markets. We show theoretically that robots may reduce employment and wages and that their local impacts can be estimated using variation in exposure to robots—defined from industry-level advances in robotics and local industry employment. We estimate robust negative effects of robots on employment and wages across commuting zones. We also show that areas most exposed to robots after 1990 do not exhibit any differential trends before then, and robots’ impact is distinct from other capital and technologies. One more robot per thousand workers reduces the employment-to-population ratio by 0.2 percentage points and wages by 0.42%.",
+          "authors": [
+            {
+              "authorId": "119530058",
+              "name": "Daron Acemoglu"
+            },
+            {
+              "authorId": "2133941",
+              "name": "P. Restrepo"
+            }
+          ],
+          "citationCount": 4452,
+          "influentialCitationCount": 410,
+          "referenceCount": 70,
+          "url": "https://www.semanticscholar.org/paper/be9aa6c68d4df56a55444b15a83ff1e62c869bb5",
+          "venue": "Journal of Political Economy"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          ", 2014; Garicano and Rossi-Hansberg, 2015; Acemoglu and Restrepo, 2020; Felten et al., 2023). Many of these studies, particularly those focused on information technologies, find evidence that IT complements higher-skill workers (Akerman et al., 2015; Taniguchi and Yamada, 2022). Bartel et al. (2007) shows that firms that adopt IT tend to use more skilled labor and increase skill requirements for their workers. Acemoglu and Restrepo (2020) study the diffusion of robots and find that the negative employment effects of robots are most pronounced for workers in blue collar occupations and those with less than a college education. There have been substantially fewer studies involving AI-based technologies, generative or not. Acemoglu et al. (2022); Zolas et al.",
+          ", 2014; Garicano and Rossi-Hansberg, 2015; Acemoglu and Restrepo, 2020; Felten et al., 2023). Many of these studies, particularly those focused on information technologies, find evidence that IT complements higher-skill workers (Akerman et al., 2015; Taniguchi and Yamada, 2022). Bartel et al. (2007) shows that firms that adopt IT tend to use more skilled labor and increase skill requirements for their workers."
+        ],
+        "citedPaper": {
+          "paperId": "ea3f3f41f23b512a38d4245a175b81e85ce7bca6",
+          "title": "Low-Skill and High-Skill Automation",
+          "year": 2018,
+          "abstract": "We present a task-based model in which high- and low-skill workers compete against machines in the production of tasks. Low-skill (high-skill) automation corresponds to tasks performed by low-skill (high-skill) labor being taken over by capital. Automation displaces the type of labor it directly affects, depressing its wage. Through ripple effects, automation also affects the real wage of other workers. Counteracting these forces, automation creates a positive productivity effect, pushing up the price of all factors. Because capital adjusts to keep the interest rate constant, the productivity effect dominates in the long run. Finally, low-skill (high-skill) automation increases (reduces) wage inequality.",
+          "authors": [
+            {
+              "authorId": "119530058",
+              "name": "Daron Acemoglu"
+            },
+            {
+              "authorId": "2133941",
+              "name": "P. Restrepo"
+            }
+          ],
+          "citationCount": 326,
+          "influentialCitationCount": 31,
+          "referenceCount": 33,
+          "url": "https://www.semanticscholar.org/paper/ea3f3f41f23b512a38d4245a175b81e85ce7bca6",
+          "venue": "Journal of Human Capital"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "…produce these same patterns and magnitudes for the log of RPH.\nAppendix Table A.1 finds similar results using alternative difference-in-difference estimators in-\ntroduced in Callaway and Sant’Anna (2021), Borusyak et al. (2022), de Chaisemartin and D’Haultfœuille (2020), and Sun and Abraham (2021).",
+          "…both our main differences-in-differences and event study estimates are similar using robust estimators introduced in de Chaisemartin and D’Haultfœuille (2020), Borusyak et al. (2022), Callaway and Sant’Anna (2021), and Sun and Abraham (2021), as well as using traditional two-way fixed effects OLS."
+        ],
+        "citedPaper": {
+          "paperId": "c7ca83353b0269fc7d04fa06a28c7f323217758e",
+          "title": "Difference-in-Differences with multiple time periods",
+          "year": 2018,
+          "abstract": "Difference-in-Differences (DID) is one of the most important and popular designs for evaluating causal effects of policy changes. In its standard format, there are two time periods and two groups: in the first period no one is treated, and in the second period a \"treatment group\" becomes treated, whereas a \"control group\" remains untreated. However, many em- pirical applications of the DID design have more than two periods and variation in treatment timing. In this article, we consider identification and estimation of treatment effect parameters using DID with (i) multiple time periods, (ii) variation in treatment timing, and (iii) when the \"parallel trends assumption\" holds potentially only after conditioning on observed covariates. We propose a simple two-step estimation strategy, establish the asymptotic prop- erties of the proposed estimators, and prove the validity of a computationally convenient bootstrap procedure. Furthermore we propose a semiparametric data-driven testing procedure to assess the credibility of the DID design in our context. Finally, we analyze the effect of the minimum wage on teen employment from 2001-2007. By using our proposed methods we confront the challenges related to variation in the timing of the state-level minimum wage policy changes. Open-source software is available for implementing the proposed methods.",
+          "authors": [
+            {
+              "authorId": "80108366",
+              "name": "Brantly Callaway"
+            },
+            {
+              "authorId": "1403713215",
+              "name": "Pedro H. C. Sant'Anna"
+            }
+          ],
+          "citationCount": 7921,
+          "influentialCitationCount": 534,
+          "referenceCount": 135,
+          "url": "https://www.semanticscholar.org/paper/c7ca83353b0269fc7d04fa06a28c7f323217758e",
+          "venue": "Journal of Econometrics"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+          "title": "Attention is All you Need",
+          "year": 2017,
+          "abstract": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles by over 2 BLEU. On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature. We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data.",
+          "authors": [
+            {
+              "authorId": "40348417",
+              "name": "Ashish Vaswani"
+            },
+            {
+              "authorId": "1846258",
+              "name": "Noam Shazeer"
+            },
+            {
+              "authorId": "3877127",
+              "name": "N. Parmar"
+            },
+            {
+              "authorId": "39328010",
+              "name": "J. Uszkoreit"
+            },
+            {
+              "authorId": "145024664",
+              "name": "L. Jones"
+            },
+            {
+              "authorId": "19177000",
+              "name": "Aidan N. Gomez"
+            },
+            {
+              "authorId": "40527594",
+              "name": "L. Kaiser"
+            },
+            {
+              "authorId": "3443442",
+              "name": "I. Polosukhin"
+            }
+          ],
+          "citationCount": 209070,
+          "influentialCitationCount": 21906,
+          "referenceCount": 41,
+          "url": "https://www.semanticscholar.org/paper/204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+          "venue": "Neural Information Processing Systems"
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "Together, this approach enables models to capture long-range semantic relationships within an input text, even when that text is broken up into smaller segments and processed in parallel (Vaswani et al., 2017; Bahdanau et al., 2015)."
+        ],
+        "citedPaper": {
+          "paperId": "fa72afa9b2cbc8f0d7b05d52548906610ffbb9c5",
+          "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+          "year": 2014,
+          "abstract": "Neural machine translation is a recently proposed approach to machine translation. Unlike the traditional statistical machine translation, the neural machine translation aims at building a single neural network that can be jointly tuned to maximize the translation performance. The models proposed recently for neural machine translation often belong to a family of encoder-decoders and consists of an encoder that encodes a source sentence into a fixed-length vector from which a decoder generates a translation. In this paper, we conjecture that the use of a fixed-length vector is a bottleneck in improving the performance of this basic encoder-decoder architecture, and propose to extend this by allowing a model to automatically (soft-)search for parts of a source sentence that are relevant to predicting a target word, without having to form these parts as a hard segment explicitly. With this new approach, we achieve a translation performance comparable to the existing state-of-the-art phrase-based system on the task of English-to-French translation. Furthermore, qualitative analysis reveals that the (soft-)alignments found by the model agree well with our intuition.",
+          "authors": [
+            {
+              "authorId": "3335364",
+              "name": "D. Bahdanau"
+            },
+            {
+              "authorId": "1979489",
+              "name": "Kyunghyun Cho"
+            },
+            {
+              "authorId": "1751762",
+              "name": "Yoshua Bengio"
+            }
+          ],
+          "citationCount": 31168,
+          "influentialCitationCount": 2674,
+          "referenceCount": 33,
+          "url": "https://www.semanticscholar.org/paper/fa72afa9b2cbc8f0d7b05d52548906610ffbb9c5",
+          "venue": "International Conference on Learning Representations"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "…as writing emails, analyzing data, or creating presentations—rely on tacit knowledge, they have so far defied automation (Polanyi, 1966; Autor, 2014).4\nMachine learning (ML) algorithms work differently from traditional computer programs: instead of requiring explicit instructions to…",
+          "…no instructions exist—including tasks requiring tacit knowledge that could previously only be gained through lived experience (Polanyi, 1966; Autor, 2014; Brynjolfsson and Mitchell, 2017).5\nIn addition, ML systems are often trained on data from human workers, who naturally differ in their…"
+        ],
+        "citedPaper": {
+          "paperId": "6e7e9b485ed386c74eaa04209e2ef02199940797",
+          "title": "Polanyi's Paradox and the Shape of Employment Growth",
+          "year": 2014,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "6703140",
+              "name": "D. Autor"
+            }
+          ],
+          "citationCount": 329,
+          "influentialCitationCount": 36,
+          "referenceCount": 69,
+          "url": "https://www.semanticscholar.org/paper/6e7e9b485ed386c74eaa04209e2ef02199940797",
+          "venue": ""
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "6d0219d786dd94b134a1ea2c49b4c60448b1280a",
+          "title": "Skills, Tasks and Technologies: Implications for Employment and Earnings. NBER Working Paper No. 16082.",
+          "year": 2010,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "119530058",
+              "name": "Daron Acemoglu"
+            },
+            {
+              "authorId": "6703140",
+              "name": "D. Autor"
+            }
+          ],
+          "citationCount": 4717,
+          "influentialCitationCount": 670,
+          "referenceCount": 179,
+          "url": "https://www.semanticscholar.org/paper/6d0219d786dd94b134a1ea2c49b4c60448b1280a",
+          "venue": ""
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [
+          "Together, these changes have contributed to increasing wage inequality in the United States and have been linked to a variety of organizational changes (Katz and Murphy, 1992; Autor et al., 2003; Michaels et al., 2014; Bresnahan et al., 2002; Baker and Hubbard, 2003; OECD, 2023)."
+        ],
+        "citedPaper": {
+          "paperId": "6348ba278ae58402c473ca517bbe5c081fc48534",
+          "title": "The Skill Content of Recent Technological Change: An Empirical Exploration",
+          "year": 2003,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "6703140",
+              "name": "D. Autor"
+            },
+            {
+              "authorId": "33465578",
+              "name": "F. Levy"
+            },
+            {
+              "authorId": "4120410",
+              "name": "R. Murnane"
+            }
+          ],
+          "citationCount": 5871,
+          "influentialCitationCount": 562,
+          "referenceCount": 94,
+          "url": "https://www.semanticscholar.org/paper/6348ba278ae58402c473ca517bbe5c081fc48534",
+          "venue": ""
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "65718ff7bd220ab56c402485b9ae0d082b216480",
+          "title": "The Managed Heart: Commercialization of Human Feeling.",
+          "year": 1985,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2259935670",
+              "name": "Julie V. Brown"
+            },
+            {
+              "authorId": "65887305",
+              "name": "A. Hochschild"
+            }
+          ],
+          "citationCount": 11032,
+          "influentialCitationCount": 1214,
+          "referenceCount": 0,
+          "url": "https://www.semanticscholar.org/paper/65718ff7bd220ab56c402485b9ae0d082b216480",
+          "venue": ""
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "Finally, general-purpose LLMs can be further “fine-tuned” to generate output that matches the priorities of any specific setting (Ouyang et al., 2022; Liu et al., 2023).",
+          "6 Finally, general-purpose LLMs can be further “fine-tuned” to generate output that matches the priorities of any specific setting (Ouyang et al., 2022; Liu et al., 2023)."
+        ],
+        "citedPaper": {
+          "paperId": "6c5a1079d9705c0ee022cef77207daa20ce2cde5",
+          "title": "Summary of ChatGPT/GPT-4 Research and Perspective Towards the Future of Large Language Models",
+          "year": 2023,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "2116426849",
+              "name": "Yi-Heng Liu"
+            },
+            {
+              "authorId": "2184719751",
+              "name": "Tianle Han"
+            },
+            {
+              "authorId": "143791100",
+              "name": "Si-Yuan Ma"
+            },
+            {
+              "authorId": "2257311395",
+              "name": "Jiayue Zhang"
+            },
+            {
+              "authorId": "2303908151",
+              "name": "Yuanyuan Yang"
+            },
+            {
+              "authorId": "2257433902",
+              "name": "Jia-Ming Tian"
+            },
+            {
+              "authorId": "2155082967",
+              "name": "Haoyang He"
+            },
+            {
+              "authorId": "2141520266",
+              "name": "An-Tong Li"
+            },
+            {
+              "authorId": "2165762495",
+              "name": "Mengshen He"
+            },
+            {
+              "authorId": "2145977326",
+              "name": "Zheng Liu"
+            },
+            {
+              "authorId": "47039788",
+              "name": "Zihao Wu"
+            },
+            {
+              "authorId": "2181182",
+              "name": "Da-Jiang Zhu"
+            }
+          ],
+          "citationCount": 275,
+          "influentialCitationCount": 16,
+          "referenceCount": 107,
+          "url": "https://www.semanticscholar.org/paper/6c5a1079d9705c0ee022cef77207daa20ce2cde5",
+          "venue": "arXiv.org"
+        }
+      },
+      {
+        "isInfluential": true,
+        "contexts": [
+          "The White House, “The Impact of Artificial Intelligence on the Future of Workforces in the European Union and the United States of America,” Technical Report, The White House December 2022.",
+          "…analysis, etc.— are currently performed by workers who have either been insulated or benefited from prior waves of technology adoption, the expansion of generative AI has the potential to shift the relationship between technology, labor productivity, and inequality (The White House, 2022)."
+        ],
+        "citedPaper": {
+          "paperId": "1b7d8194cda66d77aa3aad34eb44ee2c44d7bfac",
+          "title": "THE IMPACT OF ARTIFICIAL INTELLIGENCE ON THE FUTURE OF WORKFORCES IN THE EUROPEAN UNION AND THE UNITED STATES OF AMERICA",
+          "year": 2022,
+          "abstract": null,
+          "authors": [],
+          "citationCount": 25,
+          "influentialCitationCount": 4,
+          "referenceCount": 86,
+          "url": "https://www.semanticscholar.org/paper/1b7d8194cda66d77aa3aad34eb44ee2c44d7bfac",
+          "venue": ""
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "9405cc0d6169988371b2755e573cc28650d14dfe",
+          "title": "Language Models are Unsupervised Multitask Learners",
+          "year": 2019,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "38909097",
+              "name": "A. Radford"
+            },
+            {
+              "authorId": "49387725",
+              "name": "Jeff Wu"
+            },
+            {
+              "authorId": "48422824",
+              "name": "R. Child"
+            },
+            {
+              "authorId": "150970919",
+              "name": "D. Luan"
+            },
+            {
+              "authorId": "2698777",
+              "name": "D. Amodei"
+            },
+            {
+              "authorId": "1701686",
+              "name": "I. Sutskever"
+            }
+          ],
+          "citationCount": 32059,
+          "influentialCitationCount": 4319,
+          "referenceCount": 75,
+          "url": "https://www.semanticscholar.org/paper/9405cc0d6169988371b2755e573cc28650d14dfe",
+          "venue": ""
+        }
+      },
+      {
+        "isInfluential": false,
+        "contexts": [],
+        "citedPaper": {
+          "paperId": "cd18800a0fe0b668a1cc19f2ec95b5003d0a5035",
+          "title": "Improving Language Understanding by Generative Pre-Training",
+          "year": 2018,
+          "abstract": null,
+          "authors": [
+            {
+              "authorId": "38909097",
+              "name": "A. Radford"
+            },
+            {
+              "authorId": "144958935",
+              "name": "Karthik Narasimhan"
+            }
+          ],
+          "citationCount": 15995,
+          "influentialCitationCount": 1431,
+          "referenceCount": 73,
+          "url": "https://www.semanticscholar.org/paper/cd18800a0fe0b668a1cc19f2ec95b5003d0a5035",
+          "venue": ""
+        }
+      }
+    ]
+  },
+  "expansions": {
+    "0ca5acd5c460ee9990bd20c3611c14997726f8e0": {
+      "citations": {
+        "offset": 0,
+        "data": []
+      },
+      "references": {
+        "offset": 0,
+        "data": [
+          {
+            "isInfluential": true,
+            "contexts": [
+              "The error probability was 0.05 for a verified capability and 0.40 for an unverified capability, representing the assumed difference between documented and self-reported assessments [118], [128].",
+              "We therefore add an evidence check before releasing recommendations, drawing on evidence-aware financial decision support [25], [26], [127] and assessment of critical systems [128]."
+            ],
+            "citedPaper": {
+              "paperId": "566810ff29d362b4bb0ca5f285ef45489499fe0d",
+              "title": "Towards Evidence-Based Cybersecurity Assessment of Programmable Systems to Ensure the Protection of Critical IT Infrastructure",
+              "year": 2023,
+              "abstract": "The paper is devoted to developing scientific principles, methods, means, and information technology of model-oriented verification and evidence-based assessment using functional safety and cybersecurity cases for programmable systems of critical applications (PSCA). In particular, information and control systems important for the safety of nuclear power plants (NPPs), aerospace systems, railway domains, etc., developed using Field Programmable Gate Arrays (FPGAs) and hardware platforms are reviewed. The goal is to ensure the guaranteed completeness and reliability of its functional safety and cybersecurity assessment by developing and implementing a set of formal and semi-formal methods and tools that consider defects of different nature – physical, design, trojans, and vulnerabilities that can be attacked and lead to a fatal system failure, which results in damaging the critical IT infrastructure. The methods shown are based on integrating algebraic, tabular, graph models, and case assessment methodology. The methods are implemented as appropriate technologies for evidence-based verification and evaluation of PSCA. For formal methods, a prototype of a translator of Very High-Speed Integrated Circuits Hardware Description Language (VHDL) code is developed into an algebra of behaviors. It provides evidence-based verification and a framework and tools to design reports on assessing the cybersecurity and functional safety of programmable systems.",
+              "authors": [
+                {
+                  "authorId": "2745300",
+                  "name": "Oleg Illiashenko"
+                },
+                {
+                  "authorId": "2242427686",
+                  "name": "V. Kharchenko"
+                },
+                {
+                  "authorId": "3091139",
+                  "name": "O. Odarushchenko"
+                }
+              ],
+              "citationCount": 3,
+              "influentialCitationCount": 0,
+              "referenceCount": 28,
+              "url": "https://www.semanticscholar.org/paper/566810ff29d362b4bb0ca5f285ef45489499fe0d",
+              "venue": "International Conference on Intelligent Data Acquisition and Advanced Computing Systems: Technology and Applications"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "Quality scores require independent expert sampling because automated LLM judges may disagree or drift [110], [111]; failure-aware trace triage can concentrate review effort on suspect outputs [112]."
+            ],
+            "citedPaper": {
+              "paperId": "a0a79dad89857a96f8f71b14238e5237cbfc4787",
+              "title": "Judging LLM-as-a-judge with MT-Bench and Chatbot Arena",
+              "year": 2023,
+              "abstract": "Evaluating large language model (LLM) based chat assistants is challenging due to their broad capabilities and the inadequacy of existing benchmarks in measuring human preferences. To address this, we explore using strong LLMs as judges to evaluate these models on more open-ended questions. We examine the usage and limitations of LLM-as-a-judge, including position, verbosity, and self-enhancement biases, as well as limited reasoning ability, and propose solutions to mitigate some of them. We then verify the agreement between LLM judges and human preferences by introducing two benchmarks: MT-bench, a multi-turn question set; and Chatbot Arena, a crowdsourced battle platform. Our results reveal that strong LLM judges like GPT-4 can match both controlled and crowdsourced human preferences well, achieving over 80% agreement, the same level of agreement between humans. Hence, LLM-as-a-judge is a scalable and explainable way to approximate human preferences, which are otherwise very expensive to obtain. Additionally, we show our benchmark and traditional benchmarks complement each other by evaluating several variants of LLaMA and Vicuna. The MT-bench questions, 3K expert votes, and 30K conversations with human preferences are publicly available at https://github.com/lm-sys/FastChat/tree/main/fastchat/llm_judge.",
+              "authors": [
+                {
+                  "authorId": "2149970173",
+                  "name": "Lian-Min Zheng"
+                },
+                {
+                  "authorId": "2537924",
+                  "name": "Wei-Lin Chiang"
+                },
+                {
+                  "authorId": "2209360681",
+                  "name": "Ying Sheng"
+                },
+                {
+                  "authorId": "92721493",
+                  "name": "Si-Yuan Zhuang"
+                },
+                {
+                  "authorId": "1390573666",
+                  "name": "Zhanghao Wu"
+                },
+                {
+                  "authorId": "2152482391",
+                  "name": "Yong-Hao Zhuang"
+                },
+                {
+                  "authorId": "143872641",
+                  "name": "Zi Lin"
+                },
+                {
+                  "authorId": "2141335450",
+                  "name": "Zhuo-Han Li"
+                },
+                {
+                  "authorId": "2265517766",
+                  "name": "Da-Cheng Li"
+                },
+                {
+                  "authorId": "143977260",
+                  "name": "E. Xing"
+                },
+                {
+                  "authorId": "145140331",
+                  "name": "Haotong Zhang"
+                },
+                {
+                  "authorId": "49988044",
+                  "name": "Joseph E. Gonzalez"
+                }
+              ],
+              "citationCount": 14267,
+              "influentialCitationCount": 1625,
+              "referenceCount": 59,
+              "url": "https://www.semanticscholar.org/paper/a0a79dad89857a96f8f71b14238e5237cbfc4787",
+              "venue": "Neural Information Processing Systems"
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "Evidence from field studies includes a 14–15% productivity improvement in customer support and substantial improvements in writing and analytical work [12]–[14].",
+              "Reported productivity benefits are concentrated in customer operations, software engineering and other knowledge-intensive work [12], [13], [38], whereas macroeconomic estimates remain more restrained [39]."
+            ],
+            "citedPaper": {
+              "paperId": "5a23a489bb9e742edacc8b8e778b06e1594365d3",
+              "title": "Generative AI at Work",
+              "year": 2023,
+              "abstract": "\n We study the staggered introduction of a generative AI–based conversational assistant using data from 5,172 customer-support agents. Access to AI assistance increases worker productivity, as measured by issues resolved per hour, by 15% on average, with substantial heterogeneity across workers. The effects vary significantly across different agents. Less experienced and lower-skilled workers improve both the speed and quality of their output, while the most experienced and highest-skilled workers see small gains in speed and small declines in quality. We also find evidence that AI assistance facilitates worker learning and improves English fluency, particularly among international agents. While AI systems improve with more training data, we find that the gains from AI adoption are largest for moderately rare problems, where human agents have less baseline experience but the system still has adequate training data. Finally, we provide evidence that AI assistance improves the experience of work along several dimensions: customers are more polite and less likely to ask to speak to a manager.",
+              "authors": [
+                {
+                  "authorId": "2841157",
+                  "name": "Erik Brynjolfsson"
+                },
+                {
+                  "authorId": "2215241660",
+                  "name": "Danielle Li"
+                },
+                {
+                  "authorId": "144687532",
+                  "name": "Lindsey Raymond"
+                }
+              ],
+              "citationCount": 2251,
+              "influentialCitationCount": 90,
+              "referenceCount": 97,
+              "url": "https://www.semanticscholar.org/paper/5a23a489bb9e742edacc8b8e778b06e1594365d3",
+              "venue": "Social Science Research Network"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [],
+            "citedPaper": {
+              "paperId": "163b4d6a79a5b19af88b8585456363340d9efd04",
+              "title": "GPT-4 Technical Report",
+              "year": 2023,
+              "abstract": "We report the development of GPT-4, a large-scale, multimodal model which can accept image and text inputs and produce text outputs. While less capable than humans in many real-world scenarios, GPT-4 exhibits human-level performance on various professional and academic benchmarks, including passing a simulated bar exam with a score around the top 10% of test takers. GPT-4 is a Transformer-based model pre-trained to predict the next token in a document. The post-training alignment process results in improved performance on measures of factuality and adherence to desired behavior. A core component of this project was developing infrastructure and optimization methods that behave predictably across a wide range of scales. This allowed us to accurately predict some aspects of GPT-4's performance based on models trained with no more than 1/1,000th the compute of GPT-4.",
+              "authors": [
+                {
+                  "authorId": "51139888",
+                  "name": "OpenAI"
+                },
+                {
+                  "authorId": "2318703608",
+                  "name": "Josh Achiam"
+                },
+                {
+                  "authorId": "2318703660",
+                  "name": "Steven Adler"
+                },
+                {
+                  "authorId": "144517868",
+                  "name": "S. Agarwal"
+                },
+                {
+                  "authorId": "2274773568",
+                  "name": "Lama Ahmad"
+                },
+                {
+                  "authorId": "2258629",
+                  "name": "Ilge Akkaya"
+                },
+                {
+                  "authorId": "2275244794",
+                  "name": "Florencia Leoni Aleman"
+                },
+                {
+                  "authorId": "2275252021",
+                  "name": "Diogo Almeida"
+                },
+                {
+                  "authorId": "2275252424",
+                  "name": "Janko Altenschmidt"
+                },
+                {
+                  "authorId": "2275245579",
+                  "name": "Sam Altman"
+                },
+                {
+                  "authorId": "2275246437",
+                  "name": "Shyamal Anadkat"
+                },
+                {
+                  "authorId": "2275139370",
+                  "name": "Red Avila"
+                }
+              ],
+              "citationCount": 29200,
+              "influentialCitationCount": 3443,
+              "referenceCount": 0,
+              "url": "https://www.semanticscholar.org/paper/163b4d6a79a5b19af88b8585456363340d9efd04",
+              "venue": ""
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "The error probability was 0.05 for a verified capability and 0.40 for an unverified capability, representing the assumed difference between documented and self-reported assessments [118], [128].",
+              "Evidence coverage and REVIEW rates follow evidence-aware decision support [25] and selective classification [116], while AI-quality models provide a basis for organising output measures [117], [118]."
+            ],
+            "citedPaper": {
+              "paperId": "da37cbf0010f993329c28f266378b16f7e64aab3",
+              "title": "Quality Models for Artificial Intelligence Systems: Characteristic-Based Approach, Development and Application",
+              "year": 2022,
+              "abstract": "The factors complicating the specification of requirements for artificial intelligence systems (AIS) and their verification for the AIS creation and modernization are analyzed. The harmonization of definitions and building of a hierarchy of AIS characteristics for regulation of the development of techniques and tools for standardization, as well as evaluation and provision of requirements during the creation and implementation of AIS, is extremely important. The study aims to develop and demonstrate the use of quality models for artificial intelligence (AI), AI platform (AIP), and AIS based on the definition and ordering of characteristics. The principles of AI quality model development and its sequence are substantiated. Approaches to formulating definitions of AIS characteristics, methods of representation of dependencies, and hierarchies of characteristics are given. The definitions and harmonization options of hierarchical relations between 46 characteristics of AI and AIP are suggested. The quality models of AI, AIP, and AIS presented in analytical, tabular, and graph forms, are described. The so-called basic models with reduced sets of the most important characteristics are presented. Examples of AIS quality models for UAV video navigation systems and decision support systems for diagnosing diseases are described.",
+              "authors": [
+                {
+                  "authorId": "34969027",
+                  "name": "V. Kharchenko"
+                },
+                {
+                  "authorId": "3419820",
+                  "name": "H. Fesenko"
+                },
+                {
+                  "authorId": "2745300",
+                  "name": "Oleg Illiashenko"
+                }
+              ],
+              "citationCount": 35,
+              "influentialCitationCount": 2,
+              "referenceCount": 84,
+              "url": "https://www.semanticscholar.org/paper/da37cbf0010f993329c28f266378b16f7e64aab3",
+              "venue": "Italian National Conference on Sensors"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "Economic and financial text analysis is an established field [155], [156], spanning dictionaries and topic models [157]–[159] as well as domain language models [160], [161]."
+            ],
+            "citedPaper": {
+              "paperId": "5493aefc07e331045be76003ea516aef57f76cb9",
+              "title": "BERTopic: Neural topic modeling with a class-based TF-IDF procedure",
+              "year": 2022,
+              "abstract": "Topic models can be useful tools to discover latent topics in collections of documents. Recent studies have shown the feasibility of approach topic modeling as a clustering task. We present BERTopic, a topic model that extends this process by extracting coherent topic representation through the development of a class-based variation of TF-IDF. More specifically, BERTopic generates document embedding with pre-trained transformer-based language models, clusters these embeddings, and finally, generates topic representations with the class-based TF-IDF procedure. BERTopic generates coherent topics and remains competitive across a variety of benchmarks involving classical models and those that follow the more recent clustering approach of topic modeling.",
+              "authors": [
+                {
+                  "authorId": "2568763376",
+                  "name": "Maarten Grootendorst"
+                }
+              ],
+              "citationCount": 3619,
+              "influentialCitationCount": 564,
+              "referenceCount": 45,
+              "url": "https://www.semanticscholar.org/paper/5493aefc07e331045be76003ea516aef57f76cb9",
+              "venue": "arXiv.org"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "Foundation models and instruction tuning supply the language-processing component [48], [49]."
+            ],
+            "citedPaper": {
+              "paperId": "d766bffc357127e0dc86dd69561d5aeb520d6f4c",
+              "title": "Training language models to follow instructions with human feedback",
+              "year": 2022,
+              "abstract": "Making language models bigger does not inherently make them better at following a user's intent. For example, large language models can generate outputs that are untruthful, toxic, or simply not helpful to the user. In other words, these models are not aligned with their users. In this paper, we show an avenue for aligning language models with user intent on a wide range of tasks by fine-tuning with human feedback. Starting with a set of labeler-written prompts and prompts submitted through the OpenAI API, we collect a dataset of labeler demonstrations of the desired model behavior, which we use to fine-tune GPT-3 using supervised learning. We then collect a dataset of rankings of model outputs, which we use to further fine-tune this supervised model using reinforcement learning from human feedback. We call the resulting models InstructGPT. In human evaluations on our prompt distribution, outputs from the 1.3B parameter InstructGPT model are preferred to outputs from the 175B GPT-3, despite having 100x fewer parameters. Moreover, InstructGPT models show improvements in truthfulness and reductions in toxic output generation while having minimal performance regressions on public NLP datasets. Even though InstructGPT still makes simple mistakes, our results show that fine-tuning with human feedback is a promising direction for aligning language models with human intent.",
+              "authors": [
+                {
+                  "authorId": "31793034",
+                  "name": "Long Ouyang"
+                },
+                {
+                  "authorId": "49387725",
+                  "name": "Jeff Wu"
+                },
+                {
+                  "authorId": "2115903168",
+                  "name": "Xu Jiang"
+                },
+                {
+                  "authorId": "2275252021",
+                  "name": "Diogo Almeida"
+                },
+                {
+                  "authorId": "2275245962",
+                  "name": "Carroll L. Wainwright"
+                },
+                {
+                  "authorId": "2051714782",
+                  "name": "Pamela Mishkin"
+                },
+                {
+                  "authorId": "2262080679",
+                  "name": "Chong Zhang"
+                },
+                {
+                  "authorId": "144517868",
+                  "name": "S. Agarwal"
+                },
+                {
+                  "authorId": "2117680841",
+                  "name": "Katarina Slama"
+                },
+                {
+                  "authorId": "2064770039",
+                  "name": "Alex Ray"
+                },
+                {
+                  "authorId": "47971768",
+                  "name": "John D. Schulman"
+                },
+                {
+                  "authorId": "2052366271",
+                  "name": "Jacob Hilton"
+                }
+              ],
+              "citationCount": 26822,
+              "influentialCitationCount": 2604,
+              "referenceCount": 83,
+              "url": "https://www.semanticscholar.org/paper/d766bffc357127e0dc86dd69561d5aeb520d6f4c",
+              "venue": "Neural Information Processing Systems"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "RAG connects generated answers to governed bank documents [50], whereas reasoning and tool-use patterns support multi-step agents [8], [51], [52]."
+            ],
+            "citedPaper": {
+              "paperId": "1b6e810ce0afd0dd093f789d2b2742d047e316d5",
+              "title": "Chain of Thought Prompting Elicits Reasoning in Large Language Models",
+              "year": 2022,
+              "abstract": "We explore how generating a chain of thought -- a series of intermediate reasoning steps -- significantly improves the ability of large language models to perform complex reasoning. In particular, we show how such reasoning abilities emerge naturally in sufficiently large language models via a simple method called chain of thought prompting, where a few chain of thought demonstrations are provided as exemplars in prompting. Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks. The empirical gains can be striking. For instance, prompting a 540B-parameter language model with just eight chain of thought exemplars achieves state of the art accuracy on the GSM8K benchmark of math word problems, surpassing even finetuned GPT-3 with a verifier.",
+              "authors": [
+                {
+                  "authorId": "119640649",
+                  "name": "Jason Wei"
+                },
+                {
+                  "authorId": "2275277634",
+                  "name": "Xue-Zhi Wang"
+                },
+                {
+                  "authorId": "1714772",
+                  "name": "Dale Schuurmans"
+                },
+                {
+                  "authorId": "40377863",
+                  "name": "Maarten Bosma"
+                },
+                {
+                  "authorId": "2226805",
+                  "name": "Ed H. Chi"
+                },
+                {
+                  "authorId": "144956443",
+                  "name": "F. Xia"
+                },
+                {
+                  "authorId": "1998340269",
+                  "name": "Quoc V. Le"
+                },
+                {
+                  "authorId": "65855107",
+                  "name": "Denny Zhou"
+                }
+              ],
+              "citationCount": 25049,
+              "influentialCitationCount": 1530,
+              "referenceCount": 119,
+              "url": "https://www.semanticscholar.org/paper/1b6e810ce0afd0dd093f789d2b2742d047e316d5",
+              "venue": "Neural Information Processing Systems"
+            }
+          }
+        ]
+      }
+    },
+    "163b4d6a79a5b19af88b8585456363340d9efd04": {
+      "citations": {
+        "offset": 0,
+        "data": [
+          {
+            "isInfluential": false,
+            "contexts": [],
+            "citingPaper": {
+              "paperId": "e98b3988bd5531d2be4e711709842510a21eeec8",
+              "title": "AI fairness in ESP assessment: GPT-generated writing and L2 learner discourse",
+              "year": 2027,
+              "abstract": null,
+              "authors": [
+                {
+                  "authorId": "2238180622",
+                  "name": "Yu Kyoung Shin"
+                },
+                {
+                  "authorId": "69444875",
+                  "name": "I. W. Yoo"
+                },
+                {
+                  "authorId": "2542569004",
+                  "name": "Myoung-Wan Koo"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 45,
+              "url": "https://www.semanticscholar.org/paper/e98b3988bd5531d2be4e711709842510a21eeec8",
+              "venue": "English for Specific Purposes"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "Large Language Model for Reinforcement Learning: Large language models store a wealth of knowledge [8], [23], [24], [25], [26], which can be effectively used to guide policy training [27] by aligning the prior knowledge with the knowledge learned by RL. LLMs are leveraged to decompose complex,…",
+              "The language instruction is generated by ChatGPT [24]."
+            ],
+            "citingPaper": {
+              "paperId": "350044ee06dbf915eff04267c1e214ed288f579a",
+              "title": "InCLET: In-Context Learning Embeddings From LLM-Imagined Trajectories for Embodied Robot Instruction Following",
+              "year": 2027,
+              "abstract": "Enabling embodied agents to follow natural language instructions is a core challenge for building intelligent robots. In this area, the key point lies in how to extract effective task representation from human instruction. While previous methods have attempted to learn task-related representations with large language models (LLMs), they are limited by highly relying on pre-collected task data or requiring extra training procedures. In this study, we explore a novel approach that leverages the internal knowledge of LLMs to extract effective task representations, and propose in-context learning embedding as task representation (InCLET) method. InCLET is grounded on a foundational finding that LLM in-context learning using trajectories can greatly help represent tasks. We thus firstly employ LLM to imagine task trajectories following the natural language instruction. Then use in-context learning of LLM to generate task representations. Finally, the task representation can be naturally used to train a human instruction-following agent with reinforcement learning. We conduct experiments on various embodied control scenarios, covering both simulation and real-world robot. Experiments on FrankaKitchen and CLEVR-Robot simulators, we present that InCLET creates effective task representations and improve the performance of policy. Besides, this representation can significantly improve the training efficiency, compared to the baseline methods. Experiments on real-world ALOHA robot, we show that InCLET can achieve a higher task completion rate compared to baselines.",
+              "authors": [
+                {
+                  "authorId": "2296265453",
+                  "name": "Peng-Yuan Wang"
+                },
+                {
+                  "authorId": "2366143803",
+                  "name": "Chen-Yang Wang"
+                },
+                {
+                  "authorId": "1432234123",
+                  "name": "Jing-Cheng Pang"
+                },
+                {
+                  "authorId": "2432962850",
+                  "name": "Hao-Xiang Ren"
+                },
+                {
+                  "authorId": "2303416475",
+                  "name": "Zhi-Long Zhang"
+                },
+                {
+                  "authorId": "2108707316",
+                  "name": "Xu-Hui Liu"
+                },
+                {
+                  "authorId": "2299704011",
+                  "name": "Tian-Shuo Liu"
+                },
+                {
+                  "authorId": "2326304400",
+                  "name": "Hong Qian"
+                },
+                {
+                  "authorId": "2152850415",
+                  "name": "Yang Yu"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 53,
+              "url": "https://www.semanticscholar.org/paper/350044ee06dbf915eff04267c1e214ed288f579a",
+              "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "For example, ChatGPT-4 was trained on publicly available and licensed material to predict what comes next in a text (OpenAI, 2023)."
+            ],
+            "citingPaper": {
+              "paperId": "1021b9ffcd47b8dca7d81d31a60b92f91a5b9f3e",
+              "title": "Average ChatGPT research quality scores vary depending on how authors introduce their findings",
+              "year": 2026,
+              "abstract": "Research quality scores from large language models seem to be useful for research assessment purposes but it is not known if they are sensitive to how authors summarise their findings, rather than just research quality. To systematically investigate this, we compared mean ChatGPT scores for articles with and without each of 128 common phrases introducing findings, using abstracts from 98,807 journal articles submitted to the UK Research Excellence Framework (REF) 2021. All the 20 phrases with the largest positive score differences began with'we'(17) or'our'(3), even though not all'we'phrases were associated with higher scores. For instance, the mean score was 0.551 points higher on the 1-4 scale for articles with'we show'than for those with'the results show'. In all four REF panels mean scores were highest for abstracts with two or more distinct'we'reporting phrases. Articles with a'we'reporting phrase had higher mean scores in all 31 subject areas with at least 30 abstracts in each group. Articles with a'we'reporting phrase also tended to rank more highly relative to rankings based on departmental REF averages than articles without a'we'reporting phrase in 27 out of 31 subjects tested. Nevertheless, score differences were smaller within the journals studied as well as in an exploratory test in which only the reporting phrase in each abstract was changed. Overall, however, the results give clear and worrying evidence that reporting styles influence ChatGPT scores for published journal articles, irrespective of the quality of the underlying research.",
+              "authors": [
+                {
+                  "authorId": "2918378",
+                  "name": "K. Kousha"
+                },
+                {
+                  "authorId": "1701298",
+                  "name": "M. Thelwall"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 22,
+              "url": "https://www.semanticscholar.org/paper/1021b9ffcd47b8dca7d81d31a60b92f91a5b9f3e",
+              "venue": ""
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "Vision-language-action (VLA) models [3, 9, 15, 19] extend pretrained vision-language models [1, 21, 24, 31, 39] to robotic control by leveraging large-scale vision-language knowledge and robot demonstrations [23]."
+            ],
+            "citingPaper": {
+              "paperId": "17386a3824bd7a1bd9c91a67cafaab44d078e72c",
+              "title": "Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation",
+              "year": 2026,
+              "abstract": "Vision-Language-Action (VLA) models have emerged as a powerful paradigm for closed-loop robot control, yet their limited memory remains a critical bottleneck for long-horizon embodied manipulation. Existing memory-augmented VLAs typically rely on short temporal windows, recurrent memory, or keyframe-based visual memories. These approaches either emphasize recent context, compress away long-range information, or commit to keyframes before later decisions reveal what is needed, making it difficult to jointly maintain temporal continuity and preserve task-relevant evidence over long horizons. To address these limitations, we propose \\textbf{HERM-VLA}, a Hybrid Episodic-Recurrent Memory Vision-Language-Action model that pairs a compact working state with fine-grained episodic memory accessed through query-dependent retrieval. The \\textbf{Recurrent Working Memory} summarizes task progress in a small latent state updated at every decision, while the \\textbf{Episodic Evidence Memory} stores backbone visual representations of past camera views. The backbone accesses this memory through hybrid memory attention in several layers, where each attention query attends to the current context together with a fixed number of the most relevant stored views. This hybrid design allows HERM-VLA to maintain temporal continuity and retrieve task-relevant evidence on demand, while keeping the token-level attention cost constant as the history grows. Extensive experiments on RMBench show that HERM-VLA surpasses the strongest prior method by 15.8 points in average success rate, demonstrating its effectiveness.",
+              "authors": [
+                {
+                  "authorId": "2300803972",
+                  "name": "Jia-Cong Zhou"
+                },
+                {
+                  "authorId": "1410814291",
+                  "name": "Jia-Xu Miao"
+                },
+                {
+                  "authorId": "2525384807",
+                  "name": "You-Run Lin"
+                },
+                {
+                  "authorId": "2596321665",
+                  "name": "Tian Xu"
+                },
+                {
+                  "authorId": "2352045624",
+                  "name": "Xiao-Xing You"
+                },
+                {
+                  "authorId": "2224084129",
+                  "name": "Jun Yu"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 40,
+              "url": "https://www.semanticscholar.org/paper/17386a3824bd7a1bd9c91a67cafaab44d078e72c",
+              "venue": ""
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "Specifically, we replace the default backbone with several representative LLMs, including GPT-4o, GPT-4o-mini (Achiam et al., 2023), Gemini-2."
+            ],
+            "citingPaper": {
+              "paperId": "0b669f815dc31d9ede64bec052ca0c8f591118d3",
+              "title": "AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents",
+              "year": 2026,
+              "abstract": "Mobile applications serve as essential gateways to daily services, making accurate usage prediction critical for enhancing service quality and responsiveness. In this paper, we propose AgentApp, a center-user multi-agent framework that bridges personalized and collective patterns via adaptive collaboration. Specifically, AgentApp employs a collective pattern builder on the cloud center-side to construct a behavioral knowledge base and retrieve shared usage patterns. On the local user-side, a personalized pattern profiler maintains long- and short-term memories of individual habits and intent, an app usage predictor performs context-aware reasoning by adaptively integrating collective and personalized insights, and an adaptive collaboration reflector refines the knowledge base and personalized memories while optimizing agent coordination. Evaluated on two real-world datasets, AgentApp consistently outperforms state-of-the-art baselines, with an average ACC@1 improvement of over 11\\%. Further analyses demonstrate robustness and transferability, confirming that the collective knowledge base is both scalable and reusable.",
+              "authors": [
+                {
+                  "authorId": "2338014672",
+                  "name": "Bo Liu"
+                },
+                {
+                  "authorId": "2372209901",
+                  "name": "Tong Li"
+                },
+                {
+                  "authorId": "2497871645",
+                  "name": "Miao Xiao"
+                },
+                {
+                  "authorId": "2596145994",
+                  "name": "Lik-Hang Lee"
+                },
+                {
+                  "authorId": "2596145516",
+                  "name": "Ning Yang"
+                },
+                {
+                  "authorId": "2374375565",
+                  "name": "Zhu Xiao"
+                },
+                {
+                  "authorId": "2351200364",
+                  "name": "Zhuo Tang"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 40,
+              "url": "https://www.semanticscholar.org/paper/0b669f815dc31d9ede64bec052ca0c8f591118d3",
+              "venue": ""
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "Similarly, [8] finds that the agreement level between GPT-4 [42] and human evaluations exceed 83.50% consistently across all dimensions, which confirms the validity and reliability of LLM-based assessment."
+            ],
+            "citingPaper": {
+              "paperId": "88740044eab903d193995f33e107f39e23956151",
+              "title": "GraphToolBench: Benchmarking LLMs for Sequential Graph Comprehension and Conflict Identification in Tool Learning",
+              "year": 2026,
+              "abstract": "Large language models (LLMs) have advanced rapidly but still exhibit outdated knowledge, unreliable reasoning, and limited real-world interaction. Tool learning addresses these gaps by enabling models to call external tools across four stages: task planning, tool selection, tool calling, and response generation. Current benchmarks mainly focus on final answer accuracy and do not assess intermediate capabilities such as sequential graph comprehension or quantitative conflict detection between tool outputs and model knowledge; they also overlook the significance of one-time generation for LLMs. We introduce GraphToolBench, a comprehensive benchmark that covers all four tool learning stages and reduces practical constraints by providing an offline Model Context Protocol (MCP) Function library of executable Python functions derived from online tools. We develop a sampling procedure, named Conflict Potential Random Sampling (CPRS) to produce tool sets with controllable levels of disagreement between tool results and model knowledge. In view of these tool sets, we integrate the advanced LLM with human expertise to generate data that align with the characteristics of the four phases of tool learning. We further present GraphToolEval, a multi-dimensional evaluation suite that measures sequential graph understanding and conflict identification. Empirical results demonstrate deeper and more granular insights than prior benchmarks.",
+              "authors": [
+                {
+                  "authorId": "7279728",
+                  "name": "Fei-Yang Li"
+                },
+                {
+                  "authorId": "2108514592",
+                  "name": "Arijit Khan"
+                },
+                {
+                  "authorId": "2110395844",
+                  "name": "Zhan Shi"
+                },
+                {
+                  "authorId": "2070258563",
+                  "name": "Peng Fang"
+                },
+                {
+                  "authorId": "7572514",
+                  "name": "Fang Wang"
+                },
+                {
+                  "authorId": "2238264866",
+                  "name": "Dan Feng"
+                }
+              ],
+              "citationCount": 1,
+              "influentialCitationCount": 0,
+              "referenceCount": 55,
+              "url": "https://www.semanticscholar.org/paper/88740044eab903d193995f33e107f39e23956151",
+              "venue": "IEEE Transactions on Audio, Speech, and Language Processing"
+            }
+          },
+          {
+            "isInfluential": false,
+            "contexts": [
+              "In this setting, GPT-4o-mini is used as the generator Hurst et al. (2024); Achiam et al. (2023), while the retriever ranks candidate documents according to their contribution to the black-box LLM’s generation likelihood or scoring signal Shi et al. (2024).",
+              "Modern RAG systems often rely on large language models (LLMs) as generators Achiam et al. (2023); Liu et al. (2024); Shi et al. (2024); Lewis et al. (2020), which introduces substantial computational and deployment costs."
+            ],
+            "citingPaper": {
+              "paperId": "0441fe002a4b7a054d2d4b25057419963d240da1",
+              "title": "Student-Aware Distillation for Retrieval-Augmented Generation via Joint Fine-Tuning",
+              "year": 2026,
+              "abstract": "Retrieval-Augmented Generation (RAG) improves language model generation by incorporating external documents, but most RAG systems rely on large language models (LLM) that are costly to deploy and difficult to fine-tune. Knowledge distillation provides a natural way to transfer the capability of a large teacher model to a smaller student model. However, existing distillation methods mainly focus on the generator and neglect the interaction between retrieval and generation. In RAG, a retriever optimized for the teacher may not be optimal for the student, since smaller models can have different reasoning capacity and may require different retrieved evidence. In this paper, we study student-aware retrieval distillation for RAG, where both the student language model and retriever are trainable. We propose a joint distillation objective that transfers teacher knowledge while adapting the retriever to better support the student generation process. Experiments show that the proposed method outperforms pure distillation, and that models trained on individual datasets can generalize to mixed-source QA settings. Perplexity results also show clear improvements under the proposed objective, indicating that the retriever provides context more compatible with the student generation behavior.",
+              "authors": [
+                {
+                  "authorId": "2278221691",
+                  "name": "Rui-Jie Du"
+                },
+                {
+                  "authorId": "2278403091",
+                  "name": "Yan-Ning Shen"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 26,
+              "url": "https://www.semanticscholar.org/paper/0441fe002a4b7a054d2d4b25057419963d240da1",
+              "venue": ""
+            }
+          },
+          {
+            "isInfluential": true,
+            "contexts": [
+              "2[18] by 31 .",
+              "2[18](highlighted in yellow) on the multi-step reasoning tasks."
+            ],
+            "citingPaper": {
+              "paperId": "658e3be090c60331a1e6470a9b88e652965b7f57",
+              "title": "Despa: Resolving Spatial Collapse in VLMs via Depth-Grounded Geometry",
+              "year": 2026,
+              "abstract": "Vision-Language Models (VLMs) excel at open-world 2D perception but struggle with precise metric spatial reasoning, a key requirement for applications like autonomous driving, navigation, and embodied intelligence. We identify this as a structural limitation: images are 2D projections of the 3D world, inherently suffering from projective ambiguity, while VLM components favor semantic understanding and rely on 2D positional bias, leading to Spatial Collapse. To address this, we propose Despa, a Depth-grounded spatial VLMs that injects depth-based geometric information via Geometric Positional Embedding (GPE) and Depth-aware Rotational Positional Embedding (DoPE). To expose masked limitations in current benchmarks, we construct SpaDataset (1.7M QA pairs) and SpaBench (2,051 QAs), to our knowledge the largest fine-grained training corpus and benchmark suite for metric spatial reasoning. They cover three difficulty levels and ten sub-tasks across diverse settings. The fine-tuned Despa-4B model consistently outperforms general-purpose, closed-source, and specialized VLMs on SpaBench by 27.9% over Qwen3-VL-235B-A22B and 31.1% over GPT-5.2, generalizes to MSMU (66.3%), RefSpatial-U (42.4%), and the multi-frame VSI-Bench (66.0%), and consistently lifts LLaVA-1.5, Qwen2.5-VL, and Qwen3-VL backbones, achieving the performance with only a 4B model.",
+              "authors": [
+                {
+                  "authorId": "1964800",
+                  "name": "Yujing Lou"
+                },
+                {
+                  "authorId": "2119039681",
+                  "name": "Ping-Yi Chen"
+                },
+                {
+                  "authorId": "2346265508",
+                  "name": "Shen Cao"
+                },
+                {
+                  "authorId": "2293192101",
+                  "name": "Lu-Bin Fan"
+                },
+                {
+                  "authorId": "2282998795",
+                  "name": "Yue Wu"
+                },
+                {
+                  "authorId": "8452947",
+                  "name": "Li-Zhuang Ma"
+                },
+                {
+                  "authorId": "2778556",
+                  "name": "Jie-Ping Ye"
+                }
+              ],
+              "citationCount": 0,
+              "influentialCitationCount": 0,
+              "referenceCount": 58,
+              "url": "https://www.semanticscholar.org/paper/658e3be090c60331a1e6470a9b88e652965b7f57",
+              "venue": ""
+            }
+          }
+        ]
+      },
+      "references": {
+        "offset": 0,
+        "data": []
+      }
+    }
+  }
+}

@@ -35,7 +35,7 @@
         <li><strong>Import references</strong> — extracts a manuscript PDF's bibliography with GROBID, resolves entries against Crossref and DataCite, and saves matched items to a new collection in your Zotero library.</li>
         <li><strong>Check citations</strong> — extracts in-text citations from a manuscript PDF, retrieves cited PDFs from your Zotero library (or public arXiv PDFs as a fallback), and checks whether retrieved passages support the citing sentence.</li>
       </ul>
-      <p>Access to Zotero-backed features may be restricted to approved accounts and may be changed, limited, or discontinued at any time.</p>
+      <p>Public visitors can browse preloaded static graph demos without signing in. Live paper exploration and Zotero-backed features may be restricted to approved accounts and may be changed, limited, or discontinued at any time.</p>
 
       <h2 id="out-of-scope">2. Explicitly out of scope</h2>
       <p>Groundwork is intentionally narrow. It is not, and you should not rely on it as:</p>
@@ -63,7 +63,7 @@
       <ul>
         <li>Your uploaded manuscript, extracted citation inventory, review cart, and check results live only in browser memory for the current tab; no manuscript or library data is stored in <code>localStorage</code>, <code>sessionStorage</code>, or <code>IndexedDB</code> (only a single non-personal warm-up timestamp may be kept in <code>sessionStorage</code> to avoid repeated GROBID wake-up pings).</li>
         <li>Refreshing or closing the tab clears unfinished work unless you explicitly export a file (BibTeX, RIS, Markdown, JSON) or save a collection to Zotero.</li>
-        <li>API responses for authentication, bibliography import, and citation checking are served with <code>Cache-Control: no-store</code>.</li>
+        <li>API responses for authentication, live paper queries, bibliography import, and citation checking are served with <code>Cache-Control: no-store</code>.</li>
       </ul>
 
       <h3>Zotero authentication and access</h3>
