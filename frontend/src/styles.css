@@ -1576,3 +1576,178 @@ input[type="text"]:focus, input[type="number"]:focus, button:focus, a:focus,
     grid-template-columns: 1fr;
   }
 }
+
+/* Private Discover workspace */
+.discover-workspace {
+  padding-top: 1rem;
+  display: grid;
+  gap: 1rem;
+}
+.discover-intro h2 {
+  font: 1.9rem/1.2 var(--font-ui);
+  font-weight: 600;
+  margin: 0 0 .35rem;
+}
+.discover-intro p {
+  max-width: 780px;
+  line-height: 1.55;
+}
+.discover-gate {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.1rem;
+}
+.discover-body {
+  display: grid;
+  gap: 1rem;
+}
+.discover-search-card,
+.discover-wander-card {
+  display: grid;
+  gap: .75rem;
+  padding: 1.1rem;
+}
+.discover-search-card h3,
+.discover-wander-card h3 {
+  font-size: 1.05rem;
+}
+.discover-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: .55rem;
+}
+.discover-examples {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4rem;
+  font-size: .84rem;
+}
+.discover-examples button {
+  padding: .28rem .6rem;
+  font-size: .8rem;
+}
+.discover-chips-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .45rem;
+  padding: .55rem .65rem;
+  border: 1px solid #e6e6e6;
+  border-radius: 4px;
+  background: #fafafa;
+}
+.discover-chips-label {
+  font-size: .8rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.discover-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .38rem;
+}
+.ontology-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  padding: .18rem .5rem;
+  border-radius: 3px;
+  font-size: .78rem;
+  font-weight: 600;
+  background: #f0f0f0;
+  border: 1px solid #ddd;
+  color: #333;
+}
+.ontology-chip.tone-arxiv { background: #fbe4e6; border-color: #f3c1c6; color: #9c1f2b; }
+.ontology-chip.tone-field { background: #eaf2fd; border-color: #c5dcf9; color: #0b4fa3; }
+.ontology-chip.tone-jel { background: #fff4d6; border-color: #f0d78c; color: #7a5a00; }
+.ontology-chip.tone-pubmed { background: #e5f5e9; border-color: #bfe4c8; color: #1f7a35; }
+.ontology-chip.tone-query { background: #fff; border-color: #ccc; font-weight: 500; }
+.ontology-chip-remove {
+  padding: 0 .2rem;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: .95rem;
+  line-height: 1;
+}
+.ontology-chip-remove:hover:not(:disabled) {
+  background: rgba(0, 0, 0, 0.08);
+  filter: none;
+}
+.discover-status {
+  font-size: .88rem;
+}
+.discover-results {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: .55rem;
+}
+.discover-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: .4rem 1rem;
+  align-items: start;
+  padding: .75rem .85rem;
+  border: 1px solid #e6e6e6;
+  border-radius: 5px;
+  background: #fafafa;
+}
+.discover-card:hover {
+  background: #f2f7fe;
+  border-color: #c8defa;
+}
+.discover-card-body {
+  display: grid;
+  gap: .28rem;
+}
+.discover-card-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem;
+}
+.discover-card-title {
+  font-size: .95rem;
+  font-weight: 600;
+  line-height: 1.32;
+}
+.discover-card-meta {
+  font-size: .82rem;
+  color: var(--muted);
+}
+.discover-card-tldr {
+  font-size: .84rem;
+  line-height: 1.42;
+  color: #333;
+}
+.discover-card-actions {
+  display: grid;
+  gap: .35rem;
+  justify-items: end;
+}
+.discover-card-actions button {
+  padding: .4rem .75rem;
+  font-size: .84rem;
+  white-space: nowrap;
+}
+.discover-source-link {
+  font-size: .8rem;
+}
+@media (max-width: 720px) {
+  .discover-form,
+  .discover-card {
+    grid-template-columns: 1fr;
+  }
+  .discover-card-actions {
+    justify-items: start;
+    display: flex;
+    align-items: center;
+    gap: .65rem;
+  }
+}

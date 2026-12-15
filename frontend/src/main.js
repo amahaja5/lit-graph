@@ -14,7 +14,6 @@ import {
 import { computeGraphPanelHeight } from "./graph/graphSizing.js";
 import { GraphStore } from "./graph/graphStore.js";
 import {
-  formatAuthorNames,
   normalizeCitationBatch,
   normalizeRadioBatch,
   normalizeReferenceBatch,
@@ -55,19 +54,6 @@ const elements = {
   searchForm: document.querySelector("#search-form"),
   searchInput: document.querySelector("#paper-id-input"),
   searchSubmit: document.querySelector("#search-submit"),
-  searchResultsPanel: document.querySelector("#search-results-panel"),
-  searchResultsTitle: document.querySelector("#search-results-title"),
-  searchResultsClose: document.querySelector("#search-results-close"),
-  searchResultsList: document.querySelector("#search-results-list"),
-  wanderPanel: document.querySelector("#wander-panel"),
-  wanderSubtitle: document.querySelector("#wander-subtitle"),
-  wanderStatus: document.querySelector("#wander-status"),
-  wanderShelves: document.querySelector("#wander-shelves"),
-  wanderShuffleBtn: document.querySelector("#wander-shuffle-btn"),
-  wanderCloseBtn: document.querySelector("#wander-close-btn"),
-  wanderToolbarBtn: document.querySelector("#wander-toolbar-btn"),
-  wanderEmptyWrap: document.querySelector("#graph-empty-wander"),
-  wanderEmptyBtn: document.querySelector("#wander-empty-btn"),
   globalStatus: document.querySelector("#global-status"),
   globalError: document.querySelector("#global-error"),
   globalNotices: document.querySelector("#global-notices"),
@@ -127,7 +113,6 @@ let contactFetched = false;
 let radioLoading = false;
 let stancesLoading = false;
 let sliceLoading = false;
-let wanderLoading = false;
 const snippetStateByPaperId = new Map();
 
 const renderer = createGraphRenderer({
@@ -279,13 +264,9 @@ function applyAccessMode(status) {
     elements.demoSignInBtn.title = !canSignIn ? "Zotero sign-in is not set up on this server." : "";
   }
   if (elements.reviewDemoNote) elements.reviewDemoNote.hidden = !demoMode;
-  if (demoMode && elements.searchResultsPanel) elements.searchResultsPanel.hidden = true;
-  if (demoMode && elements.wanderPanel) elements.wanderPanel.hidden = true;
-  if (elements.wanderToolbarBtn) elements.wanderToolbarBtn.hidden = demoMode;
-  if (elements.wanderEmptyWrap) elements.wanderEmptyWrap.hidden = demoMode;
 
   searchBar.setLocked(demoMode, {
-    placeholder: "Sign in with an approved Zotero account to search topics or load any DOI, arXiv, PMID, or NBER paper",
+    placeholder: "Sign in with an approved Zotero account to load any DOI, arXiv, PMID, or NBER paper",
     buttonLabel: "Sign in to search",
   });
 
@@ -347,20 +328,17 @@ elements.retuneVibeBtn?.addEventListener("click", handleRetuneVibe);
 elements.paperRadioBtn?.addEventListener("click", handlePaperRadio);
 elements.analyzeStancesBtn?.addEventListener("click", handleAnalyzeStances);
 elements.fetchSliceBtn?.addEventListener("click", handleFetchYearSlice);
-elements.searchResultsClose?.addEventListener("click", () => {
-  if (elements.searchResultsPanel) elements.searchResultsPanel.hidden = true;
-});
-elements.wanderEmptyBtn?.addEventListener("click", handleWanderShelves);
-elements.wanderToolbarBtn?.addEventListener("click", handleWanderShelves);
-elements.wanderShuffleBtn?.addEventListener("click", handleWanderShelves);
-elements.wanderCloseBtn?.addEventListener("click", () => {
-  if (elements.wanderPanel) elements.wanderPanel.hidden = true;
-});
 window.addEventListener("resize", () => renderApp());
 window.addEventListener("litgraph-workspace", (event) => {
   if (event.detail === "explore" && demoMode && !store.seedPaperId) {
     loadDemoPaper(activeDemoKey || DEFAULT_DEMO_KEY);
   }
+});
+window.addEventListener("litgraph-open-seed", (event) => {
+  const paperId = event.detail?.paperId;
+  if (!paperId || demoMode) return;
+  searchBar.setValue(paperId);
+  loadSeedPaper(paperId);
 });
 
 renderDemoPresets();
@@ -382,223 +360,12 @@ async function handleSearchSubmit(rawQuery) {
   if (!query) return;
 
   if (isExplicitPaperIdentifier(query)) {
-    if (elements.searchResultsPanel) elements.searchResultsPanel.hidden = true;
     await loadSeedPaper(query);
     return;
   }
 
-  const requestId = ++activeSeedRequestId;
-  searchBar.setLoading(true);
-  setStatus(`Searching Semantic Scholar for "${query}"...`);
-  clearError();
-
-  try {
-    const result = await api.searchPapers(query, { limit: 12 });
-    if (requestId !== activeSeedRequestId) return;
-    const papers = Array.isArray(result?.data) ? result.data.map((p) => toPaperNode(p)).filter(Boolean) : [];
-    renderSearchResults(query, papers, result?.total);
-    setStatus(
-      papers.length
-        ? `Found ${papers.length} papers for "${query}". Pick one to build its vibe graph.`
-        : `No papers matched "${query}". Try broader terms or an explicit DOI / arXiv / PMID / NBER ID.`,
-    );
-  } catch (error) {
-    if (requestId !== activeSeedRequestId) return;
-    setError(formatErrorMessage(error));
-    setStatus("");
-  } finally {
-    if (requestId === activeSeedRequestId) {
-      searchBar.setLoading(false);
-    }
-  }
-}
-
-function renderSearchResults(query, papers, total) {
-  if (!elements.searchResultsPanel || !elements.searchResultsList) return;
-  elements.searchResultsList.replaceChildren();
-  elements.searchResultsTitle.textContent = Number.isFinite(total)
-    ? `Search results for "${query}" (${papers.length} of ${total.toLocaleString()})`
-    : `Search results for "${query}" (${papers.length})`;
-
-  if (!papers.length) {
-    const li = document.createElement("li");
-    li.className = "muted";
-    li.textContent = "No matching papers found.";
-    elements.searchResultsList.append(li);
-    elements.searchResultsPanel.hidden = false;
-    return;
-  }
-
-  for (const paper of papers) {
-    const li = document.createElement("li");
-    li.className = "search-result-item";
-
-    const body = document.createElement("div");
-    const title = document.createElement("div");
-    title.className = "search-result-title";
-    title.textContent = paper.title;
-
-    const metaParts = [
-      formatAuthorNames(paper.authors, { max: 3 }),
-      paper.year ?? "Year unknown",
-      paper.venue || null,
-      `${paper.citationCount.toLocaleString()} citations`,
-      paper.fieldsOfStudy?.length ? paper.fieldsOfStudy.slice(0, 2).join(", ") : null,
-    ].filter(Boolean);
-    const meta = document.createElement("div");
-    meta.className = "search-result-meta";
-    meta.textContent = metaParts.join(" · ");
-
-    body.append(title, meta);
-    if (paper.tldr) {
-      const tldr = document.createElement("p");
-      tldr.className = "search-result-tldr";
-      tldr.textContent = paper.tldr;
-      body.append(tldr);
-    }
-
-    const loadBtn = document.createElement("button");
-    loadBtn.type = "button";
-    loadBtn.className = "search-result-load";
-    loadBtn.textContent = "Load Seed";
-    loadBtn.addEventListener("click", () => {
-      elements.searchResultsPanel.hidden = true;
-      searchBar.setValue(paper.paperId);
-      loadSeedPaper(paper.paperId);
-    });
-
-    li.append(body, loadBtn);
-    elements.searchResultsList.append(li);
-  }
-
-  elements.searchResultsPanel.hidden = false;
-}
-
-async function handleWanderShelves() {
-  if (demoMode || wanderLoading || !elements.wanderPanel) return;
-  wanderLoading = true;
-  elements.wanderPanel.hidden = false;
-  if (elements.searchResultsPanel) elements.searchResultsPanel.hidden = true;
-  if (elements.wanderShuffleBtn) elements.wanderShuffleBtn.disabled = true;
-  if (elements.wanderEmptyBtn) elements.wanderEmptyBtn.disabled = true;
-  if (elements.wanderToolbarBtn) elements.wanderToolbarBtn.disabled = true;
-  if (elements.wanderStatus) {
-    elements.wanderStatus.hidden = false;
-    elements.wanderStatus.classList.remove("audit-error");
-    elements.wanderStatus.textContent = "Sampling your Zotero library and building Author B-Sides, Cross-Aisle, and Dusty Corner shelves…";
-  }
-  clearError();
-
-  try {
-    const data = await api.wanderZoteroShelves();
-    renderWanderShelves(data);
-  } catch (error) {
-    if (elements.wanderShelves) elements.wanderShelves.replaceChildren();
-    if (elements.wanderStatus) {
-      elements.wanderStatus.hidden = false;
-      elements.wanderStatus.classList.add("audit-error");
-      elements.wanderStatus.textContent = formatErrorMessage(error);
-    }
-  } finally {
-    wanderLoading = false;
-    if (elements.wanderShuffleBtn) elements.wanderShuffleBtn.disabled = false;
-    if (elements.wanderEmptyBtn) elements.wanderEmptyBtn.disabled = false;
-    if (elements.wanderToolbarBtn) elements.wanderToolbarBtn.disabled = false;
-  }
-}
-
-function renderWanderShelves(data) {
-  if (!elements.wanderShelves || !elements.wanderStatus) return;
-  elements.wanderShelves.replaceChildren();
-
-  const shelves = Array.isArray(data?.shelves) ? data.shelves : [];
-  if (elements.wanderSubtitle) {
-    elements.wanderSubtitle.textContent = data?.resolvedCount
-      ? `Sampled ${data.sampledLibraryCount} Zotero items (${data.resolvedCount} matched in Semantic Scholar) — pick a spine to explore.`
-      : "Serendipitous picks seeded from your personal Zotero library.";
-  }
-
-  if (!shelves.length) {
-    elements.wanderStatus.hidden = false;
-    elements.wanderStatus.classList.remove("audit-error");
-    elements.wanderStatus.textContent = "No matched scholarly items with DOIs, arXiv IDs, or titles were found in your Zotero sample yet.";
-    return;
-  }
-
-  elements.wanderStatus.hidden = true;
-  for (const shelf of shelves) {
-    const col = document.createElement("section");
-    col.className = "wander-shelf";
-
-    const head = document.createElement("div");
-    head.className = "wander-shelf-head";
-    const h4 = document.createElement("h4");
-    h4.textContent = shelf.title;
-    const sub = document.createElement("p");
-    sub.className = "muted";
-    sub.textContent = shelf.subtitle;
-    head.append(h4, sub);
-
-    const ul = document.createElement("ul");
-    ul.className = "wander-card-list";
-    for (const item of shelf.items || []) {
-      const li = document.createElement("li");
-      li.className = "wander-card";
-      li.dataset.shelf = shelf.id;
-
-      const top = document.createElement("div");
-      top.className = "wander-card-top";
-      if (item.badge) {
-        const badge = document.createElement("span");
-        badge.className = "wander-card-badge";
-        badge.textContent = item.badge;
-        top.append(badge);
-      }
-      if (item.provenance) {
-        const prov = document.createElement("span");
-        prov.textContent = item.provenance;
-        top.append(prov);
-      }
-
-      const title = document.createElement("div");
-      title.className = "wander-card-title";
-      title.textContent = item.title;
-
-      const meta = document.createElement("div");
-      meta.className = "wander-card-meta";
-      meta.textContent = [
-        formatAuthorNames(item.authors, { max: 3 }),
-        item.year ?? null,
-        item.venue || null,
-        `${(item.citationCount || 0).toLocaleString()} citations`,
-      ].filter(Boolean).join(" · ");
-
-      li.append(top, title, meta);
-      if (item.tldr) {
-        const tldr = document.createElement("p");
-        tldr.className = "wander-card-tldr";
-        tldr.textContent = item.tldr;
-        li.append(tldr);
-      }
-
-      const actions = document.createElement("div");
-      actions.className = "wander-card-actions";
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.textContent = "Explore in Graph";
-      btn.addEventListener("click", () => {
-        elements.wanderPanel.hidden = true;
-        searchBar.setValue(item.paperId);
-        loadSeedPaper(item.paperId);
-      });
-      actions.append(btn);
-      li.append(actions);
-      ul.append(li);
-    }
-
-    col.append(head, ul);
-    elements.wanderShelves.append(col);
-  }
+  // Hand natural-language questions off to the private Discover workspace.
+  window.dispatchEvent(new CustomEvent("litgraph-open-discover", { detail: { query } }));
 }
 
 async function loadDemoPaper(demoKey) {

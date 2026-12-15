@@ -1,0 +1,720 @@
+{
+  "version": "1.0",
+  "split": "test",
+  "nowYear": 2026,
+  "description": "50-query held-out evaluation benchmark across arXiv (155), JEL (1015), NBER (32), MeSH (135), and Semantic Scholar (23). Includes unseen domains, cross-disciplinary prompts, and hard polysemy disambiguation traps. Must NOT be inspected for manual tuning during arm implementation.",
+  "cases": [
+    {
+      "id": "t-econ-auctions",
+      "group": "economics",
+      "query": "modern theory papers on bidder collusion in spectrum auctions",
+      "expected": {
+        "s2FieldsAny": ["Economics", "Computer Science"],
+        "arxivAny": ["econ.TH", "cs.GT"],
+        "jelPrefixAny": ["D4", "L4", "C7"],
+        "nberAny": ["Market Design", "Industrial Organization"],
+        "usePubmed": false,
+        "style": "theory",
+        "yearRange": { "minYear": 2020, "maxYear": 2026 }
+      }
+    },
+    {
+      "id": "t-econ-sovereign-debt",
+      "group": "economics",
+      "query": "sovereign debt defaults and international financial crises",
+      "expected": {
+        "s2FieldsAny": ["Economics"],
+        "arxivAny": ["econ.GN", "q-fin.EC"],
+        "jelPrefixAny": ["F3", "H6", "G0"],
+        "nberAny": ["International Finance and Macroeconomics", "Monetary Economics"],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-econ-monopsony",
+      "group": "economics",
+      "query": "empirical studies on labor market monopsony and minimum wage effects since 2020",
+      "expected": {
+        "s2FieldsAny": ["Economics"],
+        "arxivAny": ["econ.GN"],
+        "jelPrefixAny": ["J2", "J3", "J4"],
+        "nberAny": ["Labor Studies"],
+        "usePubmed": false,
+        "style": "empirical",
+        "yearRange": { "minYear": 2020, "maxYear": 2026 }
+      }
+    },
+    {
+      "id": "t-econ-patents-rd",
+      "group": "economics",
+      "query": "patent thickets and R&D innovation spillovers in industrial organization",
+      "expected": {
+        "s2FieldsAny": ["Economics"],
+        "arxivAny": ["econ.GN"],
+        "jelPrefixAny": ["O3", "L1", "L2"],
+        "nberAny": ["Productivity, Innovation, and Entrepreneurship", "Innovation Policy", "Industrial Organization"],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-econ-urban-zoning",
+      "group": "economics",
+      "query": "housing supply elasticity and land use zoning in urban economics",
+      "expected": {
+        "s2FieldsAny": ["Economics"],
+        "arxivAny": ["econ.GN"],
+        "jelPrefixAny": ["R1", "R2", "R3", "R5"],
+        "nberAny": ["Urban Economics", "Public Economics"],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-econ-tariffs-trade",
+      "group": "economics",
+      "query": "empirical papers on global supply chains and tariff pass-through 2018-2025",
+      "expected": {
+        "s2FieldsAny": ["Economics"],
+        "arxivAny": ["econ.GN"],
+        "jelPrefixAny": ["F1"],
+        "nberAny": ["International Trade and Investment"],
+        "usePubmed": false,
+        "style": "empirical",
+        "yearRange": { "minYear": 2018, "maxYear": 2025 }
+      }
+    },
+    {
+      "id": "t-econ-behavioral-savings",
+      "group": "economics",
+      "query": "behavioral finance and household retirement savings defaults",
+      "expected": {
+        "s2FieldsAny": ["Economics"],
+        "arxivAny": ["q-fin.EC", "econ.GN"],
+        "jelPrefixAny": ["G4", "G5", "D9", "E2"],
+        "nberAny": ["Household Finance", "Behavioral Finance", "Economics of Aging"],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-econ-kidney-exchange",
+      "group": "economics",
+      "query": "classic market design theory papers on kidney exchange and stable matching",
+      "expected": {
+        "s2FieldsAny": ["Economics", "Computer Science"],
+        "arxivAny": ["econ.TH", "cs.GT"],
+        "jelPrefixAny": ["C7", "D4", "D8"],
+        "nberAny": ["Market Design"],
+        "usePubmed": false,
+        "style": "theory",
+        "yearRange": { "minYear": 1950, "maxYear": 2016 }
+      }
+    },
+    {
+      "id": "t-econ-cbdc",
+      "group": "economics",
+      "query": "recent papers on central bank digital currencies and commercial bank disintermediation",
+      "expected": {
+        "s2FieldsAny": ["Economics"],
+        "arxivAny": ["econ.GN", "q-fin.EC"],
+        "jelPrefixAny": ["E4", "E5", "G2"],
+        "nberAny": ["Monetary Economics", "Corporate Finance"],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": { "minYear": 2020, "maxYear": 2026 }
+      }
+    },
+    {
+      "id": "t-econ-mortgage-refi",
+      "group": "economics",
+      "query": "household finance papers on mortgage refinancing and interest rate transmission",
+      "expected": {
+        "s2FieldsAny": ["Economics"],
+        "arxivAny": ["q-fin.EC", "econ.GN"],
+        "jelPrefixAny": ["G5", "G2", "E5", "R2"],
+        "nberAny": ["Household Finance", "Monetary Economics"],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-cs-formal-verify",
+      "group": "cs",
+      "query": "formal verification and static analysis of smart contracts in programming languages",
+      "expected": {
+        "s2FieldsAny": ["Computer Science"],
+        "arxivAny": ["cs.PL", "cs.LO", "cs.SE", "cs.CR"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-cs-federated-dp",
+      "group": "cs",
+      "query": "differential privacy guarantees in federated learning last 4 years",
+      "expected": {
+        "s2FieldsAny": ["Computer Science"],
+        "arxivAny": ["cs.LG", "cs.CR", "cs.DC"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": { "minYear": 2022, "maxYear": 2026 }
+      }
+    },
+    {
+      "id": "t-cs-gnn-oversmooth",
+      "group": "cs",
+      "query": "theoretical papers on oversmoothing and expressivity of graph neural networks",
+      "expected": {
+        "s2FieldsAny": ["Computer Science"],
+        "arxivAny": ["cs.LG"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "theory",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-cs-offline-rl",
+      "group": "cs",
+      "query": "survey of offline reinforcement learning and conservative value estimation",
+      "expected": {
+        "s2FieldsAny": ["Computer Science"],
+        "arxivAny": ["cs.LG", "cs.AI"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "survey",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-cs-compilers",
+      "group": "cs",
+      "query": "polyhedral loop optimization and GPU code generation in compilers",
+      "expected": {
+        "s2FieldsAny": ["Computer Science"],
+        "arxivAny": ["cs.PL", "cs.AR", "cs.DC"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-cs-robotics",
+      "group": "cs",
+      "query": "latest dexterous robotic manipulation and visuo-motor grasping policies",
+      "expected": {
+        "s2FieldsAny": ["Computer Science", "Engineering"],
+        "arxivAny": ["cs.RO"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": { "minYear": 2024, "maxYear": 2026 }
+      }
+    },
+    {
+      "id": "t-cs-adv-vision",
+      "group": "cs",
+      "query": "adversarial robustness and certified defenses for image classification",
+      "expected": {
+        "s2FieldsAny": ["Computer Science"],
+        "arxivAny": ["cs.CV", "cs.LG", "cs.CR"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-cs-multiagent",
+      "group": "cs",
+      "query": "emergent communication and coordination in multi-agent systems",
+      "expected": {
+        "s2FieldsAny": ["Computer Science"],
+        "arxivAny": ["cs.MA", "cs.AI", "cs.LG"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-cs-ir-dense",
+      "group": "cs",
+      "query": "dense passage retrieval and neural reranking in information retrieval",
+      "expected": {
+        "s2FieldsAny": ["Computer Science"],
+        "arxivAny": ["cs.IR", "cs.CL"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-cs-hci",
+      "group": "cs",
+      "query": "human computer interaction studies on screen reader accessibility and user interfaces",
+      "expected": {
+        "s2FieldsAny": ["Computer Science"],
+        "arxivAny": ["cs.HC"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-bio-mrna-vaccines",
+      "group": "biomed",
+      "query": "lipid nanoparticle delivery for mRNA vaccines clinical trials since 2021",
+      "expected": {
+        "s2FieldsAny": ["Medicine", "Biology", "Chemistry"],
+        "arxivAny": [],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": ["D20", "D13", "D10", "E02", "G12"],
+        "usePubmed": true,
+        "style": "empirical",
+        "yearRange": { "minYear": 2021, "maxYear": 2026 }
+      }
+    },
+    {
+      "id": "t-bio-alzheimer",
+      "group": "biomed",
+      "query": "amyloid beta and tau protein pathology in Alzheimer disease",
+      "expected": {
+        "s2FieldsAny": ["Medicine", "Biology"],
+        "arxivAny": [],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": ["C10", "D12", "F03"],
+        "usePubmed": true,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-bio-microbiome",
+      "group": "biomed",
+      "query": "gut microbiome dysbiosis and autoimmune inflammatory bowel disease",
+      "expected": {
+        "s2FieldsAny": ["Medicine", "Biology"],
+        "arxivAny": [],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": ["C06", "C20", "G06", "B03", "G12"],
+        "usePubmed": true,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-bio-amr-biofilm",
+      "group": "biomed",
+      "query": "antibiotic resistance and bacterial biofilm infections in hospitals",
+      "expected": {
+        "s2FieldsAny": ["Medicine", "Biology"],
+        "arxivAny": [],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": ["C01", "B03", "G06", "D27"],
+        "usePubmed": true,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-bio-scrna",
+      "group": "biomed",
+      "query": "single-cell RNA sequencing of embryonic stem cell differentiation",
+      "expected": {
+        "s2FieldsAny": ["Biology", "Medicine"],
+        "arxivAny": ["q-bio.GN", "q-bio.CB"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": ["A11", "G05", "G04", "E05", "D13"],
+        "usePubmed": true,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-bio-sleep-stroke",
+      "group": "biomed",
+      "query": "obstructive sleep apnea and ischemic stroke cohort study",
+      "expected": {
+        "s2FieldsAny": ["Medicine"],
+        "arxivAny": [],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": ["C08", "C10", "C14", "F03"],
+        "usePubmed": true,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-bio-ssri-meta",
+      "group": "biomed",
+      "query": "meta-analysis of SSRI antidepressant efficacy in major depressive disorder",
+      "expected": {
+        "s2FieldsAny": ["Medicine", "Psychology"],
+        "arxivAny": [],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": ["F03", "D27", "E02"],
+        "usePubmed": true,
+        "style": "survey",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-bio-afib-ecg",
+      "group": "biomed",
+      "query": "wearable electrocardiogram screening for atrial fibrillation diagnosis",
+      "expected": {
+        "s2FieldsAny": ["Medicine"],
+        "arxivAny": [],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": ["C14", "E01", "E07"],
+        "usePubmed": true,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-bio-pediatric-asthma",
+      "group": "biomed",
+      "query": "inhaled corticosteroids for pediatric asthma management",
+      "expected": {
+        "s2FieldsAny": ["Medicine"],
+        "arxivAny": [],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": ["C08", "C20", "D04", "D27", "E02"],
+        "usePubmed": true,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-bio-cart-lymphoma",
+      "group": "biomed",
+      "query": "CAR-T cell immunotherapy toxicity in relapsed B-cell lymphoma",
+      "expected": {
+        "s2FieldsAny": ["Medicine", "Biology"],
+        "arxivAny": [],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": ["C04", "C15", "C20", "E02", "G12"],
+        "usePubmed": true,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-phys-dark-matter",
+      "group": "physics_math",
+      "query": "direct detection experiments for weakly interacting dark matter particles",
+      "expected": {
+        "s2FieldsAny": ["Physics"],
+        "arxivAny": ["hep-ex", "astro-ph.CO", "hep-ph"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-phys-gw-bbh",
+      "group": "physics_math",
+      "query": "gravitational wave waveforms from binary black hole mergers",
+      "expected": {
+        "s2FieldsAny": ["Physics"],
+        "arxivAny": ["gr-qc", "astro-ph.HE"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-phys-topo-insulators",
+      "group": "physics_math",
+      "query": "fractional quantum Hall effect in topological insulators",
+      "expected": {
+        "s2FieldsAny": ["Physics"],
+        "arxivAny": ["cond-mat.mes-hall", "cond-mat.str-el", "cond-mat.mtrl-sci"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-phys-turbulence",
+      "group": "physics_math",
+      "query": "Navier-Stokes boundary layer turbulence in fluid dynamics",
+      "expected": {
+        "s2FieldsAny": ["Physics", "Mathematics", "Engineering"],
+        "arxivAny": ["physics.flu-dyn", "math.AP"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-math-optimal-transport",
+      "group": "physics_math",
+      "query": "mathematical theory of Wasserstein optimal transport and stochastic differential equations",
+      "expected": {
+        "s2FieldsAny": ["Mathematics"],
+        "arxivAny": ["math.PR", "math.AP", "math.OC"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "theory",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-math-bayesian-np",
+      "group": "physics_math",
+      "query": "Bayesian nonparametric Dirichlet process mixture models in statistics",
+      "expected": {
+        "s2FieldsAny": ["Mathematics"],
+        "arxivAny": ["stat.ME", "stat.TH", "math.ST"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-math-causal-dags",
+      "group": "physics_math",
+      "query": "causal discovery of directed acyclic graphs from observational data",
+      "expected": {
+        "s2FieldsAny": ["Mathematics", "Computer Science"],
+        "arxivAny": ["stat.ME", "cs.LG", "stat.ML"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "empirical",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-eng-mimo-6g",
+      "group": "physics_math",
+      "query": "massive MIMO beamforming and channel estimation for wireless signal processing",
+      "expected": {
+        "s2FieldsAny": ["Engineering", "Computer Science"],
+        "arxivAny": ["eess.SP", "cs.IT"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-mat-solid-state-battery",
+      "group": "physics_math",
+      "query": "lithium dendrite suppression in solid-state battery electrolytes",
+      "expected": {
+        "s2FieldsAny": ["Materials Science", "Chemistry", "Physics"],
+        "arxivAny": ["cond-mat.mtrl-sci"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-math-number-theory",
+      "group": "physics_math",
+      "query": "Riemann zeta function zeros and prime gaps in analytic number theory",
+      "expected": {
+        "s2FieldsAny": ["Mathematics"],
+        "arxivAny": ["math.NT"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-ambig-neural-plasticity",
+      "group": "polysemy_trap",
+      "query": "neural plasticity and synaptic pruning in adolescent brains",
+      "expected": {
+        "s2FieldsAny": ["Biology", "Medicine", "Psychology"],
+        "arxivAny": ["q-bio.NC"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": ["A08", "G11", "F02"],
+        "usePubmed": true,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-ambig-metal-plasticity",
+      "group": "polysemy_trap",
+      "query": "crystal plasticity and fracture mechanics of titanium alloys",
+      "expected": {
+        "s2FieldsAny": ["Materials Science", "Physics", "Engineering"],
+        "arxivAny": ["cond-mat.mtrl-sci"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-ambig-thermo-equilibrium",
+      "group": "polysemy_trap",
+      "query": "phase equilibrium thermodynamics of high-entropy alloys",
+      "expected": {
+        "s2FieldsAny": ["Materials Science", "Physics", "Chemistry"],
+        "arxivAny": ["cond-mat.mtrl-sci", "cond-mat.stat-mech"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-ambig-propensity-matching",
+      "group": "polysemy_trap",
+      "query": "propensity score matching estimators in econometrics",
+      "expected": {
+        "s2FieldsAny": ["Economics", "Mathematics"],
+        "arxivAny": ["econ.EM", "stat.ME"],
+        "jelPrefixAny": ["C1", "C2", "C3"],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-ambig-algo-fairness",
+      "group": "polysemy_trap",
+      "query": "algorithmic fairness and bias auditing in automated hiring systems",
+      "expected": {
+        "s2FieldsAny": ["Computer Science"],
+        "arxivAny": ["cs.CY", "cs.LG", "cs.AI"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-ambig-pub-bias-psych",
+      "group": "polysemy_trap",
+      "query": "publication bias and replication crisis in experimental psychology",
+      "expected": {
+        "s2FieldsAny": ["Psychology"],
+        "arxivAny": ["stat.AP", "stat.ME"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "empirical",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-ambig-datacenter-congestion",
+      "group": "polysemy_trap",
+      "query": "queueing networks and congestion control protocols in data center routing",
+      "expected": {
+        "s2FieldsAny": ["Computer Science"],
+        "arxivAny": ["cs.NI", "cs.PF"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-ambig-epidemic-graphs",
+      "group": "polysemy_trap",
+      "query": "epidemic spreading and SIR contagion thresholds on temporal contact networks",
+      "expected": {
+        "s2FieldsAny": ["Physics", "Computer Science", "Biology"],
+        "arxivAny": ["physics.soc-ph", "cs.SI", "q-bio.PE"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": null
+      }
+    },
+    {
+      "id": "t-cross-ml-sepsis",
+      "group": "cross_disciplinary",
+      "query": "machine learning for early sepsis prediction in intensive care units since 2021",
+      "expected": {
+        "s2FieldsAny": ["Medicine", "Computer Science"],
+        "arxivAny": ["cs.LG"],
+        "jelPrefixAny": [],
+        "nberAny": [],
+        "meshAny": ["C01", "C23", "E01", "N02"],
+        "usePubmed": true,
+        "style": "any",
+        "yearRange": { "minYear": 2021, "maxYear": 2026 }
+      }
+    },
+    {
+      "id": "t-cross-cbam-trade",
+      "group": "cross_disciplinary",
+      "query": "carbon border adjustment mechanisms and international trade since 2020",
+      "expected": {
+        "s2FieldsAny": ["Economics", "Environmental Science"],
+        "arxivAny": ["econ.GN"],
+        "jelPrefixAny": ["F1", "Q5"],
+        "nberAny": ["International Trade and Investment", "Environment and Energy Economics"],
+        "usePubmed": false,
+        "style": "any",
+        "yearRange": { "minYear": 2020, "maxYear": 2026 }
+      }
+    }
+  ]
+}
