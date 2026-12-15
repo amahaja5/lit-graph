@@ -157,6 +157,13 @@ export function createApiClient({ baseUrl = "" } = {}) {
         body: { seedTitle, seedAbstract, candidates },
       });
     },
+
+    async wanderZoteroShelves() {
+      return requestJson(`${baseUrl}/api/search/wander`, {
+        method: "POST",
+        body: {},
+      });
+    },
   };
   return client;
 }

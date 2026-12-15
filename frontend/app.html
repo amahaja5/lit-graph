@@ -65,6 +65,21 @@
         <ul id="search-results-list" class="search-results-list"></ul>
       </section>
 
+      <section id="wander-panel" class="wander-panel" aria-label="Wander your Zotero shelves" hidden>
+        <div class="wander-head">
+          <div>
+            <h3>Wander your Zotero shelves</h3>
+            <p id="wander-subtitle" class="muted">Serendipitous picks seeded from your personal Zotero library — never a generic feed.</p>
+          </div>
+          <div class="wander-head-actions">
+            <button id="wander-shuffle-btn" type="button" class="secondary">Shuffle shelves</button>
+            <button id="wander-close-btn" type="button" class="secondary">Close</button>
+          </div>
+        </div>
+        <p id="wander-status" class="muted wander-status" role="status" hidden></p>
+        <div id="wander-shelves" class="wander-shelves-grid"></div>
+      </section>
+
       <div id="global-status" class="global-status sr-only live-region" aria-live="polite"></div>
       <div id="global-error" class="global-error sr-only live-region" aria-live="assertive"></div>
       <div id="global-notices" class="global-notices sr-only live-region" aria-live="polite"></div>
@@ -184,6 +199,7 @@
           <div class="graph-toolbar">
             <div class="graph-toolbar-actions">
               <button id="reset-view-btn" type="button">Reset View</button>
+              <button id="wander-toolbar-btn" type="button" class="secondary" hidden>Wander Zotero</button>
               <button id="layout-mode-btn" type="button" class="secondary" aria-pressed="true">Year Layout: On</button>
               <button id="year-bars-btn" type="button" class="secondary" aria-pressed="true">Year Bars: On</button>
               <label class="toolbar-control" for="expansion-mode-select">
@@ -246,7 +262,11 @@
           </div>
           <svg id="graph-svg" class="graph-svg" role="img" aria-label="Literature graph visualization"></svg>
           <div id="graph-empty" class="graph-empty">
-            Enter a DOI, arXiv, PubMed, NBER, or Semantic Scholar identifier to begin.
+            <p>Search by topic, enter a DOI / arXiv / PubMed / NBER ID, or browse shelves from your Zotero library.</p>
+            <div id="graph-empty-wander" class="graph-empty-wander" hidden>
+              <button id="wander-empty-btn" type="button" class="secondary">Wander your Zotero shelves</button>
+              <span class="muted">Author B-sides · Cross-aisle endcaps · Dusty corners</span>
+            </div>
           </div>
         </section>
 

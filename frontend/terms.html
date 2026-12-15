@@ -31,7 +31,7 @@
       <h2 id="what-it-does">1. What Groundwork does</h2>
       <p>Groundwork provides three tools:</p>
       <ul>
-        <li><strong>Explore papers</strong> — public visitors browse 3 static preloaded graph demos; approved accounts can search Semantic Scholar by topic or identifier, map citation/reference neighborhoods ranked by SPECTER2 semantic relatedness, discover unlinked cousin papers via Semantic Scholar Recommendations, search full-text critique/method passages, optionally classify citation stances with TypeSafe, export BibTeX, and save reading lists to Zotero.</li>
+        <li><strong>Explore papers</strong> — public visitors browse 3 static preloaded graph demos; approved accounts can search Semantic Scholar by topic or identifier, wander serendipitous shelves seeded from their Zotero library (Author B-sides, cross-aisle endcaps, and dormant threads), map citation/reference neighborhoods ranked by SPECTER2 semantic relatedness, discover unlinked cousin papers via Semantic Scholar Recommendations, search full-text critique/method passages, optionally classify citation stances with TypeSafe, export BibTeX, and save reading lists to Zotero.</li>
         <li><strong>Import references</strong> — extracts a manuscript PDF's bibliography with GROBID, resolves entries against Crossref and DataCite, and saves matched items to a new collection in your Zotero library.</li>
         <li><strong>Check citations</strong> — extracts in-text citations from a manuscript PDF, retrieves cited PDFs from your Zotero library (or public arXiv PDFs as a fallback), and checks whether retrieved passages support the citing sentence.</li>
       </ul>
@@ -79,7 +79,7 @@
         <li><strong>Uploaded PDFs:</strong> Processed in memory and forwarded to GROBID for extraction; Groundwork does not write your PDF to disk or retain a copy after the request completes.</li>
         <li><strong>Public bibliographic metadata cache:</strong> Semantic Scholar API responses and NBER identifier resolutions may be cached in server process memory for up to 10 minutes (bounded to 128 entries).</li>
         <li><strong>Citation-judgment cache:</strong> TypeSafe responses are keyed by a SHA-256 hash of the claim/excerpt payload and cached in server process memory for up to 5 minutes (up to 128 entries) to handle retries and resumes.</li>
-        <li><strong>Source lookups:</strong> Zotero and arXiv source lookups are isolated per browser session and are never shared across users or accounts.</li>
+        <li><strong>Source &amp; library lookups:</strong> Zotero library reads (for citation checking and Zotero shelf wandering) and arXiv source lookups are isolated per browser session and are never shared across users or accounts.</li>
       </ul>
 
       <h3>External services</h3>
@@ -96,8 +96,8 @@
           <tbody>
             <tr>
               <td>Explore papers (approved accounts)</td>
-              <td>Paper identifiers, search/snippet queries, and session paper IDs for embeddings/recommendations; optional citing-context excerpts for stance classification</td>
-              <td>Semantic Scholar Graph, Snippet &amp; Recommendations APIs (<code>api.semanticscholar.org</code>); <code>nber.org</code> (for NBER IDs); TypeSafe (<code>api.typesafe.ai</code>, only when you click Analyze stances)</td>
+              <td>Paper identifiers, search/snippet queries, and session paper IDs for embeddings/recommendations; optional Zotero item identifiers (when you click Wander Zotero) and citing-context excerpts (when you click Analyze stances)</td>
+              <td>Semantic Scholar Graph, Snippet &amp; Recommendations APIs (<code>api.semanticscholar.org</code>); Zotero API (read-only sample when you click Wander Zotero); <code>nber.org</code> (for NBER IDs); TypeSafe (<code>api.typesafe.ai</code>, only when you click Analyze stances)</td>
             </tr>
             <tr>
               <td>Save cart / Import</td>

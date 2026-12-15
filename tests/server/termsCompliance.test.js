@@ -676,6 +676,7 @@ test('TOS 1, 2 & 4A: hosted /api/paper/* and /api/search/* fail closed (401 + no
     ['POST', '/api/search/embeddings', '{bad json'],
     ['POST', '/api/search/radio', '{bad json'],
     ['POST', '/api/search/stances', '{bad json'],
+    ['POST', '/api/search/wander', '{bad json'],
   ]) {
     const res = await fetch(`${base}${route}`, {
       method,
