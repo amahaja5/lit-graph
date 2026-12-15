@@ -61,7 +61,7 @@
 
       <h3>In your browser</h3>
       <ul>
-        <li>Your uploaded manuscript, extracted citation inventory, review cart, and check results live only in browser memory for the current tab; no manuscript or library data is stored in <code>localStorage</code>, <code>sessionStorage</code>, or <code>IndexedDB</code> (only a single non-personal warm-up timestamp may be kept in <code>sessionStorage</code> to avoid repeated GROBID wake-up pings).</li>
+        <li>Your uploaded manuscript, extracted citation inventory, exploration candidate pools and embeddings, review cart, and check results live only in browser memory for the current tab; no manuscript, session graph, or library data is stored in <code>localStorage</code>, <code>sessionStorage</code>, or <code>IndexedDB</code> (only a single non-personal warm-up timestamp may be kept in <code>sessionStorage</code> to avoid repeated GROBID wake-up pings).</li>
         <li>Refreshing or closing the tab clears unfinished work unless you explicitly export a file (BibTeX, RIS, Markdown, JSON) or save a collection to Zotero.</li>
         <li>API responses for authentication, live paper queries, bibliography import, and citation checking are served with <code>Cache-Control: no-store</code>.</li>
       </ul>
@@ -77,7 +77,7 @@
       <h3>Transient server-side memory</h3>
       <ul>
         <li><strong>Uploaded PDFs:</strong> Processed in memory and forwarded to GROBID for extraction; Groundwork does not write your PDF to disk or retain a copy after the request completes.</li>
-        <li><strong>Public bibliographic metadata cache:</strong> Semantic Scholar API responses and NBER identifier resolutions may be cached in server process memory for up to 10 minutes.</li>
+        <li><strong>Public bibliographic metadata cache:</strong> Semantic Scholar API responses and NBER identifier resolutions may be cached in server process memory for up to 10 minutes (bounded to 128 entries).</li>
         <li><strong>Citation-judgment cache:</strong> TypeSafe responses are keyed by a SHA-256 hash of the claim/excerpt payload and cached in server process memory for up to 5 minutes (up to 128 entries) to handle retries and resumes.</li>
         <li><strong>Source lookups:</strong> Zotero and arXiv source lookups are isolated per browser session and are never shared across users or accounts.</li>
       </ul>
@@ -122,6 +122,7 @@
           </tbody>
         </table>
       </div>
+      <p>Paper Details may also render optional outbound links (e.g. PubPeer, OpenReview, or web commentary search); Groundwork never fetches or scrapes those sites—data is sent only if you explicitly click a link in your browser.</p>
       <p>Standard hosting infrastructure (serverless web hosting and the GROBID container host) may record routine operational logs such as timestamps, IP addresses, HTTP status codes, and error diagnostics, without intentionally logging manuscript contents or Zotero credentials.</p>
 
       <h2 id="liability">5. No warranty and limitation of liability</h2>

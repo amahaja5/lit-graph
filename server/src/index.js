@@ -36,7 +36,7 @@ export function createApp({
   const client = s2Client || createDefaultS2Client({ logger });
   const resolver = paperIdResolver || createPaperIdResolver({ s2Client: client, logger });
   const app = express();
-  app.use(['/api/import', '/api/audit', '/api/zotero', '/api/search'], (_req, res, next) => {
+  app.use(['/api/import', '/api/audit', '/api/zotero', '/api/search', '/api/paper'], (_req, res, next) => {
     res.setHeader('Cache-Control', 'no-store');
     next();
   });
@@ -48,6 +48,9 @@ export function createApp({
     try { requireAppAccess(req, { oauth: zoteroOAuth }); next(); } catch (error) { sendError(res, error); }
   });
   app.use('/api/audit', express.json({ limit: '4.2mb' }));
+  app.use('/api/search', (req, res, next) => {
+    try { requireAppAccess(req, { oauth: zoteroOAuth }); next(); } catch (error) { sendError(res, error); }
+  });
   app.use(express.json({ limit: "1mb" }));
   app.all('/api/import/:action', (req, res) => handleCitationImport(req, res, req.params.action, { oauth: zoteroOAuth || createZoteroOAuth(), service: citationImport }));
   app.all('/api/zotero/:action', (req, res) =>

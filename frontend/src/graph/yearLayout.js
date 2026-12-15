@@ -1,9 +1,12 @@
-const MIN_SIDE_PAD_PX = 120;
-const MAX_SIDE_PAD_PX = 220;
-const SIDE_PAD_RATIO = 0.16;
+const MIN_LEFT_PAD_PX = 88;
+const MAX_LEFT_PAD_PX = 136;
+const LEFT_PAD_RATIO = 0.1;
+const MIN_RIGHT_PAD_PX = 160;
+const MAX_RIGHT_PAD_PX = 220;
+const RIGHT_PAD_RATIO = 0.18;
 const MIN_TICK_LABEL_GAP_PX = 78;
 const MIN_UNKNOWN_GAP_PX = 44;
-const MAX_UNKNOWN_GAP_PX = 108;
+const MAX_UNKNOWN_GAP_PX = 84;
 
 export function buildYearLayout(years, width, { minTickGapPx = MIN_TICK_LABEL_GAP_PX } = {}) {
   const knownYears = [...new Set((Array.isArray(years) ? years : []).filter(hasValidYear))]
@@ -11,14 +14,13 @@ export function buildYearLayout(years, width, { minTickGapPx = MIN_TICK_LABEL_GA
 
   if (!knownYears.length) return null;
 
-  const sidePad = Math.max(MIN_SIDE_PAD_PX, Math.min(MAX_SIDE_PAD_PX, width * SIDE_PAD_RATIO));
-  const leftPad = sidePad;
-  const rightPad = sidePad;
+  const leftPad = Math.max(MIN_LEFT_PAD_PX, Math.min(MAX_LEFT_PAD_PX, width * LEFT_PAD_RATIO));
+  const rightPad = Math.max(MIN_RIGHT_PAD_PX, Math.min(MAX_RIGHT_PAD_PX, width * RIGHT_PAD_RATIO));
   const usableWidth = Math.max(1, width - leftPad - rightPad);
   const positions = new Map();
 
   if (knownYears.length === 1) {
-    positions.set(knownYears[0], width / 2);
+    positions.set(knownYears[0], leftPad + usableWidth / 2);
   } else {
     const step = usableWidth / (knownYears.length - 1);
     knownYears.forEach((year, index) => {
@@ -29,10 +31,10 @@ export function buildYearLayout(years, width, { minTickGapPx = MIN_TICK_LABEL_GA
   const firstYearX = positions.get(knownYears[0]) ?? width / 2;
   const gap = knownYears.length > 1
     ? Math.abs((positions.get(knownYears[1]) ?? firstYearX) - firstYearX)
-    : Math.max(80, Math.min(140, usableWidth * 0.25));
+    : Math.max(80, Math.min(160, usableWidth * 0.25));
   const unknownX = Math.max(
-    54,
-    firstYearX - Math.max(MIN_UNKNOWN_GAP_PX, Math.min(MAX_UNKNOWN_GAP_PX, gap * 0.9)),
+    44,
+    firstYearX - Math.max(MIN_UNKNOWN_GAP_PX, Math.min(MAX_UNKNOWN_GAP_PX, gap * 0.65)),
   );
   const maxTickCount = Math.max(2, Math.floor(usableWidth / minTickGapPx) + 1);
 
@@ -43,6 +45,8 @@ export function buildYearLayout(years, width, { minTickGapPx = MIN_TICK_LABEL_GA
     positions,
     tickYears: selectVisibleTickYears(knownYears, maxTickCount),
     unknownX,
+    leftPad,
+    rightPad,
     gap,
   };
 }

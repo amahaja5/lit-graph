@@ -657,77 +657,151 @@ a {
 }
 
 .link-line {
-  stroke: #b9b1a2;
-  stroke-opacity: 0.7;
-  stroke-width: 1.4;
-  marker-end: url(#arrowhead);
+  fill: none;
+  stroke: #cfd5df;
+  stroke-opacity: 0.55;
+  stroke-width: 1.25;
+  transition: stroke-opacity 140ms ease, stroke 140ms ease, stroke-width 140ms ease;
 }
 
 .link-line.is-faded {
-  stroke-opacity: 0.16;
+  stroke-opacity: 0.1;
 }
 
 .link-line.is-highlighted {
-  stroke: #7c5b16;
-  stroke-opacity: 0.95;
-  stroke-width: 2.2;
+  stroke: #0069e0;
+  stroke-opacity: 0.92;
+  stroke-width: 1.9;
+}
+
+.node-ring {
+  fill: none;
+  stroke: transparent;
+  stroke-width: 2;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 140ms ease;
+}
+
+.node-ring.is-visible {
+  opacity: 1;
+}
+
+.node-ring.is-root {
+  stroke: rgba(204, 41, 54, 0.32);
+  stroke-width: 3;
+}
+
+.node-ring.is-cart {
+  stroke: #1f7a35;
+  stroke-width: 2;
+}
+
+.node-ring.is-faded {
+  opacity: 0.14;
 }
 
 .node-circle {
-  stroke: #fff;
-  stroke-width: 1.5;
+  stroke: #ffffff;
+  stroke-width: 1.75;
   cursor: pointer;
-  transition: r 120ms ease, filter 120ms ease;
+  transition: r 140ms ease, opacity 140ms ease, stroke 140ms ease;
+}
+
+.node-circle.is-root {
+  stroke: #ffffff;
+  stroke-width: 2.25;
 }
 
 .node-circle.is-selected {
-  stroke: #1d1b18;
+  stroke: #1c1e21;
+  stroke-width: 2.5;
+}
+
+.node-circle.is-hovered {
+  stroke: #0069e0;
   stroke-width: 2.5;
 }
 
 .node-circle.is-faded {
-  opacity: 0.2;
+  opacity: 0.16;
 }
 
 .node-label {
   pointer-events: none;
   font-size: 11px;
-  fill: #3f3b34;
+  font-weight: 500;
+  fill: #374151;
   paint-order: stroke;
-  stroke: rgba(255, 255, 255, 0.85);
-  stroke-width: 2px;
+  stroke: rgba(255, 255, 255, 0.94);
+  stroke-width: 3.5px;
   stroke-linejoin: round;
+  transition: opacity 140ms ease;
+}
+
+.node-label.is-root,
+.node-label.is-selected {
+  font-weight: 600;
+  fill: #111827;
+}
+
+.node-label.is-label-hidden {
+  opacity: 0;
 }
 
 .node-label.is-faded {
-  opacity: 0.25;
+  opacity: 0.12;
+}
+
+.hover-callout {
+  pointer-events: none;
+}
+
+.hover-callout-bg {
+  fill: rgba(255, 255, 255, 0.97);
+  stroke: #cbd5e1;
+  stroke-width: 1;
+  filter: drop-shadow(0 4px 12px rgba(15, 23, 42, 0.12));
+}
+
+.hover-callout-title {
+  font-size: 11.5px;
+  font-weight: 600;
+  fill: #111827;
+}
+
+.hover-callout-meta {
+  font-size: 10.5px;
+  fill: #64748b;
 }
 
 .year-guide {
-  stroke: rgba(107, 102, 92, 0.22);
+  stroke: #e5e7eb;
   stroke-width: 1;
-  stroke-dasharray: 4 5;
+  stroke-dasharray: 3 4;
 }
 
 .year-guide-label {
-  fill: rgba(80, 75, 68, 0.75);
-  font-size: 10px;
+  fill: #6c757d;
+  font-size: 11px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
   text-anchor: middle;
   paint-order: stroke;
-  stroke: rgba(255, 255, 255, 0.75);
-  stroke-width: 2px;
+  stroke: rgba(255, 255, 255, 0.9);
+  stroke-width: 3px;
   stroke-linejoin: round;
 }
 
 .year-bar {
-  fill: rgba(11, 93, 92, 0.18);
-  stroke: rgba(11, 93, 92, 0.38);
+  fill: rgba(0, 105, 224, 0.11);
+  stroke: rgba(0, 105, 224, 0.28);
   stroke-width: 1;
 }
 
 .year-bar.is-unknown {
-  fill: rgba(107, 102, 92, 0.16);
-  stroke: rgba(107, 102, 92, 0.34);
+  fill: rgba(108, 117, 125, 0.12);
+  stroke: rgba(108, 117, 125, 0.3);
 }
 
 @media (max-width: 980px) {

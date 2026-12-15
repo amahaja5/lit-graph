@@ -16,12 +16,17 @@ import { MAX_UPLOAD_BYTES, readManuscript } from '../../lib/documents/auditDocum
 import { createEvidenceJudgments } from '../../lib/evidence/evidenceJudgments.js';
 import { createTypeSafeClient, evidenceHash } from '../../lib/models/typesafeClient.js';
 import { createPaperIdResolver, parseNberInput } from '../../lib/papers/paperIdResolver.js';
+import { fetchCompactEmbeddings } from '../../lib/papers/embeddings.js';
+import { packStanceBatches } from '../../lib/papers/stanceClassifier.js';
+import { TTLCache } from '../../lib/shared/cache.js';
 import { createDefaultS2Client, getAuditService } from '../../lib/setup.js';
 import { buildAuditExport } from '../../frontend/src/audit/auditState.js';
+import { DEMO_PAPERS, isDemoMode } from '../../frontend/src/graph/demoCatalog.js';
 import vercelZotero from '../../api/zotero/[action].js';
 import vercelImport from '../../api/import/[action].js';
 import vercelAudit from '../../api/audit/[action].js';
 import vercelSearch from '../../api/search/[action].js';
+import vercelPaper from '../../api/paper/[paperId].js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const SECRET = '0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef';
@@ -179,6 +184,7 @@ test('TOS 4A: every auth, bibliography import, and citation-checking response ca
     ['vercel import', vercelImport, { method: 'GET', query: { action: 'status' }, headers: { host: 'localhost' }, socket: { remoteAddress: '127.0.0.1' } }],
     ['vercel audit', vercelAudit, { method: 'POST', query: { action: 'extract' }, headers: { host: 'localhost' }, socket: { remoteAddress: '127.0.0.1' }, body: 'null' }],
     ['vercel search', vercelSearch, { method: 'GET', query: { action: 'papers' }, headers: { host: 'localhost' }, socket: { remoteAddress: '127.0.0.1' } }],
+    ['vercel paper', vercelPaper, { method: 'GET', query: { paperId: 'a', unknown: '1' }, headers: { host: 'localhost' }, socket: { remoteAddress: '127.0.0.1' } }],
   ]) {
     const res = mockRes();
     await fn(req, res);
@@ -633,5 +639,90 @@ test('TOS 4D: server errors and operational logs never leak manuscript contents,
   for (const leaked of [manuscriptSentinel, Buffer.from(manuscriptSentinel).toString('base64'), secretKeySentinel, queryTokenSentinel]) {
     assert.equal(bodyText.includes(leaked), false, `HTTP error response must not leak ${leaked}`);
     assert.equal(combinedLogs.includes(leaked), false, `Server logs must not leak ${leaked}`);
+  }
+});
+
+// ============================================================================
+// 6. Phase 1 & Phase 2 invariants: public demo isolation, gated search/paper APIs,
+//    bounded TTLCache, bounded embeddings & stance batches (TOS 1, 2, 4A, 4C, 4D)
+// ============================================================================
+
+test('TOS 1, 2 & 4A: hosted /api/paper/* and /api/search/* fail closed (401 + no-store) before body parsing, and public demo stays static', async t => {
+  const oldMode = process.env.APP_AUTH_MODE;
+  process.env.APP_AUTH_MODE = 'zotero';
+  t.after(() => { if (oldMode === undefined) delete process.env.APP_AUTH_MODE; else process.env.APP_AUTH_MODE = oldMode; });
+
+  let upstreamCalls = 0;
+  const unexpected = () => { upstreamCalls++; throw new Error('Must not reach upstream'); };
+  const s2Client = {
+    getPaper: unexpected, getCitations: unexpected, getReferences: unexpected,
+    getPapersBatch: unexpected, searchPapers: unexpected, autocompletePapers: unexpected,
+    searchSnippets: unexpected, getRecommendations: unexpected,
+  };
+  const typesafeClient = { configured: true, evaluate: unexpected };
+  const oauth = { session: () => null, assertOrigin: () => { throw new Error('Must not reach'); } };
+
+  const server = createApp({ s2Client, typesafeClient, zoteroOAuth: oauth, serveFrontend: false, logger: { error() {}, debug() {} } }).listen(0, '127.0.0.1');
+  await once(server, 'listening'); t.after(() => server.close());
+  const base = `http://127.0.0.1:${server.address().port}`;
+
+  // Even malformed JSON POSTs to /api/search/* must reject with 401 BEFORE JSON parsing!
+  for (const [method, route, body] of [
+    ['GET', '/api/paper/ARXIV:1706.03762', undefined],
+    ['GET', '/api/paper/ARXIV:1706.03762/citations', undefined],
+    ['GET', '/api/paper/ARXIV:1706.03762/references', undefined],
+    ['GET', '/api/search/papers?query=transformers', undefined],
+    ['GET', '/api/search/snippets?query=limitation', undefined],
+    ['POST', '/api/search/embeddings', '{bad json'],
+    ['POST', '/api/search/radio', '{bad json'],
+    ['POST', '/api/search/stances', '{bad json'],
+  ]) {
+    const res = await fetch(`${base}${route}`, {
+      method,
+      headers: body ? { 'Content-Type': 'application/json' } : {},
+      body,
+    });
+    assert.equal(res.status, 401, `${method} ${route} must fail closed with 401`);
+    assert.equal(res.headers.get('cache-control'), 'no-store', `${method} ${route} must set Cache-Control: no-store`);
+  }
+  assert.equal(upstreamCalls, 0);
+
+  // Hosted signed-out visitors stay in static demo mode; demo files contain no secret patterns.
+  assert.equal(isDemoMode({ appLogin: true, connected: false }), true);
+  assert.equal(isDemoMode(null), true);
+  for (const entry of DEMO_PAPERS) {
+    const raw = fs.readFileSync(path.join(ROOT, 'frontend', entry.snapshotPath.replace(/^\//, '')), 'utf8');
+    assert.doesNotMatch(raw, /(x-api-key|Zotero-API-Key|TYPESAFE_API_KEY|S2_API_KEY|Bearer\s+[A-Za-z0-9._-]{16,})/i);
+  }
+});
+
+test('TOS 4C & 4D: TTLCache enforces 128-entry cap, embeddings cap at 250 IDs, and stance batches stay <= 24 KB', async () => {
+  const cache = new TTLCache({ ttlMs: 10 * 60 * 1000, maxEntries: 128 });
+  for (let i = 0; i < 140; i++) cache.set(`k${i}`, i);
+  assert.equal(cache.map.size, 128);
+  assert.equal(cache.get('k0'), undefined, 'Oldest entry must be evicted at 128-entry cap');
+  assert.equal(cache.get('k139'), 139);
+
+  let requestedIds = 0;
+  const mockS2 = {
+    async getPapersBatch(ids) {
+      requestedIds = ids.length;
+      return ids.map(id => ({ paperId: id, embedding: { model: 'specter_v2', vector: [1, 0] } }));
+    },
+  };
+  const manyIds = Array.from({ length: 400 }, (_, i) => `id-${i}`);
+  await fetchCompactEmbeddings(mockS2, manyIds);
+  assert.equal(requestedIds, 250, 'Embeddings fetch must cap at 250 IDs per batch');
+
+  const hugeCandidates = Array.from({ length: 30 }, (_, i) => ({
+    paperId: `p${i}`,
+    title: `Paper ${i}`,
+    contexts: ['x'.repeat(1000), 'y'.repeat(1000)],
+  }));
+  const batches = packStanceBatches({ title: 'Seed', abstract: 'a'.repeat(2000) }, hugeCandidates);
+  assert.ok(batches.length >= 1);
+  for (const batch of batches) {
+    const bytes = Buffer.byteLength(JSON.stringify({ state: batch.state, questions: batch.questions }));
+    assert.ok(bytes <= 24_000, `Stance batch must respect 24 KB TypeSafe budget, saw ${bytes}`);
   }
 });

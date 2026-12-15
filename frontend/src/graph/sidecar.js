@@ -88,10 +88,11 @@ export function createSidecar({
 
     abstractEl.textContent = node.abstract || "Abstract unavailable.";
 
-    const hasUrl = Boolean(node.url);
+    const safeUrl = typeof node.url === "string" && /^https?:\/\//i.test(node.url.trim()) ? node.url.trim() : "";
+    const hasUrl = Boolean(safeUrl);
     sourceLinkEl.hidden = !hasUrl;
     if (hasUrl) {
-      sourceLinkEl.href = node.url;
+      sourceLinkEl.href = safeUrl;
     } else {
       sourceLinkEl.removeAttribute("href");
     }
