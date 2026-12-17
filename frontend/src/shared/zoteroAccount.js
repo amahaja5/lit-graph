@@ -1,6 +1,6 @@
 // One Zotero sign-in for the whole app. The header shows it; workspaces subscribe to changes.
 // Sign-in always requests library write access, which importing and saving the review cart need.
-let status = null, busy = false;
+let status = null, busy = false, pendingStatus = null, bootstrapSettled = false;
 const listeners = new Set();
 
 export function zoteroStatus() { return status; }
@@ -24,9 +24,32 @@ async function call(action, body) {
   return data;
 }
 export async function refreshZotero() {
-  try { status = await call('status'); } catch { status = null; }
-  emit();
-  return status;
+  const req = (async () => {
+    try { status = await call('status'); } catch { status = null; }
+    emit();
+    return status;
+  })();
+  pendingStatus = req;
+  try { return await req; }
+  finally { if (pendingStatus === req) pendingStatus = null; }
+}
+export function ensureZoteroStatus() {
+  if (pendingStatus) return pendingStatus;
+  if (bootstrapSettled) {
+    emit();
+    return Promise.resolve(status);
+  }
+  const bootstrap = globalThis.window?.__litgraphZoteroStatusPromise;
+  if (bootstrap) {
+    delete globalThis.window.__litgraphZoteroStatusPromise;
+    const req = Promise.resolve(bootstrap)
+      .then(data => { status = data; bootstrapSettled = true; emit(); return status; })
+      .catch(() => { status = null; bootstrapSettled = true; emit(); return status; })
+      .finally(() => { if (pendingStatus === req) pendingStatus = null; });
+    pendingStatus = req;
+    return req;
+  }
+  return refreshZotero();
 }
 
 // Opens Zotero's authorization page in a popup; resolves true once signed in.
@@ -90,5 +113,5 @@ export function installAccountControl() {
   els.signIn.addEventListener('click', () => signInToZotero().catch(report));
   els.signOut.addEventListener('click', () => signOutOfZotero().catch(report));
   onZoteroChange(render);
-  refreshZotero();
+  ensureZoteroStatus();
 }

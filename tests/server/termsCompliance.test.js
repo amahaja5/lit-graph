@@ -22,6 +22,7 @@ import { TTLCache } from '../../lib/shared/cache.js';
 import { createDefaultS2Client, getAuditService } from '../../lib/setup.js';
 import { buildAuditExport } from '../../frontend/src/audit/auditState.js';
 import { DEMO_PAPERS, isDemoMode } from '../../frontend/src/graph/demoCatalog.js';
+import { DISCOVER_DEMOS } from '../../frontend/src/discover/discoverDemoCatalog.js';
 import vercelZotero from '../../api/zotero/[action].js';
 import vercelImport from '../../api/import/[action].js';
 import vercelAudit from '../../api/audit/[action].js';
@@ -692,7 +693,7 @@ test('TOS 1, 2 & 4A: hosted /api/paper/* and /api/search/* fail closed (401 + no
   // Hosted signed-out visitors stay in static demo mode; demo files contain no secret patterns.
   assert.equal(isDemoMode({ appLogin: true, connected: false }), true);
   assert.equal(isDemoMode(null), true);
-  for (const entry of DEMO_PAPERS) {
+  for (const entry of [...DEMO_PAPERS, ...DISCOVER_DEMOS]) {
     const raw = fs.readFileSync(path.join(ROOT, 'frontend', entry.snapshotPath.replace(/^\//, '')), 'utf8');
     assert.doesNotMatch(raw, /(x-api-key|Zotero-API-Key|TYPESAFE_API_KEY|S2_API_KEY|Bearer\s+[A-Za-z0-9._-]{16,})/i);
   }

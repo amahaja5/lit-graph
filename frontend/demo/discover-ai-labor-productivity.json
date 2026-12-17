@@ -1,0 +1,359 @@
+{
+  "plan": {
+    "original": "recent empirical economics papers on generative ai labor productivity",
+    "coreQuery": "economics generative ai labor productivity",
+    "canonicalQueries": [
+      "generative ai labor productivity",
+      "artificial intelligence tasks automation",
+      "economics generative ai labor productivity"
+    ],
+    "s2Fields": [
+      "Economics",
+      "Computer Science"
+    ],
+    "arxivCategories": [
+      {
+        "code": "q-fin.EC",
+        "label": "Economics",
+        "s2Field": "Economics"
+      },
+      {
+        "code": "cs.AI",
+        "label": "Artificial Intelligence",
+        "s2Field": "Computer Science"
+      },
+      {
+        "code": "econ.GN",
+        "label": "General Economics",
+        "s2Field": "Economics"
+      }
+    ],
+    "jelCodes": [
+      {
+        "code": "O3",
+        "label": "Innovation · Research and Development · Technological Change · Intellectual Property Rights"
+      },
+      {
+        "code": "O4",
+        "label": "Economic Growth and Aggregate Productivity"
+      },
+      {
+        "code": "J24",
+        "label": "Human Capital · Skills · Occupational Choice · Labor Productivity"
+      }
+    ],
+    "nberPrograms": [
+      {
+        "slug": "productivity-innovation-and-entrepreneurship",
+        "name": "Productivity, Innovation, and Entrepreneurship",
+        "kind": "program"
+      },
+      {
+        "slug": "labor-studies",
+        "name": "Labor Studies",
+        "kind": "program"
+      }
+    ],
+    "meshBranches": [],
+    "usePubmed": false,
+    "yearRange": {
+      "minYear": 2020,
+      "maxYear": 2026
+    },
+    "yearLabel": "2020–2026",
+    "style": "empirical"
+  },
+  "results": [
+    {
+      "paperId": "8d020275181c69e5e768c6ffc40e09710a6f54f1",
+      "title": "Experimental evidence on the productivity effects of generative artificial intelligence",
+      "year": 2023,
+      "venue": "Science",
+      "authors": [
+        {
+          "authorId": "119462164",
+          "name": "Shakked Noy"
+        },
+        {
+          "authorId": "123247135",
+          "name": "Whitney Zhang"
+        }
+      ],
+      "citationCount": 2326,
+      "tldr": "The assistive chatbot ChatGPT raises productivity in professional writing tasks and reduces productivity inequality, which carries policy implications for efforts to reduce productivity inequality through AI.",
+      "url": "https://www.semanticscholar.org/paper/8d020275181c69e5e768c6ffc40e09710a6f54f1",
+      "reasons": [
+        "S2 · Medicine"
+      ],
+      "sourceBadge": "S2 · Medicine",
+      "externalIds": {
+        "DOI": "10.1126/science.adh2586",
+        "CorpusId": 257394529,
+        "PubMed": "37440646"
+      }
+    },
+    {
+      "paperId": "e77031b1a1893a90bb4dba2d40b265e69a3ce9a7",
+      "title": "Avoiding a Generative‐ AI Divide: Global Interdependencies and Governance Challenges for Labor Markets in Developing Countries",
+      "year": 2026,
+      "venue": "Global Policy",
+      "authors": [
+        {
+          "authorId": "103859842",
+          "name": "Verónica Amarante"
+        },
+        {
+          "authorId": "65741994",
+          "name": "G. Cruces"
+        },
+        {
+          "authorId": "2231408617",
+          "name": "Estefanía Lotitto"
+        }
+      ],
+      "citationCount": 0,
+      "tldr": "This work analyzes five domains where international coordination is both necessary and feasible: AI‐relevant skills; digital and physical infrastructure; regulation of platform and data work; developing‐country participation in global AI governance; and a Global South research agenda.",
+      "url": "https://www.semanticscholar.org/paper/e77031b1a1893a90bb4dba2d40b265e69a3ce9a7",
+      "reasons": [
+        "S2 · Political Science",
+        "Empirical focus",
+        "Recent (2026)"
+      ],
+      "sourceBadge": "S2 · Political Science",
+      "externalIds": {
+        "DOI": "10.1111/1758-5899.70219",
+        "CorpusId": 290721749
+      }
+    },
+    {
+      "paperId": "e578f665b863c142f146343829f4d590622449cc",
+      "title": "The Economic Impact of Generative AI on Labor Markets and Income Distribution",
+      "year": 2025,
+      "venue": "2025 1st IEEE Uttar Pradesh Section Women in Engineering International Conference on Electrical Electronics and Computer Engineering (UPWIECON)",
+      "authors": [
+        {
+          "authorId": "2352954850",
+          "name": "Ojas Bansal"
+        },
+        {
+          "authorId": "2404258754",
+          "name": "Gayathri Sivasubramanian"
+        },
+        {
+          "authorId": "2268203510",
+          "name": "B. Kumar"
+        },
+        {
+          "authorId": "2384182975",
+          "name": "Surbhi Tiwari"
+        }
+      ],
+      "citationCount": 0,
+      "tldr": null,
+      "url": "https://www.semanticscholar.org/paper/e578f665b863c142f146343829f4d590622449cc",
+      "reasons": [
+        "S2 · Economics",
+        "Empirical focus",
+        "Recent (2025)"
+      ],
+      "sourceBadge": "S2 · Economics",
+      "externalIds": {
+        "DOI": "10.1109/UPWIECON67212.2025.11390506",
+        "CorpusId": 286018312
+      }
+    },
+    {
+      "paperId": "f74ee6672f726677998c50466f9ffbdc428c7992",
+      "title": "Causal Identification of Skill Reallocation in Urban Labor Markets Driven by Generative AI Diffusion",
+      "year": 2025,
+      "venue": "Applied and Computational Engineering",
+      "authors": [
+        {
+          "authorId": "2348316610",
+          "name": "Zi-Han Dong"
+        }
+      ],
+      "citationCount": 0,
+      "tldr": "It is suggested that generative AI operates in urban labor markets primarily through skill reallocation rather than simple job destruction, with task bundles inside jobs being reshaped toward more collaborative and coordination-intensive activities.",
+      "url": "https://www.semanticscholar.org/paper/f74ee6672f726677998c50466f9ffbdc428c7992",
+      "reasons": [
+        "S2 · Economics",
+        "Empirical focus",
+        "Recent (2025)"
+      ],
+      "sourceBadge": "S2 · Economics",
+      "externalIds": {
+        "DOI": "10.54254/2755-2721/2026.30906",
+        "CorpusId": 284459197
+      }
+    },
+    {
+      "paperId": "43d6c0c27bbd93f96d854a126b4fc07bb8b08d9f",
+      "title": "Automation and Augmentation: Artificial Intelligence, Robots, and Work",
+      "year": 2024,
+      "venue": "The Annual review of sociology",
+      "authors": [
+        {
+          "authorId": "2297994718",
+          "name": "Ya-Wen Lei"
+        },
+        {
+          "authorId": "2297968587",
+          "name": "Rachel Y. Kim"
+        }
+      ],
+      "citationCount": 63,
+      "tldr": "It is called for sociological research to specify conditions and mechanisms that ameliorate adverse consequences and enhance labor augmentation by embedding the study of automation and augmentation in concrete social and political contexts at multiple levels.",
+      "url": "https://www.semanticscholar.org/paper/43d6c0c27bbd93f96d854a126b4fc07bb8b08d9f",
+      "reasons": [
+        "S2 · Computer Science",
+        "Empirical focus"
+      ],
+      "sourceBadge": "S2 · Computer Science",
+      "externalIds": {
+        "DOI": "10.1146/annurev-soc-090523-050708",
+        "CorpusId": 269317783
+      }
+    },
+    {
+      "paperId": "67fdb63f544df3c8a14b595a72079e6b905949d0",
+      "title": "Generative AI and Data Quality: Implications for Productivity, Labor Displacement, and Policy",
+      "year": 2026,
+      "venue": "The Review of financial studies",
+      "authors": [
+        {
+          "authorId": "48569819",
+          "name": "Zhi-Feng Cai"
+        }
+      ],
+      "citationCount": 2,
+      "tldr": "A social learning model of AI is proposed, emphasizing a data-AI feedback loop: data quality affects AI productivity, which influences AI adoption and, consequently, the composition of AI versus human-generated and quality of future data.",
+      "url": "https://www.semanticscholar.org/paper/67fdb63f544df3c8a14b595a72079e6b905949d0",
+      "reasons": [
+        "S2 · Economics",
+        "Recent (2026)"
+      ],
+      "sourceBadge": "S2 · Economics",
+      "externalIds": {
+        "DOI": "10.1093/rfs/hhag064",
+        "CorpusId": 290124275
+      }
+    },
+    {
+      "paperId": "6150555f8574d2804ff63995b2a28ba323659621",
+      "title": "A Dual Role Collision: How Generative AI's Intertwining Productivity Support and Social Support Reshape Indie Game Developers' Creative Work",
+      "year": 2026,
+      "venue": "Conference on Fairness, Accountability and Transparency",
+      "authors": [
+        {
+          "authorId": "2204579729",
+          "name": "Ruchi Panchanadikar"
+        },
+        {
+          "authorId": "2301118974",
+          "name": "Yang Hu"
+        },
+        {
+          "authorId": "2357279328",
+          "name": "Guo Freeman"
+        }
+      ],
+      "citationCount": 2,
+      "tldr": "It is demonstrated how generative AI systems' task-based assistance and social-support functions within the same creative workflow can potentially reshape social learning, collective evaluation, and emotional labor in the indie community, affecting developers' skill formation, career calibration, and community support.",
+      "url": "https://www.semanticscholar.org/paper/6150555f8574d2804ff63995b2a28ba323659621",
+      "reasons": [
+        "S2 · Computer Science",
+        "Recent (2026)"
+      ],
+      "sourceBadge": "S2 · Computer Science",
+      "externalIds": {
+        "DBLP": "conf/fat/PanchanadikarHF26",
+        "DOI": "10.1145/3805689.3812248",
+        "CorpusId": 288150698
+      }
+    },
+    {
+      "paperId": "797328254d20e97f5f9b4e97548bcd12353da0f8",
+      "title": "Generative AI and the Limits of Productivity Measurement in the System of National Accounts",
+      "year": 2026,
+      "venue": "IMF Working Papers",
+      "authors": [
+        {
+          "authorId": "123842677",
+          "name": "James Tebrake"
+        },
+        {
+          "authorId": "2505325887",
+          "name": "Erich Stassner"
+        }
+      ],
+      "citationCount": 1,
+      "tldr": "This paper argues that two features of the System of National Accounts (SNA) constrain the measurement of productivity gains from generative AI, and suggests that the share of true productivity improvement reflected in official statistics is likely to remain incomplete, particularly in service-heavy economies.",
+      "url": "https://www.semanticscholar.org/paper/797328254d20e97f5f9b4e97548bcd12353da0f8",
+      "reasons": [
+        "S2 · Computer Science",
+        "Recent (2026)"
+      ],
+      "sourceBadge": "S2 · Computer Science",
+      "externalIds": {
+        "DOI": "10.5089/9798229061681.001",
+        "CorpusId": 292431472
+      }
+    },
+    {
+      "paperId": "feb192cfadd590db04535bf7ce582b566ef3d27c",
+      "title": "Generative AI and its impact on labor productivity and the Global Economy",
+      "year": 2024,
+      "venue": "Congreso Internacional de Tecnologías e Innovación",
+      "authors": [
+        {
+          "authorId": "2316482361",
+          "name": "M. Rokosh"
+        },
+        {
+          "authorId": "2267984412",
+          "name": "Mykola Pryimak"
+        },
+        {
+          "authorId": "2316482663",
+          "name": "Nataliia Stadnyk"
+        }
+      ],
+      "citationCount": 7,
+      "tldr": "This paper explores the transformative impact of generative AI on various business sectors and its potential to enhance labor productivity, highlighting its novel capacities for natural language processing, content generation, and data summarization.",
+      "url": "https://www.semanticscholar.org/paper/feb192cfadd590db04535bf7ce582b566ef3d27c",
+      "reasons": [
+        "S2 · Computer Science"
+      ],
+      "sourceBadge": "S2 · Computer Science",
+      "externalIds": {
+        "DBLP": "conf/citi2/RokoshPS24",
+        "CorpusId": 271908680
+      }
+    },
+    {
+      "paperId": "13cdd0e5511697ed69d77d262a8fb70e10560484",
+      "title": "Generative AI Driven Cultural Content Production Mechanisms and Creative Labor Substitution Effects",
+      "year": 2026,
+      "venue": "Applied and Computational Engineering",
+      "authors": [
+        {
+          "authorId": "2383716634",
+          "name": "Jie Yu"
+        }
+      ],
+      "citationCount": 0,
+      "tldr": "Although the fully AI-generated group achieves the lowest time cost, its policy suitability and cultural accuracy decline noticeably, and task complexity further affects substitution intensity, these findings provide quantitative evidence for AI adoption, creative labor restructuring, and cultural policy governance.",
+      "url": "https://www.semanticscholar.org/paper/13cdd0e5511697ed69d77d262a8fb70e10560484",
+      "reasons": [
+        "S2 · Computer Science",
+        "Recent (2026)"
+      ],
+      "sourceBadge": "S2 · Computer Science",
+      "externalIds": {
+        "DOI": "10.54254/2755-2721/2026.37808",
+        "CorpusId": 293876399
+      }
+    }
+  ]
+}

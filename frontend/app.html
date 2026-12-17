@@ -10,6 +10,11 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="theme-color" content="#cc2936" />
+    <script>
+      window.__litgraphZoteroStatusPromise = fetch('/api/zotero/status', { headers: { Accept: 'application/json' } })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .catch(function () { return null; });
+    </script>
     <link rel="stylesheet" href="/src/styles.css" />
   </head>
   <body>
@@ -19,11 +24,20 @@
           <h1><a href="/" class="home-link">groundwork</a></h1>
         </div>
         <nav class="workspace-nav" aria-label="Workspace">
-          <button id="nav-discover" type="button" data-workspace="discover" aria-pressed="false" hidden>Discover</button>
+          <button id="nav-discover" type="button" data-workspace="discover" aria-pressed="false">Discover</button>
           <button type="button" data-workspace="explore" aria-pressed="true">Explore papers</button>
           <button type="button" data-workspace="import" aria-pressed="false">Import references</button>
           <button type="button" data-workspace="audit" aria-pressed="false">Check citations</button>
         </nav>
+        <script>
+          (function () {
+            var h = location.hash.slice(1);
+            if (h !== 'discover' && h !== 'import' && h !== 'audit') return;
+            for (var b of document.querySelectorAll('.workspace-nav [data-workspace]')) {
+              b.setAttribute('aria-pressed', String(b.dataset.workspace === h));
+            }
+          })();
+        </script>
         <div id="account" class="account" aria-label="Zotero account">
           <span id="account-name" class="account-name" hidden></span>
           <button id="account-signin" type="button" class="secondary" disabled>Sign in with Zotero</button>
@@ -66,12 +80,21 @@
           </div>
         </div>
 
-        <section id="discover-gate" class="panel-card discover-gate" hidden>
-          <p><strong>Approved accounts only.</strong> Sign in with an approved Zotero account to use ontology discovery and Zotero shelf wandering.</p>
-          <button id="discover-gate-signin" type="button">Sign in with Zotero</button>
+        <section id="discover-demo-bar" class="demo-bar discover-demo-bar" aria-label="Interactive Discover demo" hidden>
+          <div class="demo-bar-head">
+            <div class="demo-bar-copy">
+              <span class="demo-badge">Interactive demo</span>
+              <p class="muted">Previewing 3 preloaded discovery queries. Sign in with an approved Zotero account for live ontology discovery, Zotero shelf wandering, and opening papers in the Graph.</p>
+            </div>
+            <div class="demo-bar-actions">
+              <button id="discover-demo-signin" type="button">Sign in with Zotero</button>
+              <a id="discover-request-link" class="demo-request-link" href="#" hidden>Request access</a>
+            </div>
+          </div>
+          <div id="discover-demo-presets" class="demo-presets" role="group" aria-label="Preloaded Discover demo queries"></div>
         </section>
 
-        <div id="discover-body" class="discover-body" hidden>
+        <div id="discover-body" class="discover-body">
           <section class="panel-card discover-search-card" aria-label="Ontology paper discovery">
             <h3>Find papers by description</h3>
             <p class="muted">Describe a topic, era, and style — Groundwork maps your prompt to explicit scholarly ontologies and editable filters before querying Semantic Scholar, arXiv, and PubMed.</p>
@@ -109,6 +132,7 @@
                 <button id="wander-trigger-btn" type="button" class="secondary">Wander your Zotero shelves</button>
               </div>
             </div>
+            <p id="wander-demo-note" class="muted review-demo-note" hidden>Sign in with an approved Zotero account to wander shelves seeded from your Zotero library.</p>
             <p id="wander-status" class="muted wander-status" role="status" hidden></p>
             <div id="wander-shelves" class="wander-shelves-grid"></div>
           </section>

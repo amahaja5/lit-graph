@@ -1,17 +1,6 @@
-import { installAccountControl, onZoteroChange, zoteroStatus } from './shared/zoteroAccount.js';
-import { isDemoMode } from './graph/demoCatalog.js';
+import { installAccountControl } from './shared/zoteroAccount.js';
 
 const names = new Set(['discover', 'explore', 'audit', 'import']);
-const discoverBtn = document.getElementById('nav-discover');
-
-function syncDiscoverNav(status) {
-  if (!discoverBtn) return;
-  const locked = isDemoMode(status, { search: location.search });
-  discoverBtn.hidden = locked;
-  if (locked && location.hash === '#discover') {
-    location.hash = 'explore';
-  }
-}
 
 function showWorkspace() {
   const requested = location.hash.slice(1);
@@ -31,7 +20,5 @@ for (const b of document.querySelectorAll('[data-workspace]')) b.addEventListene
   else location.hash = b.dataset.workspace;
 });
 window.addEventListener('hashchange', showWorkspace);
-onZoteroChange(syncDiscoverNav);
 showWorkspace();
 installAccountControl();
-if (zoteroStatus() !== null) syncDiscoverNav(zoteroStatus());

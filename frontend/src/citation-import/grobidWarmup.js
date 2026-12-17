@@ -1,3 +1,5 @@
+import { ensureZoteroStatus } from '../shared/zoteroAccount.js';
+
 // Starts the scale-to-zero GROBID service before the user extracts a PDF, so the
 // cold start overlaps with sign-in and file selection instead of the Extract click.
 const STORAGE_KEY = 'litgraph-grobid-warmed-at';
@@ -32,8 +34,7 @@ export const warmGrobid = createGrobidWarmer();
 
 // Warm on app load for an existing session, and right after a Zotero sign-in from any workspace.
 export function installGrobidWarmup() {
-  fetch('/api/zotero/status', { headers: { Accept: 'application/json' } })
-    .then(response => response.ok ? response.json() : null)
+  ensureZoteroStatus()
     .then(status => { if (status && (status.connected || !status.appLogin)) warmGrobid(); })
     .catch(() => {});
   window.addEventListener('message', event => {

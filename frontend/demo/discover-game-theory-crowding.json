@@ -1,0 +1,411 @@
+{
+  "plan": {
+    "original": "what are good modern theory papers on game theory and crowding",
+    "coreQuery": "game crowding",
+    "canonicalQueries": [
+      "congestion games equilibrium",
+      "crowding out game theory incentives",
+      "market congestion strategic"
+    ],
+    "s2Fields": [
+      "Economics",
+      "Computer Science"
+    ],
+    "arxivCategories": [
+      {
+        "code": "econ.TH",
+        "label": "Theoretical Economics",
+        "s2Field": "Economics"
+      },
+      {
+        "code": "q-fin.TR",
+        "label": "Trading and Market Microstructure",
+        "s2Field": "Economics"
+      },
+      {
+        "code": "cs.GT",
+        "label": "Computer Science and Game Theory",
+        "s2Field": "Computer Science"
+      }
+    ],
+    "jelCodes": [
+      {
+        "code": "C72",
+        "label": "Noncooperative Games"
+      },
+      {
+        "code": "H41",
+        "label": "Public Goods"
+      },
+      {
+        "code": "D47",
+        "label": "Market Design"
+      }
+    ],
+    "nberPrograms": [
+      {
+        "slug": "market-design",
+        "name": "Market Design",
+        "kind": "working_group"
+      }
+    ],
+    "meshBranches": [],
+    "usePubmed": false,
+    "yearRange": {
+      "minYear": 2020,
+      "maxYear": 2026
+    },
+    "yearLabel": "2020–2026",
+    "style": "theory"
+  },
+  "results": [
+    {
+      "paperId": "ARXIV:2607.02765",
+      "title": "Epistemic Horizon Minority Games: When Abundance Reduces Strategic Value",
+      "year": 2026,
+      "venue": "arXiv (cs.GT)",
+      "authors": [
+        {
+          "authorId": null,
+          "name": "Faruk Alpay"
+        },
+        {
+          "authorId": null,
+          "name": "Levent Sarioglu"
+        }
+      ],
+      "citationCount": 0,
+      "tldr": "Strategic value can fall when an option becomes visible. A route, signal, bet, or opportunity may be attractive because few agents see it; public attention can erase the advantage it reveals. We form…",
+      "url": "https://arxiv.org/abs/2607.02765",
+      "reasons": [
+        "arXiv · cs.GT",
+        "Theory focus",
+        "Recent (2026)"
+      ],
+      "sourceBadge": "arXiv · cs.GT",
+      "externalIds": {
+        "ArXiv": "2607.02765"
+      }
+    },
+    {
+      "paperId": "55f168363fcbe4845ca45000705d5077e3e28993",
+      "title": "Distributed Algorithm for Robust Wardrop Equilibrium in Uncertain Aggregative Congestion Games",
+      "year": 2026,
+      "venue": "arXiv.org",
+      "authors": [
+        {
+          "authorId": "2260888014",
+          "name": "Huan-Xin Peng"
+        },
+        {
+          "authorId": "152465340",
+          "name": "Guan-Pu Chen"
+        },
+        {
+          "authorId": "2195528",
+          "name": "Giuseppe Belgioioso"
+        },
+        {
+          "authorId": "1679177",
+          "name": "K. Johansson"
+        }
+      ],
+      "citationCount": 0,
+      "tldr": "This paper considers a class of aggregative congestion games with uncertain coupling constraints, and devises a distributed algorithm to seek the robust generalized Wardrop equilibrium (RGWE) under worst-case uncertainty, which is rigorously guaranteed via singular perturbation theory and LaSalle's invariance principle.",
+      "url": "https://www.semanticscholar.org/paper/55f168363fcbe4845ca45000705d5077e3e28993",
+      "reasons": [
+        "S2 · Computer Science",
+        "Theory focus",
+        "Recent (2026)"
+      ],
+      "sourceBadge": "S2 · Computer Science",
+      "externalIds": {
+        "DBLP": "journals/corr/abs-2606-01594",
+        "ArXiv": "2606.01594",
+        "DOI": "10.48550/arXiv.2606.01594",
+        "CorpusId": 288862378
+      }
+    },
+    {
+      "paperId": "2c2c981a0b2d9520b3fdb633570b2305e5e2633d",
+      "title": "The Demand-Side Management and Control of Smart Grids Based on Weighted Network Congestion Games",
+      "year": 2025,
+      "venue": "IEEE Transactions on Automation Science and Engineering",
+      "authors": [
+        {
+          "authorId": "2252078437",
+          "name": "Jin-Huan Wang"
+        },
+        {
+          "authorId": "2278776818",
+          "name": "Min Liu"
+        },
+        {
+          "authorId": "2278800295",
+          "name": "Han Wu"
+        }
+      ],
+      "citationCount": 26,
+      "tldr": null,
+      "url": "https://www.semanticscholar.org/paper/2c2c981a0b2d9520b3fdb633570b2305e5e2633d",
+      "reasons": [
+        "S2 · Computer Science",
+        "Theory focus",
+        "Recent (2025)"
+      ],
+      "sourceBadge": "S2 · Computer Science",
+      "externalIds": {
+        "DBLP": "journals/tase/WangLW25",
+        "DOI": "10.1109/TASE.2023.3336640",
+        "CorpusId": 266886420
+      }
+    },
+    {
+      "paperId": "bc3ac5cf17b67fbd8a919f4ec59f86eeec01d696",
+      "title": "Reciprocity and Social Norms: Short- and Long-Run Crowding Out Effects of Financial Incentives",
+      "year": 2021,
+      "venue": "Frontiers of Economics in China",
+      "authors": [
+        {
+          "authorId": "65983550",
+          "name": "Jin-Huan Zhao"
+        },
+        {
+          "authorId": "137871644",
+          "name": "J. M. Kerr"
+        },
+        {
+          "authorId": "39758984",
+          "name": "M. Lapinski"
+        },
+        {
+          "authorId": "2621210",
+          "name": "Robert Shupp"
+        }
+      ],
+      "citationCount": 2,
+      "tldr": null,
+      "url": "https://www.semanticscholar.org/paper/bc3ac5cf17b67fbd8a919f4ec59f86eeec01d696",
+      "reasons": [
+        "S2 · Economics"
+      ],
+      "sourceBadge": "S2 · Economics",
+      "externalIds": {
+        "DOI": "10.54605/fec20210202",
+        "CorpusId": 245249342
+      }
+    },
+    {
+      "paperId": "5c8544bdbd44fe0d22553180542d40fddefbaa2a",
+      "title": "Robustness of Incentive Mechanisms Against System Misspecification in Congestion Games",
+      "year": 2025,
+      "venue": "IEEE Control Systems Letters",
+      "authors": [
+        {
+          "authorId": "2240933958",
+          "name": "Chih-Yuan Chiu"
+        },
+        {
+          "authorId": "150934040",
+          "name": "Bryce L. Ferguson"
+        }
+      ],
+      "citationCount": 3,
+      "tldr": "It is proved that tolls designed under sufficiently minor system misspecifications, when deployed, do not introduce new Nash equilibria in atomic congestion games compared to tolls designed in the noise-free setting, implying a form of local robustness.",
+      "url": "https://www.semanticscholar.org/paper/5c8544bdbd44fe0d22553180542d40fddefbaa2a",
+      "reasons": [
+        "S2 · Computer Science",
+        "Theory focus",
+        "Recent (2025)"
+      ],
+      "sourceBadge": "S2 · Computer Science",
+      "externalIds": {
+        "DBLP": "journals/corr/abs-2505-11791",
+        "ArXiv": "2505.11791",
+        "DOI": "10.1109/LCSYS.2025.3572061",
+        "CorpusId": 278740980
+      }
+    },
+    {
+      "paperId": "b598b22531e2148a5174ee636bbd95a75b816f6c",
+      "title": "Network congestion games with player failures for charging problem of EVs via matrix approach",
+      "year": 2025,
+      "venue": "Asian journal of control",
+      "authors": [
+        {
+          "authorId": "2400793",
+          "name": "Shu-Qi Liu"
+        },
+        {
+          "authorId": "2274567438",
+          "name": "Li-Jun Ma"
+        },
+        {
+          "authorId": "2252078437",
+          "name": "Jin-Huan Wang"
+        }
+      ],
+      "citationCount": 0,
+      "tldr": "The congestion problem of EV charging is investigated within the framework of network congestion games, which takes into account congestion during both travelling and charging stages.",
+      "url": "https://www.semanticscholar.org/paper/b598b22531e2148a5174ee636bbd95a75b816f6c",
+      "reasons": [
+        "S2 · Engineering",
+        "Theory focus",
+        "Recent (2025)"
+      ],
+      "sourceBadge": "S2 · Engineering",
+      "externalIds": {
+        "DOI": "10.1002/asjc.3552",
+        "CorpusId": 275496524
+      }
+    },
+    {
+      "paperId": "4bae62e5e1c68f101331cb63a12338a31f3e25e0",
+      "title": "A reputation score policy and Bayesian game theory based incentivized mechanism for DDoS attacks mitigation and cyber defense",
+      "year": 2020,
+      "venue": "Future generations computer systems",
+      "authors": [
+        {
+          "authorId": "40997182",
+          "name": "Amrita Dahiya"
+        },
+        {
+          "authorId": "144901889",
+          "name": "B. Gupta"
+        }
+      ],
+      "citationCount": 86,
+      "tldr": "A Bayesian game theory-based solution to empower service provider to maximize the social welfare by employing incentives and pricing rules on the users of a network and proposes Bayesian pricing and auction mechanism to achieve Bayesian Nash Equilibrium points in different scenarios.",
+      "url": "https://www.semanticscholar.org/paper/4bae62e5e1c68f101331cb63a12338a31f3e25e0",
+      "reasons": [
+        "S2 · Computer Science",
+        "Theory focus"
+      ],
+      "sourceBadge": "S2 · Computer Science",
+      "externalIds": {
+        "DBLP": "journals/fgcs/DahiyaG21",
+        "MAG": "3112778273",
+        "DOI": "10.1016/j.future.2020.11.027",
+        "CorpusId": 230627210
+      }
+    },
+    {
+      "paperId": "1a2e46a62756d23414f53c9519eb156c11f7d84e",
+      "title": "A Game Theory-Based Incentive Mechanism for Collaborative Security of Federated Learning in Energy Blockchain Environment",
+      "year": 2023,
+      "venue": "IEEE Internet of Things Journal",
+      "authors": [
+        {
+          "authorId": "49990796",
+          "name": "Yunhua He"
+        },
+        {
+          "authorId": "2222926759",
+          "name": "Ming-Shun Luo"
+        },
+        {
+          "authorId": "2152563995",
+          "name": "Bin Wu"
+        },
+        {
+          "authorId": "2182950116",
+          "name": "Limin Sun"
+        },
+        {
+          "authorId": "2115860615",
+          "name": "Yong-Dong Wu"
+        },
+        {
+          "authorId": "2109075225",
+          "name": "Zhi-Quan Liu"
+        }
+      ],
+      "citationCount": 39,
+      "tldr": null,
+      "url": "https://www.semanticscholar.org/paper/1a2e46a62756d23414f53c9519eb156c11f7d84e",
+      "reasons": [
+        "S2 · Computer Science",
+        "Theory focus"
+      ],
+      "sourceBadge": "S2 · Computer Science",
+      "externalIds": {
+        "DBLP": "journals/iotj/HeLWSWLX23",
+        "DOI": "10.1109/JIOT.2023.3282732",
+        "CorpusId": 259812085
+      }
+    },
+    {
+      "paperId": "dca5d6ca289f4acd194fa6059973c700c59248cd",
+      "title": "Equilibrium existence and convergence of congestion games with stochastic disturbances",
+      "year": 2026,
+      "venue": "Science China Information Sciences",
+      "authors": [
+        {
+          "authorId": "14048324",
+          "name": "Shihua Fu"
+        },
+        {
+          "authorId": "2110189220",
+          "name": "Jian-Jun Wang"
+        },
+        {
+          "authorId": "2310287770",
+          "name": "Zhi-Ru Wang"
+        },
+        {
+          "authorId": "2482050437",
+          "name": "C. Del Vecchio"
+        },
+        {
+          "authorId": "2217644208",
+          "name": "Jian-Li Zhao"
+        }
+      ],
+      "citationCount": 4,
+      "tldr": null,
+      "url": "https://www.semanticscholar.org/paper/dca5d6ca289f4acd194fa6059973c700c59248cd",
+      "reasons": [
+        "S2 · Computer Science",
+        "Theory focus",
+        "Recent (2026)"
+      ],
+      "sourceBadge": "S2 · Computer Science",
+      "externalIds": {
+        "DBLP": "journals/chinaf/FuWWVZ26",
+        "DOI": "10.1007/s11432-025-4798-y",
+        "CorpusId": 286586384
+      }
+    },
+    {
+      "paperId": "1615ab1be56f168e896769cb2ae956ba54f179d2",
+      "title": "Settling the complexity of Nash equilibrium in congestion games",
+      "year": 2020,
+      "venue": "Symposium on the Theory of Computing",
+      "authors": [
+        {
+          "authorId": "2830102",
+          "name": "Yakov Babichenko"
+        },
+        {
+          "authorId": "38651679",
+          "name": "Aviad Rubinstein"
+        }
+      ],
+      "citationCount": 37,
+      "tldr": "These problems are equivalent and the following equivalence of complexity classes are obtained: CCLS = PPAD ⋂ PLS, and PPAD ∩ PLS-complete.",
+      "url": "https://www.semanticscholar.org/paper/1615ab1be56f168e896769cb2ae956ba54f179d2",
+      "reasons": [
+        "S2 · Computer Science",
+        "Theory focus"
+      ],
+      "sourceBadge": "S2 · Computer Science",
+      "externalIds": {
+        "MAG": "3111440742",
+        "DBLP": "journals/corr/abs-2012-04327",
+        "ArXiv": "2012.04327",
+        "DOI": "10.1145/3406325.3451039",
+        "CorpusId": 227745050
+      }
+    }
+  ]
+}

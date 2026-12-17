@@ -1,0 +1,415 @@
+{
+  "plan": {
+    "original": "CRISPR gene editing clinical trials since 2022",
+    "coreQuery": "crispr gene editing clinical trials",
+    "canonicalQueries": [
+      "crispr gene editing clinical trials"
+    ],
+    "s2Fields": [
+      "Medicine",
+      "Biology"
+    ],
+    "arxivCategories": [
+      {
+        "code": "q-bio.GN",
+        "label": "Genomics",
+        "s2Field": "Biology"
+      },
+      {
+        "code": "q-bio.MN",
+        "label": "Molecular Networks",
+        "s2Field": "Biology"
+      }
+    ],
+    "jelCodes": [],
+    "nberPrograms": [],
+    "meshBranches": [
+      {
+        "code": "E05",
+        "label": "Investigative Techniques"
+      },
+      {
+        "code": "E01",
+        "label": "Diagnosis"
+      }
+    ],
+    "usePubmed": true,
+    "yearRange": {
+      "minYear": 2022,
+      "maxYear": 2026
+    },
+    "yearLabel": "2022–2026",
+    "style": "empirical"
+  },
+  "results": [
+    {
+      "paperId": "400a0d789011859e3a3f79ff315c28d3afdaa2c2",
+      "title": "Crispr/Cas9 gene editing in transfusion-dependent β-thalassemia and sickle cell disease: a systematic review of non-randomized clinical trials",
+      "year": 2025,
+      "venue": "Egyptian Journal of Medical Human Genetics",
+      "authors": [
+        {
+          "authorId": "2391560149",
+          "name": "B. El-Khalifa"
+        },
+        {
+          "authorId": "2447016840",
+          "name": "W. Soliman"
+        },
+        {
+          "authorId": "2391561730",
+          "name": "H. Mazy"
+        },
+        {
+          "authorId": "2391605613",
+          "name": "Muhtadi G. Ahmed"
+        },
+        {
+          "authorId": "2391560857",
+          "name": "Hamza Al-Trad"
+        },
+        {
+          "authorId": "2391561438",
+          "name": "Tarek H. Elmeneizee"
+        }
+      ],
+      "citationCount": 3,
+      "tldr": "Positive results were observed where TDT patients achieved transfusion independence, and vaso-occlusive events were either reduced or absent in SCD patients, across the follow-up duration, and Crispr/Cas9 reported high efficacy, with transfusion-independence and reducing vaso-occlusive events.",
+      "url": "https://www.semanticscholar.org/paper/400a0d789011859e3a3f79ff315c28d3afdaa2c2",
+      "reasons": [
+        "S2 · Medicine",
+        "Empirical focus",
+        "Recent (2025)"
+      ],
+      "sourceBadge": "S2 · Medicine",
+      "externalIds": {
+        "DOI": "10.1186/s43042-025-00806-4",
+        "CorpusId": 282891832
+      }
+    },
+    {
+      "paperId": "0c34ff3058ddda6ac781ae3503acf4a090ddbd97",
+      "title": "Advancing CRISPR genome editing into gene therapy clinical trials: progress and future prospects",
+      "year": 2025,
+      "venue": "Expert Reviews in Molecular Medicine",
+      "authors": [
+        {
+          "authorId": "2320198082",
+          "name": "Busra Cetin"
+        },
+        {
+          "authorId": "89926245",
+          "name": "Fulya Erendor"
+        },
+        {
+          "authorId": "152956640",
+          "name": "Y. E. Ekşi"
+        },
+        {
+          "authorId": "6818425",
+          "name": "A. Şanlioğlu"
+        },
+        {
+          "authorId": "4040963",
+          "name": "S. Sanlioglu"
+        }
+      ],
+      "citationCount": 75,
+      "tldr": "The transformative role of CRISPR technologies, including base editing and prime editing approaches, in modifying the genetic and epigenetic codes in the human genome are examined and a comprehensive focus is provided, particularly on relevant clinical applications, to unlock the full potential and challenges of gene editing.",
+      "url": "https://www.semanticscholar.org/paper/0c34ff3058ddda6ac781ae3503acf4a090ddbd97",
+      "reasons": [
+        "S2 · Medicine",
+        "Recent (2025)"
+      ],
+      "sourceBadge": "S2 · Medicine",
+      "externalIds": {
+        "PubMedCentral": "12094669",
+        "DOI": "10.1017/erm.2025.10",
+        "CorpusId": 277465760,
+        "PubMed": "40160040"
+      }
+    },
+    {
+      "paperId": "d86de12be112eaee26fb67e13ca8026834614ad7",
+      "title": "CRISPR/Cas9 genome editing clinical trials for neurodevelopmental disorders",
+      "year": 2024,
+      "venue": "European psychiatry",
+      "authors": [
+        {
+          "authorId": "114652459",
+          "name": "B. Abdelmoula"
+        },
+        {
+          "authorId": "11287425",
+          "name": "N. Bouayed Abdelmoula"
+        }
+      ],
+      "citationCount": 0,
+      "tldr": "CRISPR/Cas9 clinical trials in polygenic conditions, such as psychiatric disorders, could be envisaged at the level of the epigenetic component of these pathologies because this therapy could be applied ex vivo to perform tissue-specific gene editing.",
+      "url": "https://www.semanticscholar.org/paper/d86de12be112eaee26fb67e13ca8026834614ad7",
+      "reasons": [
+        "S2 · Medicine",
+        "Empirical focus"
+      ],
+      "sourceBadge": "S2 · Medicine",
+      "externalIds": {
+        "PubMedCentral": "11862331",
+        "DOI": "10.1192/j.eurpsy.2024.1216",
+        "CorpusId": 272195021
+      }
+    },
+    {
+      "paperId": "16ab5530744dda647c224e92dce9d33455a9a10b",
+      "title": "Advancing gene editing therapeutics: Clinical trials and innovative delivery systems across diverse diseases",
+      "year": 2025,
+      "venue": "Molecular Therapy: Nucleic Acids",
+      "authors": [
+        {
+          "authorId": "2375665726",
+          "name": "Mozhghan Raigani"
+        },
+        {
+          "authorId": "3765776",
+          "name": "Z. Eftekhari"
+        },
+        {
+          "authorId": "6329827",
+          "name": "A. Adeli"
+        },
+        {
+          "authorId": "1399047159",
+          "name": "Fatemeh Kazemi-Lomedasht"
+        }
+      ],
+      "citationCount": 37,
+      "tldr": "This review highlights recent clinical trials employing advanced gene editing technologies such as CRISPR-Cas9, zinc-finger nucleases (ZFNs), and base editors across multiple disease areas including metabolic disorders, autoimmune diseases, muscular dystrophies, and inherited eye disorders.",
+      "url": "https://www.semanticscholar.org/paper/16ab5530744dda647c224e92dce9d33455a9a10b",
+      "reasons": [
+        "S2 · Medicine",
+        "Recent (2025)"
+      ],
+      "sourceBadge": "S2 · Medicine",
+      "externalIds": {
+        "PubMedCentral": "12395446",
+        "DOI": "10.1016/j.omtn.2025.102666",
+        "CorpusId": 280624641,
+        "PubMed": "40896588"
+      }
+    },
+    {
+      "paperId": "b02f742203a68e46628f6d90e3a4669cf6e43c3e",
+      "title": "Next-generation CRISPR-based gene-editing therapies tested in clinical trials",
+      "year": 2024,
+      "venue": "Nature Medicine",
+      "authors": [
+        {
+          "authorId": "2304009470",
+          "name": "N. Healey"
+        }
+      ],
+      "citationCount": 26,
+      "tldr": null,
+      "url": "https://www.semanticscholar.org/paper/b02f742203a68e46628f6d90e3a4669cf6e43c3e",
+      "reasons": [
+        "S2 · Medicine"
+      ],
+      "sourceBadge": "S2 · Medicine",
+      "externalIds": {
+        "DOI": "10.1038/d41591-024-00056-8",
+        "CorpusId": 271717637,
+        "PubMed": "39103499"
+      }
+    },
+    {
+      "paperId": "3e6943999dba4b1574f4236be26b98f9b184b66c",
+      "title": "FROM ONE-SIZE-FITS-ALL TO ON-DEMAND: PERSONALIZED CRISPR GENE EDITING FOR RARE GENETIC LIVER DISEASES.",
+      "year": 2026,
+      "venue": "Clinics And Research in Hepatology and Gastroenterology",
+      "authors": [
+        {
+          "authorId": "2426382629",
+          "name": "Anh Tuan Quan"
+        }
+      ],
+      "citationCount": 2,
+      "tldr": "This review provides a comprehensive and critical appraisal of the current landscape of CRISPR-based therapies for genetic liver diseases, and underscores that CRISPR gene editing is transitioning from experimental promise to clinical reality for genetic liver diseases, with personalized approaches poised to redefine the treatment paradigm.",
+      "url": "https://www.semanticscholar.org/paper/3e6943999dba4b1574f4236be26b98f9b184b66c",
+      "reasons": [
+        "S2 · Medicine",
+        "Recent (2026)"
+      ],
+      "sourceBadge": "S2 · Medicine",
+      "externalIds": {
+        "DOI": "10.1016/j.clinre.2026.102892",
+        "CorpusId": 290646330,
+        "PubMed": "42520925"
+      }
+    },
+    {
+      "paperId": "a4f32cdd592b34a27fc83e1c6409c8151bf7db26",
+      "title": "Clinical trials and promising preclinical applications of CRISPR/Cas gene editing.",
+      "year": 2022,
+      "venue": "Life Science",
+      "authors": [
+        {
+          "authorId": "90961079",
+          "name": "B. Çerçi"
+        },
+        {
+          "authorId": "2160493309",
+          "name": "İhsan Alp Uzay"
+        },
+        {
+          "authorId": "2055371810",
+          "name": "M. Kara"
+        },
+        {
+          "authorId": "46976762",
+          "name": "P. Dinçer"
+        }
+      ],
+      "citationCount": 17,
+      "tldr": "The clinical trials that evaluate the CRISPR/Cas systems for treating different genetic diseases and promising preclinical research on CRISpr/Cas mediated treatment of a great diversity of genetic disorders are summarized and the future of CRisPR/cas mediated genome editing in genetic diseases is discussed.",
+      "url": "https://www.semanticscholar.org/paper/a4f32cdd592b34a27fc83e1c6409c8151bf7db26",
+      "reasons": [
+        "S2 · Medicine"
+      ],
+      "sourceBadge": "S2 · Medicine",
+      "externalIds": {
+        "DOI": "10.1016/j.lfs.2022.121204",
+        "CorpusId": 253656689,
+        "PubMed": "36403643"
+      }
+    },
+    {
+      "paperId": "47071ebc731dbf6854a4a996e3830da9f2f4c4ae",
+      "title": "CRISPR-Cas9 Mediated Gene Editing for Targeted Cancer Therapy: Mechanisms, Challenges, and Clinical Applications",
+      "year": 2024,
+      "venue": "NEWPORT INTERNATIONAL JOURNAL OF BIOLOGICAL AND APPLIED SCIENCES",
+      "authors": [
+        {
+          "authorId": "1419895189",
+          "name": "Ugwu Okechukwu Paul-Chima"
+        },
+        {
+          "authorId": "2311014502",
+          "name": "Anyanwu Chinyere Nkemjika"
+        },
+        {
+          "authorId": "2178798247",
+          "name": "Alum Esther Ugo"
+        },
+        {
+          "authorId": "2256173266",
+          "name": "Okon Michael Ben"
+        },
+        {
+          "authorId": "87387909",
+          "name": "Egba Simeon Ikechukwu"
+        },
+        {
+          "authorId": "2311017681",
+          "name": "Uti Daniel Ejim"
+        }
+      ],
+      "citationCount": 7,
+      "tldr": "The mechanisms through which CRISPR-Cas9 can be used to suppress oncogenes, restore tumor suppressor genes, and enhance immunotherapy by editing key genetic sequences are explored, emphasizing the precision required for successful cancer treatment.",
+      "url": "https://www.semanticscholar.org/paper/47071ebc731dbf6854a4a996e3830da9f2f4c4ae",
+      "reasons": [
+        "S2 · Medicine"
+      ],
+      "sourceBadge": "S2 · Medicine",
+      "externalIds": {
+        "DOI": "10.59298/nijbas/2024/5.1.9297102",
+        "CorpusId": 271144116
+      }
+    },
+    {
+      "paperId": "b509c57ee8e53d9533c78b7109420dcbf58ea383",
+      "title": "CRISPR-Cas9 Gene Editing Technology in Cancer Therapy: Applications, Clinical Trials, Challenges, and Future Perspectives",
+      "year": 2026,
+      "venue": "International journal of pharmacology and clinical research",
+      "authors": [
+        {
+          "authorId": "2445204930",
+          "name": "Joga Sarika"
+        },
+        {
+          "authorId": "2568283411",
+          "name": "D. Navya"
+        },
+        {
+          "authorId": "2425885457",
+          "name": "Alvakounda Rani"
+        },
+        {
+          "authorId": "2445212596",
+          "name": "Darba Gayathri"
+        },
+        {
+          "authorId": "2558625172",
+          "name": "Bindla Sushma Priyanka"
+        },
+        {
+          "authorId": "2574891851",
+          "name": "Chenna Bindu Shravya"
+        }
+      ],
+      "citationCount": 0,
+      "tldr": null,
+      "url": "https://www.semanticscholar.org/paper/b509c57ee8e53d9533c78b7109420dcbf58ea383",
+      "reasons": [
+        "S2 · Medicine",
+        "Recent (2026)"
+      ],
+      "sourceBadge": "S2 · Medicine",
+      "externalIds": {
+        "DOI": "10.33545/26647613.2026.v8.i6a.278",
+        "CorpusId": 289667955
+      }
+    },
+    {
+      "paperId": "d895e36c40269a473bd8b9c6861ac089d6dc3cd1",
+      "title": "A systematic review of gene editing clinical trials",
+      "year": 2022,
+      "venue": "medRxiv",
+      "authors": [
+        {
+          "authorId": "2192153618",
+          "name": "S. F. A. Eshka"
+        },
+        {
+          "authorId": "2560474399",
+          "name": "M. Bahador"
+        },
+        {
+          "authorId": "2164948727",
+          "name": "M. Gordan"
+        },
+        {
+          "authorId": "48193403",
+          "name": "S. Karbasi"
+        },
+        {
+          "authorId": "2574446855",
+          "name": "Zahra Mahmoudi Tabar"
+        },
+        {
+          "authorId": "2522843926",
+          "name": "Mohsen Basiri"
+        }
+      ],
+      "citationCount": 6,
+      "tldr": "Overall, this study showed that there are promising phase-I and -II trials testing the safety and feasibility of gene editing in different clinical settings and a growing trend of registered CRISPR-based trials indicating a raising interest in developing new therapeutic methods based on this technology.",
+      "url": "https://www.semanticscholar.org/paper/d895e36c40269a473bd8b9c6861ac089d6dc3cd1",
+      "reasons": [
+        "S2 · Medicine"
+      ],
+      "sourceBadge": "S2 · Medicine",
+      "externalIds": {
+        "DOI": "10.1101/2022.11.24.22282599",
+        "CorpusId": 253878477
+      }
+    }
+  ]
+}

@@ -3,13 +3,26 @@ import { isDemoMode } from "../graph/demoCatalog.js";
 import { formatAuthorNames } from "../graph/normalize.js";
 import { formatErrorMessage } from "../shared/errors.js";
 import { onZoteroChange, signInToZotero, zoteroStatus } from "../shared/zoteroAccount.js";
+import {
+  DEFAULT_DISCOVER_DEMO_KEY,
+  DISCOVER_DEMOS,
+  createDiscoverDemoClient,
+} from "./discoverDemoCatalog.js";
 
 const api = createApiClient();
+const demoClient = createDiscoverDemoClient();
+
+const LIVE_INPUT_PLACEHOLDER = "e.g. what are good modern theory papers on game theory and crowding";
+const DEMO_INPUT_PLACEHOLDER = "Sign in with an approved Zotero account to run custom ontology queries";
+const DEMO_GRAPH_LOCK_HINT = "Sign in with an approved Zotero account to open papers in the Graph.";
+const DEMO_WANDER_LOCK_HINT = "Sign in with an approved Zotero account to wander your Zotero shelves.";
 
 const els = {
   root: document.getElementById("discover-workspace"),
-  gate: document.getElementById("discover-gate"),
-  gateSignIn: document.getElementById("discover-gate-signin"),
+  demoBar: document.getElementById("discover-demo-bar"),
+  demoSignIn: document.getElementById("discover-demo-signin"),
+  demoRequestLink: document.getElementById("discover-request-link"),
+  demoPresets: document.getElementById("discover-demo-presets"),
   body: document.getElementById("discover-body"),
   form: document.getElementById("discover-form"),
   input: document.getElementById("discover-input"),
@@ -20,6 +33,7 @@ const els = {
   status: document.getElementById("discover-status"),
   results: document.getElementById("discover-results"),
   wanderTrigger: document.getElementById("wander-trigger-btn"),
+  wanderDemoNote: document.getElementById("wander-demo-note"),
   wanderSubtitle: document.getElementById("wander-subtitle"),
   wanderStatus: document.getElementById("wander-status"),
   wanderShelves: document.getElementById("wander-shelves"),
@@ -27,23 +41,158 @@ const els = {
 
 if (els.root) {
   let locked = true;
+  let authResolved = false;
   let searchBusy = false;
   let wanderBusy = false;
+  let contactFetched = false;
+  let activeDemoKey = DEFAULT_DISCOVER_DEMO_KEY;
+  let activeDemoRequestId = 0;
   let activeQuery = "";
   let activePlan = null;
+  let activeResults = [];
   let activeOverrides = {};
+  let showingStaticDemo = false;
+
+  function renderDemoPresets() {
+    if (!els.demoPresets) return;
+    els.demoPresets.replaceChildren();
+    for (const demo of DISCOVER_DEMOS) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "demo-preset-btn";
+      button.dataset.discoverDemoKey = demo.key;
+      button.setAttribute("aria-pressed", String(locked && activeDemoKey === demo.key));
+
+      const top = document.createElement("span");
+      top.className = "demo-preset-top";
+      const badge = document.createElement("span");
+      badge.className = "demo-preset-badge";
+      badge.textContent = demo.badge;
+      top.append(badge);
+
+      const title = document.createElement("span");
+      title.className = "demo-preset-title";
+      title.textContent = demo.title;
+
+      const meta = document.createElement("span");
+      meta.className = "demo-preset-meta";
+      meta.textContent = demo.subtitle;
+
+      button.append(top, title, meta);
+      button.addEventListener("click", () => loadDiscoverDemo(demo.key));
+      els.demoPresets.append(button);
+    }
+  }
+
+  function updateDemoPresetSelection() {
+    if (!els.demoPresets) return;
+    for (const btn of els.demoPresets.querySelectorAll("button[data-discover-demo-key]")) {
+      btn.setAttribute("aria-pressed", String(locked && btn.dataset.discoverDemoKey === activeDemoKey));
+    }
+  }
+
+  async function hydrateDiscoverContactLink() {
+    if (contactFetched || !els.demoRequestLink) return;
+    contactFetched = true;
+    try {
+      const res = await fetch("/api/contact", { headers: { Accept: "application/json" } });
+      const contact = res.ok ? await res.json() : null;
+      if (!contact?.email) return;
+      const body = [
+        "Hi,", "",
+        "I'd like access to Groundwork.", "",
+        "Name: ",
+        "Zotero username: ",
+        "What I would like to use it for: ",
+      ].join("\n");
+      els.demoRequestLink.href = `mailto:${contact.email}?subject=${encodeURIComponent("Groundwork access request")}&body=${encodeURIComponent(body)}`;
+      els.demoRequestLink.hidden = false;
+    } catch { /* Optional access-request link stays hidden when unconfigured. */ }
+  }
+
+  async function loadDiscoverDemo(keyOrQuery = DEFAULT_DISCOVER_DEMO_KEY) {
+    if (!locked) return;
+    const requestId = ++activeDemoRequestId;
+    setDiscoverStatus("Loading preloaded discovery demo…");
+    try {
+      const { entry, snapshot } = await demoClient.loadDemo(keyOrQuery);
+      if (requestId !== activeDemoRequestId || !locked) return;
+      activeDemoKey = entry.key;
+      activeQuery = entry.query;
+      activePlan = snapshot.plan;
+      activeResults = snapshot.results || [];
+      activeOverrides = {};
+      showingStaticDemo = true;
+      updateDemoPresetSelection();
+      if (els.input) els.input.value = entry.query;
+      renderOntologyChips(activePlan);
+      renderDiscoverResults(activeResults);
+      const count = activeResults.length;
+      setDiscoverStatus(
+        `Static demo — showing ${count} preloaded paper${count === 1 ? "" : "s"}. Sign in with an approved Zotero account for live ontology discovery, chip refinement, and opening papers in the Graph.`,
+      );
+    } catch (error) {
+      if (requestId !== activeDemoRequestId) return;
+      setDiscoverStatus(formatErrorMessage(error), true);
+    }
+  }
 
   function applyAuth(status) {
+    const wasLocked = locked;
+    authResolved = true;
     locked = isDemoMode(status, { search: window.location.search });
-    if (els.gate) els.gate.hidden = !locked;
-    if (els.body) els.body.hidden = locked;
-    if (els.gateSignIn) {
-      els.gateSignIn.disabled = !status?.configured;
+
+    if (els.demoBar) els.demoBar.hidden = !locked;
+    if (els.demoSignIn) {
+      const canSignIn = Boolean(status?.configured);
+      els.demoSignIn.hidden = Boolean(status?.connected);
+      els.demoSignIn.disabled = !canSignIn;
+      els.demoSignIn.title = !canSignIn ? "Zotero sign-in is not set up on this server." : "";
+    }
+    if (els.examples) els.examples.hidden = locked;
+    if (els.input) {
+      els.input.disabled = locked;
+      els.input.placeholder = locked ? DEMO_INPUT_PLACEHOLDER : LIVE_INPUT_PLACEHOLDER;
+      els.input.title = locked ? DEMO_INPUT_PLACEHOLDER : "";
+    }
+    if (els.submit) {
+      els.submit.disabled = locked || searchBusy;
+      if (!searchBusy) {
+        els.submit.textContent = locked ? "Sign in to search" : "Discover";
+      }
+      els.submit.title = locked ? DEMO_INPUT_PLACEHOLDER : "";
+    }
+    if (els.wanderTrigger) {
+      els.wanderTrigger.disabled = locked || wanderBusy;
+      els.wanderTrigger.title = locked ? DEMO_WANDER_LOCK_HINT : "";
+    }
+    if (els.wanderDemoNote) els.wanderDemoNote.hidden = !locked;
+
+    updateDemoPresetSelection();
+
+    if (locked) {
+      hydrateDiscoverContactLink();
+      if (location.hash === "#discover" && (!showingStaticDemo || !activeResults.length)) {
+        loadDiscoverDemo(activeDemoKey);
+      } else if (activePlan || activeResults.length) {
+        renderOntologyChips(activePlan);
+        renderDiscoverResults(activeResults);
+      }
+    } else if (wasLocked && (activePlan || activeResults.length)) {
+      showingStaticDemo = false;
+      renderOntologyChips(activePlan);
+      renderDiscoverResults(activeResults);
+      const count = activeResults.length;
+      if (count) {
+        setDiscoverStatus(
+          `Signed in — tweak any ontology chip above to refine, run a custom query, or open a paper in the Graph.`,
+        );
+      }
     }
   }
 
   function openInGraph(paperId) {
-    if (!paperId) return;
+    if (locked || !paperId) return;
     window.dispatchEvent(new CustomEvent("litgraph-open-seed", { detail: { paperId } }));
     if (location.hash !== "#explore") location.hash = "explore";
   }
@@ -55,6 +204,7 @@ if (els.root) {
 
     activeQuery = q;
     activeOverrides = overrides;
+    showingStaticDemo = false;
     if (els.input && els.input.value !== q) els.input.value = q;
 
     searchBusy = true;
@@ -67,9 +217,10 @@ if (els.root) {
     try {
       const data = await api.discoverByDescriptor(q, overrides);
       activePlan = data?.plan || null;
+      activeResults = Array.isArray(data?.results) ? data.results : [];
       renderOntologyChips(activePlan);
-      renderDiscoverResults(data?.results || []);
-      const count = Array.isArray(data?.results) ? data.results.length : 0;
+      renderDiscoverResults(activeResults);
+      const count = activeResults.length;
       setDiscoverStatus(
         count
           ? `Found ${count} grounded paper${count === 1 ? "" : "s"}. Tweak any ontology chip above to refine, or open a paper in the Graph.`
@@ -80,8 +231,8 @@ if (els.root) {
     } finally {
       searchBusy = false;
       if (els.submit) {
-        els.submit.disabled = false;
-        els.submit.textContent = "Discover";
+        els.submit.disabled = locked;
+        els.submit.textContent = locked ? "Sign in to search" : "Discover";
       }
     }
   }
@@ -107,7 +258,7 @@ if (els.root) {
       const text = document.createElement("span");
       text.textContent = label;
       span.append(text);
-      if (onRemove) {
+      if (onRemove && !locked) {
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "ontology-chip-remove";
@@ -224,7 +375,12 @@ if (els.root) {
       const graphBtn = document.createElement("button");
       graphBtn.type = "button";
       graphBtn.textContent = "Open in Graph →";
-      graphBtn.addEventListener("click", () => openInGraph(paper.paperId));
+      graphBtn.disabled = locked;
+      if (locked) {
+        graphBtn.title = DEMO_GRAPH_LOCK_HINT;
+      } else {
+        graphBtn.addEventListener("click", () => openInGraph(paper.paperId));
+      }
       actions.append(graphBtn);
 
       const safeUrl = typeof paper.url === "string" && /^https?:\/\//i.test(paper.url.trim()) ? paper.url.trim() : "";
@@ -269,7 +425,7 @@ if (els.root) {
     } finally {
       wanderBusy = false;
       if (els.wanderTrigger) {
-        els.wanderTrigger.disabled = false;
+        els.wanderTrigger.disabled = locked;
         els.wanderTrigger.textContent = els.wanderShelves?.childElementCount ? "Shuffle shelves" : "Wander your Zotero shelves";
       }
     }
@@ -365,6 +521,8 @@ if (els.root) {
     }
   }
 
+  renderDemoPresets();
+
   els.form?.addEventListener("submit", (event) => {
     event.preventDefault();
     runDiscover(els.input?.value, {});
@@ -377,14 +535,24 @@ if (els.root) {
   });
 
   els.wanderTrigger?.addEventListener("click", runWander);
-  els.gateSignIn?.addEventListener("click", () => {
+  els.demoSignIn?.addEventListener("click", () => {
     signInToZotero().catch((err) => setDiscoverStatus(formatErrorMessage(err), true));
+  });
+
+  window.addEventListener("litgraph-workspace", (event) => {
+    if (event.detail === "discover" && authResolved && locked && (!showingStaticDemo || !activeResults.length)) {
+      loadDiscoverDemo(activeDemoKey);
+    }
   });
 
   window.addEventListener("litgraph-open-discover", (event) => {
     const query = event.detail?.query;
     if (location.hash !== "#discover") location.hash = "discover";
-    if (query) runDiscover(query, {});
+    if (locked) {
+      loadDiscoverDemo(query || activeDemoKey);
+    } else if (query) {
+      runDiscover(query, {});
+    }
   });
 
   onZoteroChange(applyAuth);

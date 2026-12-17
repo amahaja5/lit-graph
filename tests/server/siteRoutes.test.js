@@ -18,7 +18,11 @@ test('the landing page is at /, the app at /app, SEO files are served, and unkno
 
   for (const path of ['/app', '/app/']) {
     const app = await get(path);
-    assert.equal(app.status, 200); assert.match(app.body, /id="citation-import"/); assert.match(app.body, /name="robots" content="noindex"/);
+    assert.equal(app.status, 200);
+    assert.match(app.body, /id="citation-import"/);
+    assert.match(app.body, /name="robots" content="noindex"/);
+    assert.match(app.body, /id="nav-discover"[^>]*>Discover</);
+    assert.doesNotMatch(app.body, /id="nav-discover"[^>]*\bhidden\b/);
   }
   for (const path of ['/terms', '/terms/']) {
     const terms = await get(path);
@@ -35,6 +39,17 @@ test('the landing page is at /, the app at /app, SEO files are served, and unkno
     assert.equal(demo.status, 200, `Expected ${demoPath} to be served`);
     assert.match(demo.type, /application\/json/);
     assert.ok(JSON.parse(demo.body).paper?.paperId);
+  }
+  for (const demoPath of [
+    '/demo/discover-game-theory-crowding.json',
+    '/demo/discover-ai-labor-productivity.json',
+    '/demo/discover-crispr-clinical-trials.json',
+  ]) {
+    const demo = await get(demoPath);
+    assert.equal(demo.status, 200, `Expected ${demoPath} to be served`);
+    assert.match(demo.type, /application\/json/);
+    const parsed = JSON.parse(demo.body);
+    assert.ok(parsed.plan?.original && Array.isArray(parsed.results) && parsed.results.length > 0);
   }
   assert.equal((await get('/no-such-page')).status, 404);
 });

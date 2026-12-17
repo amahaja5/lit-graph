@@ -1134,7 +1134,7 @@ input[type="text"]:focus, input[type="number"]:focus, button:focus, a:focus,
 .audit-verdict-list .audit-badge { flex-shrink: 0; font-size: .75rem; padding: .12rem .45rem; }
 
 /* Public demo bar & preloaded paper presets */
-.audit-active .demo-bar { display: none; }
+.audit-active #demo-bar { display: none; }
 .demo-bar {
   display: grid;
   gap: .7rem;
